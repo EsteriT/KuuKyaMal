@@ -1,0 +1,267 @@
+[
+  {
+    "id": "drill-bobs",
+    "slug": "bobs",
+    "name": "Bobs (breathing bobs)",
+    "stroke": "basics",
+    "level": "first_swim",
+    "gear": [
+      "none"
+    ],
+    "focus": "breathing",
+    "summary": "Practise breathing out underwater and in above water while standing in shallow water.",
+    "steps": [
+      "Stand in chest-deep water holding the wall.",
+      "Take a breath, sink your face under and breathe out steadily through your nose and mouth.",
+      "Come up, breathe in, and repeat 10 times."
+    ],
+    "cues": [
+      "Hum or blow bubbles so you know air is going out.",
+      "Stay relaxed; there's no rush."
+    ],
+    "sources": [
+      "se_front_crawl_breathing"
+    ],
+    "status": "draft",
+    "relations": {
+      "progressionOf": [],
+      "fixes": [
+        "holding_breath"
+      ]
+    },
+    "note": "The technique this drill practises comes from the cited page. The drill itself is standard coaching practice and still needs a source that describes it."
+  },
+  {
+    "id": "drill-kick-on-board",
+    "slug": "kick-on-board",
+    "name": "Kick on a kickboard",
+    "stroke": "freestyle",
+    "level": "first_swim",
+    "gear": [
+      "kickboard"
+    ],
+    "focus": "kick",
+    "summary": "Hold a kickboard in front of you and kick freestyle legs to learn a relaxed kick from the hips.",
+    "steps": [
+      "Hold the board with straight arms.",
+      "Kick with fairly straight legs from the hips and loose ankles.",
+      "Kick one length, rest, repeat."
+    ],
+    "cues": [
+      "Small, quick kicks.",
+      "Toes pointed, ankles loose."
+    ],
+    "sources": [
+      "se_front_crawl"
+    ],
+    "status": "draft",
+    "relations": {
+      "progressionOf": [
+        "bobs"
+      ],
+      "fixes": [
+        "knee_kick"
+      ]
+    },
+    "note": "The technique this drill practises comes from the cited page. The drill itself is standard coaching practice and still needs a source that describes it."
+  },
+  {
+    "id": "drill-side-kick",
+    "slug": "side-kick",
+    "name": "Side kick",
+    "stroke": "freestyle",
+    "level": "beginner",
+    "gear": [
+      "fins"
+    ],
+    "focus": "breathing",
+    "summary": "Kick on your side with one arm stretched forward to practise the freestyle breathing position.",
+    "steps": [
+      "Lie on your side, bottom arm stretched forward, top arm on your hip.",
+      "Kick freestyle legs with one goggle in the water.",
+      "Roll your face down to breathe out, back to the side to breathe in."
+    ],
+    "cues": [
+      "Head stays on the stretched arm.",
+      "Roll your whole body, not just your head."
+    ],
+    "sources": [
+      "se_front_crawl_breathing"
+    ],
+    "status": "draft",
+    "relations": {
+      "progressionOf": [
+        "kick-on-board"
+      ],
+      "fixes": [
+        "head_lift_breathing"
+      ]
+    },
+    "note": "The technique this drill practises comes from the cited page. The drill itself is standard coaching practice and still needs a source that describes it."
+  },
+  {
+    "id": "drill-catch-up",
+    "slug": "catch-up",
+    "name": "Catch-up freestyle",
+    "stroke": "freestyle",
+    "level": "beginner",
+    "gear": [
+      "none"
+    ],
+    "focus": "arm timing",
+    "summary": "Swim freestyle but wait for one hand to touch the other in front before the next arm pulls.",
+    "steps": [
+      "Start with both arms stretched forward.",
+      "Pull one arm through and back to the front until it touches the other hand.",
+      "Then pull with the other arm."
+    ],
+    "cues": [
+      "Hands enter in line with your shoulders.",
+      "Stay long in the glide."
+    ],
+    "sources": [
+      "se_front_crawl"
+    ],
+    "status": "draft",
+    "relations": {
+      "progressionOf": [
+        "side-kick"
+      ],
+      "fixes": [
+        "crossover_entry"
+      ]
+    },
+    "note": "The technique this drill practises comes from the cited page. The drill itself is standard coaching practice and still needs a source that describes it."
+  },
+  {
+    "id": "drill-back-kick",
+    "slug": "back-kick",
+    "name": "Backstroke kick with arms at sides",
+    "stroke": "backstroke",
+    "level": "first_swim",
+    "gear": [
+      "none"
+    ],
+    "focus": "body position",
+    "summary": "Kick on your back with arms by your sides to learn a high, flat body position.",
+    "steps": [
+      "Float on your back, ears in the water, arms at your sides.",
+      "Kick from the hips with knees under the surface.",
+      "Push your hips up toward the ceiling."
+    ],
+    "cues": [
+      "Look straight up.",
+      "Knees stay under the water."
+    ],
+    "sources": [
+      "se_backstroke"
+    ],
+    "status": "draft",
+    "relations": {
+      "progressionOf": [],
+      "fixes": [
+        "sinking_hips",
+        "knee_kick"
+      ]
+    },
+    "note": "The technique this drill practises comes from the cited page. The drill itself is standard coaching practice and still needs a source that describes it."
+  },
+  {
+    "id": "drill-breaststroke-kick-board",
+    "slug": "breaststroke-kick-board",
+    "name": "Breaststroke kick on a board",
+    "stroke": "breaststroke",
+    "level": "beginner",
+    "gear": [
+      "kickboard"
+    ],
+    "focus": "kick",
+    "summary": "Hold a kickboard and practise the breaststroke kick on its own.",
+    "steps": [
+      "Hold the board with straight arms.",
+      "Bring heels toward your bottom, turn feet out.",
+      "Kick round and back until legs snap together, then glide."
+    ],
+    "cues": [
+      "Both feet move the same way.",
+      "Glide after every kick."
+    ],
+    "sources": [
+      "se_breaststroke_kick"
+    ],
+    "status": "draft",
+    "relations": {
+      "progressionOf": [],
+      "fixes": [
+        "scissor_kick"
+      ]
+    },
+    "note": "The technique this drill practises comes from the cited page. The drill itself is standard coaching practice and still needs a source that describes it."
+  },
+  {
+    "id": "drill-dolphin-kick",
+    "slug": "dolphin-kick",
+    "name": "Dolphin kick with fins",
+    "stroke": "butterfly",
+    "level": "improving",
+    "gear": [
+      "fins"
+    ],
+    "focus": "body wave",
+    "summary": "Kick both legs together from a chest-led body wave, using fins for extra support.",
+    "steps": [
+      "Lie face-down with arms at your sides or stretched forward.",
+      "Press your chest down gently, let your hips rise, and let the wave reach your feet.",
+      "Keep the movement small and rhythmic."
+    ],
+    "cues": [
+      "Lead from the chest, not the knees.",
+      "Small wave."
+    ],
+    "sources": [
+      "se_butterfly"
+    ],
+    "status": "draft",
+    "relations": {
+      "progressionOf": [],
+      "fixes": [
+        "big_waist_bend"
+      ]
+    },
+    "note": "The technique this drill practises comes from the cited page. The drill itself is standard coaching practice and still needs a source that describes it."
+  },
+  {
+    "id": "drill-one-arm-fly",
+    "slug": "one-arm-fly",
+    "name": "One-arm butterfly",
+    "stroke": "butterfly",
+    "level": "improving",
+    "gear": [
+      "fins"
+    ],
+    "focus": "arm timing",
+    "summary": "Swim butterfly with one arm while the other stays forward, to learn timing without exhausting yourself.",
+    "steps": [
+      "One arm stays stretched in front.",
+      "The other arm pulls and swings over the water, timed with two dolphin kicks.",
+      "Switch arms each length."
+    ],
+    "cues": [
+      "Breathe to the side or forward, low.",
+      "Keep the body wave going."
+    ],
+    "sources": [
+      "se_butterfly"
+    ],
+    "status": "draft",
+    "relations": {
+      "progressionOf": [
+        "dolphin-kick"
+      ],
+      "fixes": [
+        "fatigue_early"
+      ]
+    },
+    "note": "The technique this drill practises comes from the cited page. The drill itself is standard coaching practice and still needs a source that describes it."
+  }
+]

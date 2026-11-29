@@ -1,0 +1,913 @@
+[
+  {
+    "id": "stroke-freestyle",
+    "slug": "freestyle",
+    "key": "freestyle",
+    "name": "Freestyle",
+    "aka": [
+      "Front crawl",
+      "Crawl"
+    ],
+    "level": "beginner",
+    "summary": "The most popular stroke. You lie face-down, pull with alternating arms, kick with long legs, and turn your head to the side to breathe.",
+    "met": {
+      "recreational": 5.8,
+      "vigorous": 9.8,
+      "compendiumCodes": [
+        "18240",
+        "18230"
+      ]
+    },
+    "bodyAreas": [
+      "shoulders",
+      "back",
+      "chest",
+      "arms",
+      "core",
+      "legs"
+    ],
+    "goals": [
+      "fitness",
+      "calorie_burn",
+      "endurance",
+      "speed"
+    ],
+    "gear": [
+      "goggles"
+    ],
+    "muscles": {
+      "primary": [
+        "latissimus_dorsi",
+        "pectoralis_major",
+        "triceps",
+        "deltoids"
+      ],
+      "secondary": [
+        "biceps",
+        "forearms",
+        "rectus_abdominis",
+        "quadriceps",
+        "hamstrings"
+      ],
+      "sources": [
+        "stirn2011",
+        "ikuta2012",
+        "martens2015_variability",
+        "kwok2023"
+      ],
+      "status": "verified",
+      "note": "Named in muscle-activity (EMG) studies of front crawl. Activation varies a lot between swimmers, so this is a guide, not a fixed pattern."
+    },
+    "steps": [
+      {
+        "text": "Float on your front with your face in the water, stretching your body as long as possible.",
+        "sources": [
+          "se_front_crawl"
+        ],
+        "depth": "basic",
+        "status": "verified"
+      },
+      {
+        "text": "Keep your legs long with toes pointed and kick up and down, alternating, with floppy ankles so your feet work like flippers. Kick fast and keep it going.",
+        "sources": [
+          "se_front_crawl"
+        ],
+        "depth": "basic",
+        "status": "verified"
+      },
+      {
+        "text": "Start with both arms stretched in front. Pull one arm under your body all the way to your thigh, lift it out, and sweep it over the water to enter in front of your head.",
+        "sources": [
+          "se_front_crawl"
+        ],
+        "depth": "basic",
+        "status": "verified"
+      },
+      {
+        "text": "Keep the arms moving continuously: as one arm enters the water, the other is ready to come out at the thigh.",
+        "sources": [
+          "se_front_crawl"
+        ],
+        "depth": "basic",
+        "status": "verified"
+      },
+      {
+        "text": "To breathe, turn your head to the side when one arm is stretched in front and the other is at your thigh. Keep one ear in the water, then return your face to the water as the arm sweeps over, and breathe out.",
+        "sources": [
+          "se_front_crawl"
+        ],
+        "depth": "basic",
+        "status": "verified"
+      },
+      {
+        "text": "Many swimmers breathe every three or five arm strokes. Breathe out underwater rather than holding your breath, either as a gentle trickle or all at once, through your mouth, nose or both.",
+        "sources": [
+          "se_front_crawl_breathing"
+        ],
+        "depth": "deep",
+        "status": "verified"
+      },
+      {
+        "text": "Turn your head to the side with your body's rotation instead of lifting it forward. The bow wave your head makes leaves a pocket of air to breathe into.",
+        "sources": [
+          "se_front_crawl_breathing"
+        ],
+        "depth": "deep",
+        "status": "verified"
+      },
+      {
+        "text": "While you breathe, the front arm stays extended in line with your shoulder, about 20–30 cm under the water, with the elbow higher than the wrist and the wrist higher than the fingertips. Your face goes back in before that hand starts its pull.",
+        "sources": [
+          "se_front_crawl_breathing"
+        ],
+        "depth": "deep",
+        "status": "verified"
+      }
+    ],
+    "benefits": [
+      {
+        "text": "Muscle-activity studies of front crawl find the chest (pectoralis major), the large back muscle (latissimus dorsi) and the triceps working hard, with the shoulders powering the arm recovery and the stomach muscles steadying the trunk.",
+        "sources": [
+          "stirn2011",
+          "ikuta2012",
+          "martens2015_variability"
+        ],
+        "depth": "basic",
+        "status": "verified"
+      },
+      {
+        "text": "Effort is about 5.8 METs at a slow, recreational pace and about 9.8 METs when swum fast.",
+        "sources": [
+          "compendium2024"
+        ],
+        "depth": "basic",
+        "status": "verified"
+      },
+      {
+        "text": "In a 2024 meta-analysis of studies covering 2.6 million adults, swimming was linked to a 24% lower risk of death from any cause, along with better body fat and blood fat (lipid) levels. These are observational studies, so they show a link, not proof that swimming is the cause.",
+        "sources": [
+          "oja2024"
+        ],
+        "depth": "deep",
+        "status": "verified"
+      },
+      {
+        "text": "Most muscle-activity research on front crawl has measured the arms and shoulders. Leg and trunk muscles also contribute, but they're less studied.",
+        "sources": [
+          "kwok2023"
+        ],
+        "depth": "deep",
+        "status": "verified"
+      }
+    ],
+    "mistakes": [
+      {
+        "fault": "Lifting your head forward to breathe.",
+        "fix": "Turn your head to the side as your body rotates, keeping one ear in the water.",
+        "drillSlug": "side-kick",
+        "sources": [
+          "se_front_crawl_breathing",
+          "se_front_crawl"
+        ],
+        "status": "verified"
+      },
+      {
+        "fault": "Holding your breath underwater, then gasping.",
+        "fix": "Breathe out underwater, gently or all at once, so you're ready to breathe in when you turn.",
+        "drillSlug": "bobs",
+        "sources": [
+          "se_front_crawl_breathing"
+        ],
+        "status": "verified"
+      },
+      {
+        "fault": "Stiff ankles and short, slow kicks.",
+        "fix": "Keep your legs long and ankles floppy, and kick fast and continuously.",
+        "drillSlug": "kick-on-board",
+        "sources": [
+          "se_front_crawl"
+        ],
+        "status": "verified"
+      }
+    ],
+    "firstSession": "Swim 4 × 25 m (one pool length) with 30–60 seconds rest after each. Stop and stand whenever you need to.",
+    "safety": [
+      {
+        "text": "Shoulder pain is the most common injury among competitive swimmers, and a past shoulder injury is one of the better-supported risk factors. If a shoulder hurts, cut back and get it checked rather than swimming through it.",
+        "sources": [
+          "wanivenhaus2012",
+          "hill2015_shoulder"
+        ],
+        "depth": "basic",
+        "status": "verified"
+      },
+      {
+        "text": "Don't swim alone, and don't drink alcohol before swimming. The WHO lists both as behaviours that raise drowning risk.",
+        "sources": [
+          "who_drowning"
+        ],
+        "depth": "basic",
+        "status": "verified"
+      }
+    ],
+    "drillSlugs": [
+      "bobs",
+      "kick-on-board",
+      "side-kick",
+      "catch-up"
+    ],
+    "media": [
+      {
+        "src": "media/strokes/freestyle-2.gif",
+        "type": "animation",
+        "angle": "side",
+        "alt": "Animated swimmer doing freestyle, seen from the side at the waterline: arms alternate over the water while the legs kick.",
+        "credit": {
+          "title": "Freestyle swimming2 without text.gif",
+          "author": "fxqf",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "url": "https://commons.wikimedia.org/wiki/File:Freestyle_swimming2_without_text.gif"
+        }
+      },
+      {
+        "src": "media/strokes/freestyle-1.gif",
+        "type": "animation",
+        "angle": "above",
+        "alt": "Animated swimmer doing freestyle, seen from above: the body rolls side to side as each arm reaches forward.",
+        "credit": {
+          "title": "Freestyle swimming.gif",
+          "author": "fxqf",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "url": "https://commons.wikimedia.org/wiki/File:Freestyle_swimming.gif"
+        }
+      },
+      {
+        "src": "media/strokes/freestyle-3.gif",
+        "type": "animation",
+        "angle": "front",
+        "alt": "Animated swimmer doing freestyle, seen from the front at an angle, turning the head to breathe.",
+        "credit": {
+          "title": "Freestyle swimming3 without text.gif",
+          "author": "fxqf",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "url": "https://commons.wikimedia.org/wiki/File:Freestyle_swimming3_without_text.gif"
+        }
+      }
+    ]
+  },
+  {
+    "id": "stroke-backstroke",
+    "slug": "backstroke",
+    "key": "backstroke",
+    "name": "Backstroke",
+    "aka": [
+      "Back crawl"
+    ],
+    "level": "improving",
+    "summary": "Freestyle on your back. Your face stays out of the water so you can breathe freely, but Swim England rates it one of the harder strokes, second only to butterfly.",
+    "met": {
+      "recreational": 4.8,
+      "vigorous": 9.5,
+      "compendiumCodes": [
+        "18255",
+        "18250"
+      ]
+    },
+    "bodyAreas": [
+      "shoulders",
+      "back",
+      "arms",
+      "core",
+      "legs"
+    ],
+    "goals": [
+      "fitness",
+      "low_impact",
+      "technique"
+    ],
+    "gear": [
+      "none"
+    ],
+    "muscles": {
+      "primary": [
+        "latissimus_dorsi",
+        "deltoids",
+        "triceps"
+      ],
+      "secondary": [
+        "rotator_cuff",
+        "trapezius",
+        "rectus_abdominis",
+        "quadriceps"
+      ],
+      "sources": [
+        "martens2015_review"
+      ],
+      "status": "draft",
+      "note": "No open muscle-activity study of backstroke swimming itself (rather than starts and turns) found yet. This list comes from coaching knowledge and still needs a source."
+    },
+    "steps": [
+      {
+        "text": "Float on your back with your ears just in the water and your eyes looking up, and stretch your body as long as possible.",
+        "sources": [
+          "se_backstroke"
+        ],
+        "depth": "basic",
+        "status": "verified"
+      },
+      {
+        "text": "Keep your legs long with pointed toes and kick up and down, alternating, with floppy ankles. Keep your knees under the water, with your toes making a small splash. Kick fast and keep it going.",
+        "sources": [
+          "se_backstroke"
+        ],
+        "depth": "basic",
+        "status": "verified"
+      },
+      {
+        "text": "Start with your arms down by your sides. Bring one straight arm out of the water and over the top in an arc, and put it in the water little finger first, keeping the arm straight.",
+        "sources": [
+          "se_backstroke"
+        ],
+        "depth": "basic",
+        "status": "verified"
+      },
+      {
+        "text": "Pull that arm under the water all the way to your thigh. Keep the arms moving continuously: as one arm enters, the other is ready to come out at the thigh.",
+        "sources": [
+          "se_backstroke"
+        ],
+        "depth": "basic",
+        "status": "verified"
+      },
+      {
+        "text": "Breathe regularly whenever you need to, at least once each stroke cycle.",
+        "sources": [
+          "se_backstroke"
+        ],
+        "depth": "basic",
+        "status": "verified"
+      },
+      {
+        "text": "Picture lying on a clock face with your head at 12. Your right arm enters at 11 o'clock and your left arm at 1 o'clock, in line with your shoulders, little finger first with the palm facing out.",
+        "sources": [
+          "se_backstroke_arms"
+        ],
+        "depth": "deep",
+        "status": "verified"
+      },
+      {
+        "text": "As an arm enters, your body rotates toward it. The arm bends to about 90° so your palm and forearm face your feet, then pushes the water toward your hip. The thumb or back of the wrist leaves the water first.",
+        "sources": [
+          "se_backstroke_arms"
+        ],
+        "depth": "deep",
+        "status": "verified"
+      }
+    ],
+    "benefits": [
+      {
+        "text": "Your face stays out of the water, so you can breathe whenever you need to.",
+        "sources": [
+          "se_backstroke"
+        ],
+        "depth": "basic",
+        "status": "verified"
+      },
+      {
+        "text": "Effort is about 4.8 METs at a recreational pace and 9.5 METs in training or racing.",
+        "sources": [
+          "compendium2024"
+        ],
+        "depth": "basic",
+        "status": "verified"
+      },
+      {
+        "text": "The arms provide most of the push in backstroke, so improving your arm technique makes the biggest difference.",
+        "sources": [
+          "se_backstroke_arms"
+        ],
+        "depth": "deep",
+        "status": "verified"
+      }
+    ],
+    "mistakes": [
+      {
+        "fault": "Hips sinking, as if sitting in a chair.",
+        "fix": "Keep your ears just in the water, look straight up, and stretch your body long.",
+        "drillSlug": "back-kick",
+        "sources": [
+          "se_backstroke"
+        ],
+        "status": "verified"
+      },
+      {
+        "fault": "Knees breaking the surface when you kick.",
+        "fix": "Keep your knees under the water so only your toes make a small splash.",
+        "drillSlug": "back-kick",
+        "sources": [
+          "se_backstroke"
+        ],
+        "status": "verified"
+      },
+      {
+        "fault": "Arms entering behind your head or crossing over.",
+        "fix": "Enter at 11 and 1 o'clock, in line with your shoulders, little finger first.",
+        "sources": [
+          "se_backstroke_arms"
+        ],
+        "status": "verified"
+      }
+    ],
+    "firstSession": "Kick on your back for 4 × 25 m, then swim 4 × 25 m backstroke, resting 30–60 seconds after each length.",
+    "safety": [
+      {
+        "text": "Don't swim alone, and don't drink alcohol before swimming. The WHO lists both as behaviours that raise drowning risk.",
+        "sources": [
+          "who_drowning"
+        ],
+        "depth": "basic",
+        "status": "verified"
+      }
+    ],
+    "drillSlugs": [
+      "back-kick"
+    ],
+    "media": [
+      {
+        "src": "media/strokes/backstroke-1.gif",
+        "type": "animation",
+        "angle": "side",
+        "alt": "Animated swimmer doing backstroke, seen from the side: straight arms circle over the water while the legs kick.",
+        "credit": {
+          "title": "Backstroke.gif",
+          "author": "fxqf",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "url": "https://commons.wikimedia.org/wiki/File:Backstroke.gif"
+        }
+      },
+      {
+        "src": "media/strokes/backstroke-2.gif",
+        "type": "animation",
+        "angle": "above",
+        "alt": "Animated swimmer doing backstroke, seen from above: arms enter the water above the head, little finger first.",
+        "credit": {
+          "title": "Backstroke2.gif",
+          "author": "fxqf",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "url": "https://commons.wikimedia.org/wiki/File:Backstroke2.gif"
+        }
+      },
+      {
+        "src": "media/strokes/backstroke-3.gif",
+        "type": "animation",
+        "angle": "front",
+        "alt": "Animated swimmer doing backstroke, seen head-on from the front.",
+        "credit": {
+          "title": "Backstroke3.gif",
+          "author": "fxqf, 申皓",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "url": "https://commons.wikimedia.org/wiki/File:Backstroke3.gif"
+        }
+      }
+    ]
+  },
+  {
+    "id": "stroke-breaststroke",
+    "slug": "breaststroke",
+    "key": "breaststroke",
+    "name": "Breaststroke",
+    "aka": [
+      "Frog stroke"
+    ],
+    "level": "beginner",
+    "summary": "A rhythmic stroke you breathe on every cycle: pull, breathe, kick, glide. Most of the push comes from the kick.",
+    "met": {
+      "recreational": 5.3,
+      "vigorous": 10.3,
+      "compendiumCodes": [
+        "18265",
+        "18260"
+      ]
+    },
+    "bodyAreas": [
+      "chest",
+      "arms",
+      "shoulders",
+      "hips",
+      "legs"
+    ],
+    "goals": [
+      "learn_to_swim",
+      "fitness",
+      "low_impact"
+    ],
+    "gear": [
+      "goggles"
+    ],
+    "muscles": {
+      "primary": [
+        "pectoralis_major",
+        "triceps",
+        "adductors",
+        "quadriceps",
+        "gluteus"
+      ],
+      "secondary": [
+        "biceps",
+        "deltoids",
+        "hamstrings",
+        "calves"
+      ],
+      "sources": [
+        "conceicao2014",
+        "nicol2022_breaststroke"
+      ],
+      "status": "draft",
+      "note": "Upper-body muscles (pectoralis major, triceps, biceps, front deltoid) are confirmed by EMG (Conceição 2014). The leg muscles come from coaching knowledge; no open leg EMG source found yet."
+    },
+    "steps": [
+      {
+        "text": "Float on your front with your face in the water, hands together, stretching your body as long as possible.",
+        "sources": [
+          "se_breaststroke"
+        ],
+        "depth": "basic",
+        "status": "verified"
+      },
+      {
+        "text": "Arms: with thumbs pointing down, press both hands out and round. Then turn your thumbs up and draw your hands together in a small circle in front of your shoulders.",
+        "sources": [
+          "se_breaststroke"
+        ],
+        "depth": "basic",
+        "status": "verified"
+      },
+      {
+        "text": "Lift your head to breathe in as your arms come together, then stretch your arms out in front and put your face back in the water to breathe out.",
+        "sources": [
+          "se_breaststroke"
+        ],
+        "depth": "basic",
+        "status": "verified"
+      },
+      {
+        "text": "Legs: bend your knees slowly and bring your feet toward your bottom. Turn your feet outward, then kick back and slightly down and snap your feet together.",
+        "sources": [
+          "se_breaststroke"
+        ],
+        "depth": "basic",
+        "status": "verified"
+      },
+      {
+        "text": "Breathe every stroke and keep the rhythm: pull, breathe, kick, glide.",
+        "sources": [
+          "se_breaststroke"
+        ],
+        "depth": "basic",
+        "status": "verified"
+      },
+      {
+        "text": "As your heels come up, keep the soles of your feet facing the ceiling, with your knees a little wider than your hips. Think 'heels to bottom', not 'knees to chest'.",
+        "sources": [
+          "se_breaststroke_kick"
+        ],
+        "depth": "deep",
+        "status": "verified"
+      },
+      {
+        "text": "Keep your feet flat and turned out during the kick, not floppy, and finish with legs together, stretched and toes pointed.",
+        "sources": [
+          "se_breaststroke_kick"
+        ],
+        "depth": "deep",
+        "status": "verified"
+      }
+    ],
+    "benefits": [
+      {
+        "text": "You breathe on every stroke, which many people find reassuring.",
+        "sources": [
+          "se_breaststroke"
+        ],
+        "depth": "basic",
+        "status": "verified"
+      },
+      {
+        "text": "Effort is about 5.3 METs at a recreational pace and 10.3 METs in training or racing.",
+        "sources": [
+          "compendium2024"
+        ],
+        "depth": "basic",
+        "status": "verified"
+      },
+      {
+        "text": "The kick gives most of the push, and it's the most technical kick of the four main strokes.",
+        "sources": [
+          "se_breaststroke_kick"
+        ],
+        "depth": "deep",
+        "status": "verified"
+      },
+      {
+        "text": "Muscle-activity measurements during a 200 m breaststroke show the chest, triceps, biceps and front of the shoulder all working, and all of them tire toward the end.",
+        "sources": [
+          "conceicao2014"
+        ],
+        "depth": "deep",
+        "status": "verified"
+      }
+    ],
+    "mistakes": [
+      {
+        "fault": "Keeping your head up the whole time.",
+        "fix": "Put your face back in the water after each breath and breathe out there.",
+        "sources": [
+          "se_breaststroke"
+        ],
+        "status": "verified"
+      },
+      {
+        "fault": "Pulling your knees up to your chest.",
+        "fix": "Bring your heels to your bottom instead, knees just wider than your hips.",
+        "drillSlug": "breaststroke-kick-board",
+        "sources": [
+          "se_breaststroke_kick"
+        ],
+        "status": "verified"
+      },
+      {
+        "fault": "Floppy feet during the kick.",
+        "fix": "Turn your feet out and keep them flat as you push back.",
+        "drillSlug": "breaststroke-kick-board",
+        "sources": [
+          "se_breaststroke_kick"
+        ],
+        "status": "verified"
+      },
+      {
+        "fault": "Rushing with no glide.",
+        "fix": "Stick to pull, breathe, kick, glide, and let the glide happen.",
+        "sources": [
+          "se_breaststroke"
+        ],
+        "status": "verified"
+      }
+    ],
+    "firstSession": "Hold the wall and practise the kick for a few minutes, then swim 4 × 25 m with 30–60 seconds rest.",
+    "safety": [
+      {
+        "text": "Breaststroke swimmers report knee pain more often than other swimmers (known as breaststroker's knee). Most of this evidence comes from competitive swimmers. If your knee aches, shorten your sessions and mix in other strokes.",
+        "sources": [
+          "wanivenhaus2012"
+        ],
+        "depth": "basic",
+        "status": "verified"
+      },
+      {
+        "text": "Don't swim alone, and don't drink alcohol before swimming. The WHO lists both as behaviours that raise drowning risk.",
+        "sources": [
+          "who_drowning"
+        ],
+        "depth": "basic",
+        "status": "verified"
+      }
+    ],
+    "drillSlugs": [
+      "breaststroke-kick-board",
+      "bobs"
+    ],
+    "media": [
+      {
+        "src": "media/strokes/breaststroke-2.gif",
+        "type": "animation",
+        "angle": "side",
+        "alt": "Animated swimmer doing breaststroke, seen from the side: pull, breathe, kick, then glide.",
+        "credit": {
+          "title": "Breaststroke2.gif",
+          "author": "fxqf",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "url": "https://commons.wikimedia.org/wiki/File:Breaststroke2.gif"
+        }
+      },
+      {
+        "src": "media/strokes/breaststroke-3.gif",
+        "type": "animation",
+        "angle": "above",
+        "alt": "Animated swimmer doing breaststroke, seen from above: hands sweep out and round, legs whip round and snap together.",
+        "credit": {
+          "title": "Breaststroke3.gif",
+          "author": "fxqf",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "url": "https://commons.wikimedia.org/wiki/File:Breaststroke3.gif"
+        }
+      },
+      {
+        "src": "media/strokes/breaststroke-1.gif",
+        "type": "animation",
+        "angle": "front",
+        "alt": "Animated swimmer doing breaststroke, seen head-on: the head lifts to breathe as the hands come together.",
+        "credit": {
+          "title": "Breaststroke.gif",
+          "author": "fxqf",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "url": "https://commons.wikimedia.org/wiki/File:Breaststroke.gif"
+        }
+      }
+    ]
+  },
+  {
+    "id": "stroke-butterfly",
+    "slug": "butterfly",
+    "key": "butterfly",
+    "name": "Butterfly",
+    "aka": [
+      "Fly"
+    ],
+    "level": "experienced",
+    "summary": "Both arms swing over the water together while your body moves in a wave and your legs kick together. Swim England calls it the hardest stroke to learn and the most tiring.",
+    "met": {
+      "vigorous": 13.8,
+      "compendiumCodes": [
+        "18270"
+      ]
+    },
+    "bodyAreas": [
+      "shoulders",
+      "back",
+      "chest",
+      "arms",
+      "legs"
+    ],
+    "goals": [
+      "fitness",
+      "calorie_burn",
+      "speed",
+      "technique"
+    ],
+    "gear": [
+      "goggles",
+      "fins"
+    ],
+    "muscles": {
+      "primary": [
+        "latissimus_dorsi",
+        "pectoralis_major",
+        "triceps",
+        "deltoids"
+      ],
+      "secondary": [
+        "biceps",
+        "hamstrings",
+        "calves"
+      ],
+      "sources": [
+        "qi2023_butterfly",
+        "yamakawa2025_butterfly"
+      ],
+      "status": "verified",
+      "note": "Named in muscle-activity (EMG) studies of butterfly. Trunk muscles weren't measured in these studies."
+    },
+    "steps": [
+      {
+        "text": "Float on your front with your face in the water, stretching your body as long as possible.",
+        "sources": [
+          "se_butterfly"
+        ],
+        "depth": "basic",
+        "status": "verified"
+      },
+      {
+        "text": "Ripple your body from head to toes in a whipping motion, bending and straightening your knees. Keep your legs and feet together and push down on the water with the tops of your feet, just under the surface.",
+        "sources": [
+          "se_butterfly"
+        ],
+        "depth": "basic",
+        "status": "verified"
+      },
+      {
+        "text": "Put both hands in the water at the same time, in line with your shoulders. Pull both arms under your body to your hips, then swing them forward over the water to start again.",
+        "sources": [
+          "se_butterfly"
+        ],
+        "depth": "basic",
+        "status": "verified"
+      },
+      {
+        "text": "Push your chin forward to breathe in toward the end of the pull. As your arms sweep over the water, put your face back in and breathe out.",
+        "sources": [
+          "se_butterfly"
+        ],
+        "depth": "basic",
+        "status": "verified"
+      },
+      {
+        "text": "Kick twice for every arm cycle: once as the arms start the pull and once toward the end. Think 'kick your arms in, kick your arms out'.",
+        "sources": [
+          "se_butterfly"
+        ],
+        "depth": "basic",
+        "status": "verified"
+      }
+    ],
+    "benefits": [
+      {
+        "text": "The most intense stroke: about 13.8 METs.",
+        "sources": [
+          "compendium2024"
+        ],
+        "depth": "basic",
+        "status": "verified"
+      },
+      {
+        "text": "Muscle-activity studies of butterfly highlight the large back muscle (latissimus dorsi), chest, triceps and front of the shoulder, with the hamstrings and calves working in the kick.",
+        "sources": [
+          "qi2023_butterfly",
+          "yamakawa2025_butterfly"
+        ],
+        "depth": "deep",
+        "status": "verified"
+      }
+    ],
+    "mistakes": [
+      {
+        "fault": "Lifting your head high to breathe.",
+        "fix": "Push your chin forward, not up, toward the end of the pull.",
+        "sources": [
+          "se_butterfly"
+        ],
+        "status": "verified"
+      },
+      {
+        "fault": "Kicking only from the knees.",
+        "fix": "Make the wave travel from your head to your toes, with legs and feet together.",
+        "drillSlug": "dolphin-kick",
+        "sources": [
+          "se_butterfly"
+        ],
+        "status": "verified"
+      },
+      {
+        "fault": "Trying long distances too soon.",
+        "fix": "Butterfly takes a lot of energy, so swim short bits with good form, then switch strokes.",
+        "drillSlug": "one-arm-fly",
+        "sources": [
+          "se_butterfly"
+        ],
+        "status": "draft"
+      }
+    ],
+    "firstSession": "Only once you're comfortable with freestyle: 6 × 10–15 m of dolphin kick with fins, then a few strokes of one-arm fly. Rest as long as you need.",
+    "safety": [
+      {
+        "text": "Overuse injuries of the shoulder, knee and lower back are common in swimmers. Butterfly is the most demanding stroke, so build up slowly and stop if your shoulders or back hurt.",
+        "sources": [
+          "trinidad2021",
+          "se_butterfly"
+        ],
+        "depth": "basic",
+        "status": "verified"
+      }
+    ],
+    "drillSlugs": [
+      "dolphin-kick",
+      "one-arm-fly"
+    ],
+    "media": [
+      {
+        "src": "media/strokes/butterfly-2.gif",
+        "type": "animation",
+        "angle": "above",
+        "alt": "Animated swimmer doing butterfly, seen from above: both arms sweep together while the body waves.",
+        "credit": {
+          "title": "Butterfly stroke3 without text.gif",
+          "author": "fxqf",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "url": "https://commons.wikimedia.org/wiki/File:Butterfly_stroke3_without_text.gif"
+        }
+      },
+      {
+        "src": "media/strokes/butterfly-1.gif",
+        "type": "animation",
+        "angle": "front",
+        "alt": "Animated swimmer doing butterfly, seen head-on: both arms swing forward over the water as the chin pushes forward to breathe.",
+        "credit": {
+          "title": "Butterfly stroke without text.gif",
+          "author": "fxqf, 申皓",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "url": "https://commons.wikimedia.org/wiki/File:Butterfly_stroke_without_text.gif"
+        }
+      }
+    ]
+  }
+]
