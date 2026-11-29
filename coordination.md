@@ -462,3 +462,4 @@ export interface SwimDrill {
   - **UI:** live-updating form; summary of sessions, minutes a week against the WHO bar and calories; "Swap drill" per session (same-stroke plus TF-IDF options); Copy link (all settings and swaps in the URL); Print stylesheet. Drill links open the drawer.
   - **Defaults:** the planner starts from the reader's "I'm …" level. Standing drills (bobs) are excluded from lap sessions.
   - 51 tests pass; build and lint are clean. Checked in the browser on desktop and phone with no console errors. The printed layout hasn't been checked visually yet.
+- **2026-11-30 (Antigravity):** Initialised git on branch main and committed the project in 5 commits. Build, tests and lint pass.
