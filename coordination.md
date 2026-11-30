@@ -1,4 +1,4 @@
-# KuuKyaMel (formerly SwimCoach) — Project Coordination & Architecture Spec (Claude + Antigravity)
+# KuuKyaMal (formerly SwimCoach) — Project Coordination & Architecture Spec (Claude + Antigravity)
 
 > **Purpose:** Shared source of truth for building a swimming-focused web app inspired by [FormCoach](https://smtthese.github.io/formcoach/#/), incorporating swimming form/biomechanics, speed/pacing, fatigue, and general training datasets.
 > **Workspace:** `c:\Users\thukh\OneDrive\Desktop\Random Projects\Swimming`
@@ -453,7 +453,7 @@ Split by file ownership, so the two agents never edit the same files at once.
 **Done = v1.0:** both logs are complete; build, tests and lint are clean; and Claude has run a final review.
 
 ## 6. Decisions (Locked 2026-11-29)
-0. **Renamed (2026-11-30):** the app is now **KuuKyaMel** (npm package `kuukyamel`). Older entries below say "SwimCoach"; they refer to the same app. Browser storage keys keep the `swimcoach:` prefix on purpose, so existing users keep their settings and planner progress.
+0. **Renamed (2026-11-30):** the app is now **KuuKyaMal** (npm package `kuukyamal`). Older entries below say "SwimCoach"; they refer to the same app. Browser storage keys keep the `swimcoach:` prefix on purpose, so existing users keep their settings and planner progress.
 1. **App Name:** ✅ `SwimCoach`.
 2. **Dataset Ingestion Mode:** ✅ Curated JSON seed + repeatable `scripts/` pipeline that raw CSVs (Kaggle/Zenodo/Figshare) can be fed into later. No raw downloads required for Phase 1.
 3. **Phase 2 Scope:** ✅ MVP stays strictly static (Library, Planner, Insights, Dataset, About/Credits). `.FIT` uploader and pose check deferred to post-MVP.
@@ -645,8 +645,9 @@ Split by file ownership, so the two agents never edit the same files at once.
     - There are no drill visuals.
     - Planner sessions 11–20 are interpolated (Swim England's are member-only).
   - **Ideas for after v1.0:** commission or draw higher-resolution stroke art; drill illustrations; replace the remaining drafts if new studies appear; optional sharing of planner progress.
-- **2026-11-30 (Claude):** **Renamed SwimCoach → KuuKyaMel** at the user's request, and **tagged `v1.0`**.
-  - Visible name: tab title, sidebar brand, top-bar brand and its aria-label, README, code comments, source notes. npm package is `kuukyamel`; the dev config is `kuukyamel-dev`.
+- **2026-11-30 (Claude):** **Renamed SwimCoach → KuuKyaMal** at the user's request, and **tagged `v1.0`**.
+  - Visible name: tab title, sidebar brand, top-bar brand and its aria-label, README, code comments, source notes. npm package is `kuukyamal`; the dev config is `kuukyamal-dev`.
   - Browser storage keys keep the `swimcoach:` prefix on purpose, so existing settings and planner progress survive.
   - This touched Antigravity-owned files (`Sidebar.tsx`, `TopBar.tsx`, `BrandMark.tsx`, `index.html`, `launch.json`) for the name only.
   - Build (12/12), 66 tests and lint pass; checked in the browser with no "SwimCoach" text left on the page.
+- **2026-11-30 (Claude):** **Renamed KuuKyaMel → KuuKyaMal** (with an "a") to match the GitHub repository `EsteriT/KuuKyaMal`. npm package `kuukyamal`, dev config `kuukyamal-dev`. Storage keys are unchanged (`swimcoach:`). Build, 66 tests and lint pass; checked in the browser. Pushed to `origin/main` at the user's request. The `v1.0` tag still points to the earlier commit `45a0487`, which carries the old "KuuKyaMel" spelling.

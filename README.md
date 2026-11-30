@@ -1,4 +1,4 @@
-# KuuKyaMel
+# KuuKyaMal
 
 A static swimming how-to guide and reference for every level, from first swim to experienced. See `coordination.md` for the full plan.
 

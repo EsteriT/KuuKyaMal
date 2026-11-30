@@ -1,4 +1,4 @@
-/** KuuKyaMel mark: two flat wave lines on a rounded tile. Matches public/favicon.svg. */
+/** KuuKyaMal mark: two flat wave lines on a rounded tile. Matches public/favicon.svg. */
 export function BrandMark({ size = 26 }: { size?: number }) {
   return (
     <svg width={size} height={size} viewBox="0 0 32 32" aria-hidden="true" className="brand-mark">
