@@ -444,6 +444,7 @@ html[data-layout='studio'] .content { padding: 28px 28px 64px; }
 .bar-fill.hard { background: var(--accent); }
 .bar-empty { height: 100%; }
 .bar-val { text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.bar-unmeasured { font-size: 13px; padding: 6px 10px; border-radius: 6px; background: var(--bg-elevated); }
 
 .weight-control { display: inline-flex; align-items: center; gap: 8px; font-size: 13px; color: var(--text-muted); }
 .weight-input { width: 76px; text-align: right; padding: 4px 8px; color: var(--text-primary); }

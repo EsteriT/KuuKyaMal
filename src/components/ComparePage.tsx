@@ -123,6 +123,7 @@ export function ComparePage({ data, onOpen }: { data: AppData; onOpen: Open }) {
           {strokes.map((s) => {
             const easy = s.met.recreational;
             const hard = s.met.vigorous;
+            const hasMet = easy !== undefined || hard !== undefined;
             const easyPct = easy ? (easy / maxMet) * 100 : 0;
             const hardPct = hard ? (hard / maxMet) * 100 : 0;
             return (
@@ -130,40 +131,46 @@ export function ComparePage({ data, onOpen }: { data: AppData; onOpen: Open }) {
                 <a className="bar-stroke" href={buildHash('/', { s: s.slug })} onClick={(e) => openStroke(e, s)}>
                   {s.name}
                 </a>
-                <div className="bar-rows">
-                  <div className="bar-row">
-                    <span className="bar-kind">Easy</span>
-                    <div className="bar-track" aria-hidden="true">
-                      {easy ? <div className="bar-fill easy" style={{ width: `${easyPct}%` }} /> : <div className="bar-empty" />}
-                    </div>
-                    <span className="bar-val">
-                      {easy ? (
-                        <>
-                          <span>{effort(easy).label}</span>{' '}
-                          <span className="mono muted">{easy.toFixed(1)} MET</span>
-                        </>
-                      ) : (
-                        <span className="muted">—</span>
-                      )}
-                    </span>
+                {!hasMet ? (
+                  <div className="bar-unmeasured muted">
+                    {effort(undefined).label} — no 2024 Compendium entry
                   </div>
-                  <div className="bar-row">
-                    <span className="bar-kind">Hard</span>
-                    <div className="bar-track" aria-hidden="true">
-                      {hard ? <div className="bar-fill hard" style={{ width: `${hardPct}%` }} /> : <div className="bar-empty" />}
+                ) : (
+                  <div className="bar-rows">
+                    <div className="bar-row">
+                      <span className="bar-kind">Easy</span>
+                      <div className="bar-track" aria-hidden="true">
+                        {easy ? <div className="bar-fill easy" style={{ width: `${easyPct}%` }} /> : <div className="bar-empty" />}
+                      </div>
+                      <span className="bar-val">
+                        {easy ? (
+                          <>
+                            <span>{effort(easy).label}</span>{' '}
+                            <span className="mono muted">{easy.toFixed(1)} MET</span>
+                          </>
+                        ) : (
+                          <span className="muted">—</span>
+                        )}
+                      </span>
                     </div>
-                    <span className="bar-val">
-                      {hard ? (
-                        <>
-                          <span>{effort(hard).label}</span>{' '}
-                          <span className="mono muted">{hard.toFixed(1)} MET</span>
-                        </>
-                      ) : (
-                        <span className="muted">—</span>
-                      )}
-                    </span>
+                    <div className="bar-row">
+                      <span className="bar-kind">Hard</span>
+                      <div className="bar-track" aria-hidden="true">
+                        {hard ? <div className="bar-fill hard" style={{ width: `${hardPct}%` }} /> : <div className="bar-empty" />}
+                      </div>
+                      <span className="bar-val">
+                        {hard ? (
+                          <>
+                            <span>{effort(hard).label}</span>{' '}
+                            <span className="mono muted">{hard.toFixed(1)} MET</span>
+                          </>
+                        ) : (
+                          <span className="muted">—</span>
+                        )}
+                      </span>
+                    </div>
                   </div>
-                </div>
+                )}
               </div>
             );
           })}
@@ -198,31 +205,38 @@ export function ComparePage({ data, onOpen }: { data: AppData; onOpen: Open }) {
           {strokes.map((s) => {
             const easyKcal = s.met.recreational ? kcal(s.met.recreational, kg, minutes) : undefined;
             const hardKcal = s.met.vigorous ? kcal(s.met.vigorous, kg, minutes) : undefined;
+            const hasKcal = easyKcal !== undefined || hardKcal !== undefined;
             return (
               <div key={s.slug} className="bar-group" role="listitem">
                 <a className="bar-stroke" href={buildHash('/', { s: s.slug })} onClick={(e) => openStroke(e, s)}>
                   {s.name}
                 </a>
-                <div className="bar-rows">
-                  <div className="bar-row">
-                    <span className="bar-kind">Easy</span>
-                    <div className="bar-track" aria-hidden="true">
-                      {easyKcal ? <div className="bar-fill easy" style={{ width: `${(easyKcal / maxKcal) * 100}%` }} /> : <div className="bar-empty" />}
-                    </div>
-                    <span className="bar-val mono">
-                      {easyKcal ? `${easyKcal} kcal` : <span className="muted">—</span>}
-                    </span>
+                {!hasKcal ? (
+                  <div className="bar-unmeasured muted">
+                    {effort(undefined).label} — no 2024 Compendium entry
                   </div>
-                  <div className="bar-row">
-                    <span className="bar-kind">Hard</span>
-                    <div className="bar-track" aria-hidden="true">
-                      {hardKcal ? <div className="bar-fill hard" style={{ width: `${(hardKcal / maxKcal) * 100}%` }} /> : <div className="bar-empty" />}
+                ) : (
+                  <div className="bar-rows">
+                    <div className="bar-row">
+                      <span className="bar-kind">Easy</span>
+                      <div className="bar-track" aria-hidden="true">
+                        {easyKcal ? <div className="bar-fill easy" style={{ width: `${(easyKcal / maxKcal) * 100}%` }} /> : <div className="bar-empty" />}
+                      </div>
+                      <span className="bar-val mono">
+                        {easyKcal ? `${easyKcal} kcal` : <span className="muted">—</span>}
+                      </span>
                     </div>
-                    <span className="bar-val mono">
-                      {hardKcal ? `${hardKcal} kcal` : <span className="muted">—</span>}
-                    </span>
+                    <div className="bar-row">
+                      <span className="bar-kind">Hard</span>
+                      <div className="bar-track" aria-hidden="true">
+                        {hardKcal ? <div className="bar-fill hard" style={{ width: `${(hardKcal / maxKcal) * 100}%` }} /> : <div className="bar-empty" />}
+                      </div>
+                      <span className="bar-val mono">
+                        {hardKcal ? `${hardKcal} kcal` : <span className="muted">—</span>}
+                      </span>
+                    </div>
                   </div>
-                </div>
+                )}
               </div>
             );
           })}

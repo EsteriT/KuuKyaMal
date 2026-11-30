@@ -21,13 +21,14 @@ function StrokeDetail({ s, data, sources, level, onOpen }: { s: Stroke; data: Ap
     ...s.steps, ...s.benefits, ...s.safety, ...s.mistakes,
   ].flatMap((c) => c.sources).concat(s.muscles.sources);
   const metForKcal = s.met.recreational ?? s.met.vigorous;
+  const hasMet = metForKcal !== undefined;
 
   return (
     <>
       <section>
         <p style={{ marginTop: 0 }}>{s.summary}</p>
         {s.media?.length > 0 && <StrokeMedia media={s.media} name={s.name} />}
-        <div className="stats">
+        <div className="stats" style={hasMet ? undefined : { gridTemplateColumns: 'repeat(2, 1fr)' }}>
           <div className="stat">
             <div className="stat-label">Difficulty</div>
             <div className="stat-text">{LEVEL_LABEL[s.level]}</div>
@@ -37,22 +38,38 @@ function StrokeDetail({ s, data, sources, level, onOpen }: { s: Stroke; data: Ap
             <div className="stat-text">
               {s.met.recreational && s.met.vigorous
                 ? `${effort(s.met.recreational).label} to ${effort(s.met.vigorous).label.toLowerCase()}`
-                : effort((s.met.recreational ?? s.met.vigorous)!).label}
+                : effort(metForKcal).label}
             </div>
-            <div className="stat-label">{s.met.recreational && s.met.vigorous ? 'easy pace → fast' : s.met.recreational ? 'easy pace' : 'any pace'}</div>
+            <div className="stat-label">
+              {!hasMet
+                ? 'no Compendium entry'
+                : s.met.recreational && s.met.vigorous
+                  ? 'easy pace → fast'
+                  : s.met.recreational
+                    ? 'easy pace'
+                    : 'any pace'}
+            </div>
           </div>
-          <div className="stat">
-            <div className="stat-label">Calories, 30 min</div>
-            <div className="stat-value">≈ {metForKcal ? kcal(metForKcal) : '—'}</div>
-            <div className="stat-label">{s.met.recreational ? 'easy pace' : 'hard pace'}, 70 kg</div>
-          </div>
+          {hasMet && (
+            <div className="stat">
+              <div className="stat-label">Calories, 30 min</div>
+              <div className="stat-value">≈ {kcal(metForKcal)}</div>
+              <div className="stat-label">{s.met.recreational ? 'easy pace' : 'hard pace'}, 70 kg</div>
+            </div>
+          )}
         </div>
         <p className="note">
-          From the 2024 Compendium of Physical Activities:{' '}
-          {s.met.recreational && <>{s.met.recreational} METs easy</>}
-          {s.met.recreational && s.met.vigorous && ', '}
-          {s.met.vigorous && <>{s.met.vigorous} METs {s.met.recreational ? 'fast' : 'general'}</>}.
-          A MET is how hard an activity is compared with sitting still. Calories are an estimate.
+          {hasMet ? (
+            <>
+              From the 2024 Compendium of Physical Activities:{' '}
+              {s.met.recreational && <>{s.met.recreational} METs easy</>}
+              {s.met.recreational && s.met.vigorous && ', '}
+              {s.met.vigorous && <>{s.met.vigorous} METs {s.met.recreational ? 'fast' : 'general'}</>}.
+              {' '}A MET is how hard an activity is compared with sitting still. Calories are an estimate.
+            </>
+          ) : (
+            "The 2024 Compendium of Physical Activities has no entry for this activity, so we don't estimate effort or calories."
+          )}
         </p>
       </section>
 
