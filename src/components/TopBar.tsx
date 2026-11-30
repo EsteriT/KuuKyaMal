@@ -29,9 +29,9 @@ export function TopBar(props: {
         <strong>{props.page}</strong>
       </div>
       <div className="topbar-right">
-        <button className="btn ghost search-trigger" onClick={props.onSearch} aria-label="Search strokes and drills">
-          <span className="search-label"><Search size={15} /><span className="label-long">Search</span></span>
-          <kbd>{isMac ? '⌘' : 'Ctrl'} K</kbd>
+        <button className="btn ghost search-trigger" onClick={props.onSearch} aria-label="Search" title="Search strokes and drills (Ctrl+K)">
+          <span className="search-label"><Search size={15} aria-hidden="true" /><span className="label-long">Search</span></span>
+          <kbd aria-hidden="true">{isMac ? '⌘' : 'Ctrl'} K</kbd>
         </button>
         <label className="me" title="Reorders the library and opens 'Go deeper' sections for you.">
           <span className="sr-only">My level</span>

@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState } from 'react';
+import { Suspense, lazy, useEffect, useMemo, useState } from 'react';
 import { loadAppData, loadPreview } from './data/load';
 import { toItems, type LibraryItem } from './lib/library';
 import { buildHash, useHashRoute } from './lib/route';
@@ -8,13 +8,14 @@ import { Sidebar } from './components/Sidebar';
 import { NAV } from './lib/nav';
 import { TopBar } from './components/TopBar';
 import { LibraryPage } from './components/LibraryPage';
-import { SourcesPage } from './components/SourcesPage';
-import { PlannerPage } from './components/PlannerPage';
-import { ComparePage } from './components/ComparePage';
-import { ToolsPage } from './components/ToolsPage';
-import { GuidesPage } from './components/GuidesPage';
-import { Drawer } from './components/Drawer';
-import { SearchModal } from './components/SearchModal';
+
+const SourcesPage = lazy(() => import('./components/SourcesPage').then((m) => ({ default: m.SourcesPage })));
+const PlannerPage = lazy(() => import('./components/PlannerPage').then((m) => ({ default: m.PlannerPage })));
+const ComparePage = lazy(() => import('./components/ComparePage').then((m) => ({ default: m.ComparePage })));
+const ToolsPage = lazy(() => import('./components/ToolsPage').then((m) => ({ default: m.ToolsPage })));
+const GuidesPage = lazy(() => import('./components/GuidesPage').then((m) => ({ default: m.GuidesPage })));
+const Drawer = lazy(() => import('./components/Drawer').then((m) => ({ default: m.Drawer })));
+const SearchModal = lazy(() => import('./components/SearchModal').then((m) => ({ default: m.SearchModal })));
 
 function previewToItems(preview: AppDataPreview): LibraryItem[] {
   const strokeAreas = new Map(preview.strokes.map((s) => [s.slug as StrokeKey, s.bodyAreas]));
@@ -168,29 +169,35 @@ export default function App() {
           onSearch={() => setSearchOpen(true)}
           onMenu={() => setMenuOpen((o) => !o)}
         />
-        <main className="content" id="main">{body}</main>
+        <main className="content" id="main">
+          <Suspense fallback={<div className="placeholder">Loading…</div>}>{body}</Suspense>
+        </main>
       </div>
       {(strokeSlug || drillSlug) && (
-        <Drawer
-          data={data}
-          error={error}
-          onRetry={retryLoad}
-          strokeSlug={strokeSlug}
-          drillSlug={drillSlug}
-          level={settings.level}
-          onClose={closeDrawer}
-          onOpen={openItem}
-        />
+        <Suspense fallback={null}>
+          <Drawer
+            data={data}
+            error={error}
+            onRetry={retryLoad}
+            strokeSlug={strokeSlug}
+            drillSlug={drillSlug}
+            level={settings.level}
+            onClose={closeDrawer}
+            onOpen={openItem}
+          />
+        </Suspense>
       )}
       {searchOpen && (
-        <SearchModal
-          items={items}
-          onClose={() => setSearchOpen(false)}
-          onPick={(i) => {
-            setSearchOpen(false);
-            navigate(buildHash('/', { [i.kind === 'stroke' ? 's' : 'd']: i.slug }), { push: true });
-          }}
-        />
+        <Suspense fallback={null}>
+          <SearchModal
+            items={items}
+            onClose={() => setSearchOpen(false)}
+            onPick={(i) => {
+              setSearchOpen(false);
+              navigate(buildHash('/', { [i.kind === 'stroke' ? 's' : 'd']: i.slug }), { push: true });
+            }}
+          />
+        </Suspense>
       )}
     </div>
   );

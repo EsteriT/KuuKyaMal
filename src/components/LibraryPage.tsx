@@ -177,7 +177,7 @@ export function LibraryPage(props: {
         </div>
       ) : (
         <div className="cards cards-minimal">
-          {groups.map((g) => {
+          {groups.map((g, idx) => {
             const head = g.head;
             return (
               <article
@@ -189,7 +189,15 @@ export function LibraryPage(props: {
                   <>
                     {head.thumb && (
                       <a className="card-thumb" href={href(head)} onClick={(e) => open(e, head)} tabIndex={-1} aria-hidden="true">
-                        <img src={import.meta.env.BASE_URL + head.thumb.src} alt="" loading="lazy" decoding="async" />
+                        <img
+                          src={import.meta.env.BASE_URL + head.thumb.src}
+                          alt=""
+                          width={320}
+                          height={180}
+                          loading={idx === 0 ? 'eager' : 'lazy'}
+                          fetchPriority={idx === 0 ? 'high' : 'low'}
+                          decoding="async"
+                        />
                       </a>
                     )}
                     <div className="card-body">
