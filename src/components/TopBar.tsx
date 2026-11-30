@@ -1,24 +1,21 @@
-import { Menu, Search } from 'lucide-react';
+import { Menu, Moon, Search, Sun } from 'lucide-react';
 import { ME_LABEL } from '../lib/labels';
-import { NAV } from '../lib/nav';
 import { buildHash } from '../lib/route';
 import type { Settings } from '../lib/settings';
 import { LEVELS, type Level } from '../types/swim';
-import { ThemePicker } from './ThemePicker';
 import { BrandMark } from './BrandMark';
 
 const isMac = typeof navigator !== 'undefined' && /Mac|iPhone|iPad/.test(navigator.userAgent);
-const LIVE_NAV = NAV.flatMap((g) => g.items).filter((i) => !i.soon);
 
 export function TopBar(props: {
   page: string;
-  current: string;
   settings: Settings;
   onSettings: (p: Partial<Settings>) => void;
   onSearch: () => void;
   onMenu: () => void;
 }) {
   const { settings, onSettings } = props;
+  const nextTheme = settings.theme === 'light' ? 'dark' : 'light';
   return (
     <header className="topbar">
       <button className="btn icon-btn menu-btn" onClick={props.onMenu} aria-label="Open menu">
@@ -28,18 +25,6 @@ export function TopBar(props: {
         <BrandMark size={22} />
         <span>SwimCoach</span>
       </a>
-      <nav className="topbar-nav" aria-label="Main">
-        {LIVE_NAV.map((item) => (
-          <a
-            key={item.path}
-            className="top-link"
-            href={buildHash(item.path)}
-            aria-current={item.path === props.current ? 'page' : undefined}
-          >
-            {item.label}
-          </a>
-        ))}
-      </nav>
       <div className="crumbs">
         <strong>{props.page}</strong>
       </div>
@@ -60,7 +45,14 @@ export function TopBar(props: {
             ))}
           </select>
         </label>
-        <ThemePicker settings={settings} onChange={onSettings} />
+        <button
+          className="btn ghost icon-btn"
+          onClick={() => onSettings({ theme: nextTheme })}
+          aria-label={`Switch to ${nextTheme} mode`}
+          title={`Switch to ${nextTheme} mode`}
+        >
+          {settings.theme === 'light' ? <Moon size={16} /> : <Sun size={16} />}
+        </button>
       </div>
     </header>
   );

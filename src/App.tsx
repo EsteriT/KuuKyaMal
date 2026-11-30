@@ -55,7 +55,7 @@ export default function App() {
   if (error) body = <div className="placeholder">Couldn't load the swimming data. {error}</div>;
   else if (!data) body = <div className="placeholder">Loading…</div>;
   else if (page.path === '/')
-    body = <LibraryPage items={items} route={route} setParams={setParams} settings={settings} onSettings={updateSettings} onOpen={openItem} activeSlug={strokeSlug ?? drillSlug} />;
+    body = <LibraryPage items={items} route={route} setParams={setParams} settings={settings} onOpen={openItem} activeSlug={strokeSlug ?? drillSlug} />;
   else if (page.path === '/sources') body = <SourcesPage data={data} />;
   else if (page.path === '/planner') body = <PlannerPage data={data} route={route} setParams={setParams} onOpen={openItem} level={settings.level} />;
   else
@@ -69,12 +69,11 @@ export default function App() {
 
   return (
     <div className="shell">
-      <Sidebar current={page.path} open={menuOpen} compact={settings.compact} />
+      <Sidebar current={page.path} open={menuOpen} />
       {menuOpen && <div className="scrim" style={{ zIndex: 34 }} onClick={() => setMenuOpen(false)} />}
       <div className="main">
         <TopBar
           page={page.label}
-          current={page.path}
           settings={settings}
           onSettings={updateSettings}
           onSearch={() => setSearchOpen(true)}
