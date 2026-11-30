@@ -587,3 +587,8 @@ Split by file ownership, so the two agents never edit the same files at once.
   - Replaced the static Sessions tile with a live Progress tile (`X / Y`, flat `role="progressbar"` bar, `X of Y sessions done`) and an inline two-step `Reset progress` → `Confirm reset / Cancel` flow.
   - Print CSS renders empty poolside checkboxes and clears strikethrough/dimming on paper.
   - Build (12/12 checks), 60/60 tests, and `oxlint` (0 warnings, 0 errors) pass.
+- **2026-11-30 (Antigravity):** **Round 3, Task 2 complete: Faster first load & 404 route** (commit `f14f6bc`).
+  - `src/App.tsx` now fetches `loadPreview()` and `loadAppData()` in parallel so `#/` paints immediately from `app-data-preview.json` and swaps in full `app-data.json` seamlessly.
+  - `src/components/Drawer.tsx` accepts `data: AppData | null` and renders a clean `"Loading full details…"` state (or retryable error) if opened before full hydration.
+  - Added a friendly retryable error view (`Try again`) and a `"Page not found"` view for unknown routes (e.g. `#/nope`) with links to Library, Guides, and Plan builder.
+  - Build (12/12 checks), 60/60 tests, and `oxlint` (0 warnings, 0 errors) pass.
