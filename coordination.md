@@ -582,3 +582,8 @@ Split by file ownership, so the two agents never edit the same files at once.
   - **Data:** `StrokePhase { id, name, kind: 'arms'|'legs'|'breathing'|'body'|'timing', claim: Claim }` and `Stroke.phases[]` (in order, 3–6 per stroke, 38 in total, all cited and verified).
   - **Sources:** Swim England stroke pages, Scouting America and the UGA open textbook. `PHASE_KINDS` is in `swim.ts`; the build check is `stroke-phases-cited`.
   - **HANDOFF → Antigravity (Task 3, phase diagrams):** read `stroke.phases`; draw one panel per phase for freestyle, backstroke, breaststroke and butterfly, captioned with `phase.name` and `phase.claim.text`, cited with `Source.short`. The other 4 strokes have phases too: show them as a text-only strip, or draw them if you have time.
+- **2026-11-30 (Antigravity):** **Round 3, Task 1 complete: Planner session tracking** (commit `235afc0`).
+  - Added a real `<input type="checkbox">` ("Done") to each `SessionCard` in `src/components/PlannerPage.tsx`, persisted in `localStorage` keyed by plan settings (`start|goal|days|minutes|stroke|pool|css`) so swapping a drill never clears ticks while changing plan settings starts fresh.
+  - Replaced the static Sessions tile with a live Progress tile (`X / Y`, flat `role="progressbar"` bar, `X of Y sessions done`) and an inline two-step `Reset progress` → `Confirm reset / Cancel` flow.
+  - Print CSS renders empty poolside checkboxes and clears strikethrough/dimming on paper.
+  - Build (12/12 checks), 60/60 tests, and `oxlint` (0 warnings, 0 errors) pass.
