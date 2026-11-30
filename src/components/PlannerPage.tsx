@@ -1,5 +1,5 @@
 import { useMemo, useState } from 'react';
-import { Check, Link2, Printer, Repeat2 } from 'lucide-react';
+import { Check, Link2, Printer, Repeat2, RotateCcw } from 'lucide-react';
 import {
   DAYS, LEVEL_START, MINUTES, START_LEVEL, buildPlan, cssFromTrials, formatPace, inputFromParams, inputToParams,
   parsePace, swapOptions, type PlanInput, type PlanSession, type PlanStroke,
@@ -9,6 +9,29 @@ import type { AppData, Level, Source, StrokeKey } from '../types/swim';
 
 type SetParams = (patch: Record<string, string | undefined>, opts?: { push?: boolean }) => void;
 type Open = (kind: 'stroke' | 'drill', slug: string) => void;
+
+/** Storage key excludes `swaps` so swapping a drill never clears ticks. */
+function planProgressKey(input: PlanInput): string {
+  return `swimcoach:plan-done:${input.start}|${input.goal}|${input.days}|${input.minutes}|${input.stroke}|${input.pool}|${input.css ?? ''}`;
+}
+
+function loadDone(key: string): Set<string> {
+  try {
+    const raw = JSON.parse(localStorage.getItem(key) ?? '[]');
+    return Array.isArray(raw) ? new Set(raw.filter((x): x is string => typeof x === 'string')) : new Set();
+  } catch {
+    return new Set();
+  }
+}
+
+function saveDone(key: string, done: Set<string>) {
+  try {
+    if (done.size === 0) localStorage.removeItem(key);
+    else localStorage.setItem(key, JSON.stringify([...done]));
+  } catch {
+    /* ignore storage quota / privacy mode errors */
+  }
+}
 
 function Pills<T extends string | number>(props: {
   label: string; hint?: string; value: T; options: [T, string][]; onChange: (v: T) => void;
@@ -97,17 +120,34 @@ function toSec(s: string): number | undefined {
 }
 
 function SessionCard(props: {
-  s: PlanSession; data: AppData; input: PlanInput; onSwap: (id: string, slug: string) => void; onOpen: Open;
+  s: PlanSession;
+  data: AppData;
+  input: PlanInput;
+  done: boolean;
+  onToggleDone: (id: string) => void;
+  onSwap: (id: string, slug: string) => void;
+  onOpen: Open;
 }) {
-  const { s, data, input } = props;
+  const { s, data, input, done } = props;
   const [swapOpen, setSwapOpen] = useState(false);
   const skill = s.parts.find((p) => p.kind === 'skill');
   const strokeOfDrill = skill?.drill ? (data.drills.find((d) => d.slug === skill.drill!.slug)?.stroke ?? 'freestyle') : 'freestyle';
   const options = skill?.drill ? swapOptions(data, skill.drill.slug, strokeOfDrill as StrokeKey, START_LEVEL[input.start]) : [];
   return (
-    <article className="session">
+    <article className={`session${done ? ' is-done' : ''}`}>
       <header className="session-head">
-        <h4>{s.title}</h4>
+        <div className="session-title-row">
+          <h4>{s.title}</h4>
+          <label className="session-done">
+            <input
+              type="checkbox"
+              checked={done}
+              onChange={() => props.onToggleDone(s.id)}
+              aria-label={`Mark ${s.title} as done`}
+            />
+            <span>Done</span>
+          </label>
+        </div>
         <span className="muted">
           {s.lengths > 0 ? <>{s.lengths} lengths · {s.distance}</> : s.distance}
           {s.step && <> · step {s.step.n}{s.step.extrapolated && <span className="chip warn" title="Beyond Swim England's published sessions">estimated</span>}</>}
@@ -156,7 +196,42 @@ export function PlannerPage(props: { data: AppData; route: Route; setParams: Set
   const input = useMemo(() => inputFromParams(route.params, LEVEL_START[props.level]), [route.params, props.level]);
   const plan = useMemo(() => buildPlan(data, input), [data, input]);
   const [copied, setCopied] = useState(false);
+  const progressKey = planProgressKey(input);
+  const [progress, setProgress] = useState<{ key: string; ids: Set<string> }>(() => ({
+    key: progressKey,
+    ids: loadDone(progressKey),
+  }));
+  const [confirmResetKey, setConfirmResetKey] = useState<string | null>(null);
   const sources = new Map<string, Source>(data.sources.map((s) => [s.id, s]));
+
+  // Derive ticks for the active plan settings without calling setState in an effect.
+  const doneIds = useMemo(
+    () => (progress.key === progressKey ? progress.ids : loadDone(progressKey)),
+    [progress, progressKey],
+  );
+  const confirmReset = confirmResetKey === progressKey;
+  const setConfirmReset = (on: boolean) => setConfirmResetKey(on ? progressKey : null);
+
+  const toggleDone = (id: string) => {
+    const next = new Set(doneIds);
+    if (next.has(id)) next.delete(id);
+    else next.add(id);
+    saveDone(progressKey, next);
+    setProgress({ key: progressKey, ids: next });
+    setConfirmResetKey(null);
+  };
+
+  const resetProgress = () => {
+    const empty = new Set<string>();
+    saveDone(progressKey, empty);
+    setProgress({ key: progressKey, ids: empty });
+    setConfirmResetKey(null);
+  };
+
+  const validSessionIds = new Set(plan.sessions.map((s) => s.id));
+  const doneCount = [...doneIds].filter((id) => validSessionIds.has(id)).length;
+  const totalSessions = plan.sessions.length;
+  const donePct = totalSessions > 0 ? Math.round((doneCount / totalSessions) * 100) : 0;
 
   const update = (patch: Partial<PlanInput>) => {
     const next = { ...input, ...patch };
@@ -219,7 +294,35 @@ export function PlannerPage(props: { data: AppData; route: Route; setParams: Set
 
         <section className="plan" aria-label="Your plan">
           <div className="plan-summary">
-            <div className="stat"><div className="stat-label">Sessions</div><div className="stat-value">{plan.sessions.length}</div><div className="stat-label">over 4 weeks</div></div>
+            <div className="stat">
+              <div className="stat-label">Progress</div>
+              <div className="stat-value">{doneCount} / {totalSessions}</div>
+              <div
+                className="who-bar"
+                role="progressbar"
+                aria-valuenow={doneCount}
+                aria-valuemin={0}
+                aria-valuemax={totalSessions}
+                aria-label={`${doneCount} of ${totalSessions} sessions done`}
+              >
+                <i style={{ width: `${donePct}%` }} />
+              </div>
+              <div className="stat-label">{doneCount} of {totalSessions} sessions done</div>
+              {doneCount > 0 && (
+                <div className="reset-wrap no-print">
+                  {!confirmReset ? (
+                    <button type="button" className="btn ghost small" onClick={() => setConfirmReset(true)}>
+                      <RotateCcw size={12} /> Reset progress
+                    </button>
+                  ) : (
+                    <div className="reset-confirm" role="group" aria-label="Confirm reset progress">
+                      <button type="button" className="btn small" onClick={resetProgress}>Confirm reset</button>
+                      <button type="button" className="btn ghost small" onClick={() => setConfirmReset(false)}>Cancel</button>
+                    </div>
+                  )}
+                </div>
+              )}
+            </div>
             <div className="stat">
               <div className="stat-label">Minutes a week</div>
               <div className="stat-value">{plan.weeklyMinutes}</div>
@@ -243,8 +346,16 @@ export function PlannerPage(props: { data: AppData; route: Route; setParams: Set
               <h3>Week {w}</h3>
               <div className="sessions">
                 {plan.sessions.filter((s) => s.week === w).map((s) => (
-                  <SessionCard key={s.id} s={s} data={data} input={input} onOpen={props.onOpen}
-                    onSwap={(id, slug) => update({ swaps: { ...input.swaps, [id]: slug } })} />
+                  <SessionCard
+                    key={s.id}
+                    s={s}
+                    data={data}
+                    input={input}
+                    done={doneIds.has(s.id)}
+                    onToggleDone={toggleDone}
+                    onOpen={props.onOpen}
+                    onSwap={(id, slug) => update({ swaps: { ...input.swaps, [id]: slug } })}
+                  />
                 ))}
               </div>
             </section>
