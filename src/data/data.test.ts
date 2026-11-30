@@ -105,5 +105,14 @@ describe('generated app data', () => {
       for (const t of ['fitness', 'muscles', 'joints', 'suits'] as const) expect(topics.has(t)).toBe(true);
     }
   });
+
+  it('gives every stroke 3–6 ordered, cited phases', () => {
+    const ids = new Set(app.sources.map((x) => x.id));
+    for (const st of app.strokes) {
+      expect(st.phases.length).toBeGreaterThanOrEqual(3);
+      expect(st.phases.length).toBeLessThanOrEqual(6);
+      for (const p of st.phases) p.claim.sources.forEach((id) => expect(ids.has(id)).toBe(true));
+    }
+  });
 });
 

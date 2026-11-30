@@ -92,6 +92,19 @@ export interface Media {
   credit: MediaCredit;
 }
 
+export const PHASE_KINDS = ['arms', 'legs', 'breathing', 'body', 'timing'] as const;
+export type PhaseKind = (typeof PHASE_KINDS)[number];
+
+/** One step of a stroke cycle, in order, for the phase diagrams. */
+export interface StrokePhase {
+  /** Unique within the stroke, e.g. "catch". */
+  id: string;
+  name: string;
+  kind: PhaseKind;
+  /** Plain-language description with its citation. */
+  claim: Claim;
+}
+
 export interface Stroke {
   id: string;
   slug: string;
@@ -113,6 +126,8 @@ export interface Stroke {
   drillSlugs: string[];
   /** Self-hosted demonstrations, best view first. */
   media: Media[];
+  /** The stroke cycle in order (3–6 phases). */
+  phases: StrokePhase[];
 }
 
 export interface Drill {

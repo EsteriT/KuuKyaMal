@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-30T08:50:22+00:00",
+ "generatedAt": "2026-11-30T09:25:50+00:00",
  "version": 2,
  "strokes": [
   {
@@ -291,6 +291,88 @@
       "url": "https://commons.wikimedia.org/wiki/File:Freestyle_swimming3_without_text.gif"
      }
     }
+   ],
+   "phases": [
+    {
+     "id": "catch",
+     "name": "Catch",
+     "kind": "arms",
+     "claim": {
+      "text": "The hand enters in line with the shoulder; bend the wrist and elbow slightly and press the arm down, palm facing away from you.",
+      "sources": [
+       "scouting_strokes"
+      ],
+      "depth": "basic",
+      "status": "verified"
+     }
+    },
+    {
+     "id": "pull",
+     "name": "Pull",
+     "kind": "arms",
+     "claim": {
+      "text": "Bend the elbow to about 45°, fingers pointing down, and sweep the hand down and back under your chest, then out beside your hip.",
+      "sources": [
+       "scouting_strokes"
+      ],
+      "depth": "basic",
+      "status": "verified"
+     }
+    },
+    {
+     "id": "roll",
+     "name": "Body roll",
+     "kind": "body",
+     "claim": {
+      "text": "As the hand reaches the end of the pull, the body rolls so that hip turns up towards the surface.",
+      "sources": [
+       "scouting_strokes"
+      ],
+      "depth": "basic",
+      "status": "verified"
+     }
+    },
+    {
+     "id": "recovery",
+     "name": "Recovery",
+     "kind": "arms",
+     "claim": {
+      "text": "Lift the elbow up and forward with the hand relaxed below it, then reach forward and let the fingertips enter the water.",
+      "sources": [
+       "scouting_strokes",
+       "se_front_crawl"
+      ],
+      "depth": "basic",
+      "status": "verified"
+     }
+    },
+    {
+     "id": "breathe",
+     "name": "Breathe",
+     "kind": "breathing",
+     "claim": {
+      "text": "Turn your head to the side as one arm is stretched in front and the other is at your thigh, keeping one ear in the water. Return your face as the arm sweeps over.",
+      "sources": [
+       "se_front_crawl"
+      ],
+      "depth": "basic",
+      "status": "verified"
+     }
+    },
+    {
+     "id": "kick",
+     "name": "Flutter kick",
+     "kind": "legs",
+     "claim": {
+      "text": "Kick from the hips and thighs with relaxed ankles and pointed toes, feet just under the surface.",
+      "sources": [
+       "scouting_strokes",
+       "se_front_crawl"
+      ],
+      "depth": "basic",
+      "status": "verified"
+     }
+    }
    ]
   },
   {
@@ -559,6 +641,87 @@
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "url": "https://commons.wikimedia.org/wiki/File:Backstroke3.gif"
+     }
+    }
+   ],
+   "phases": [
+    {
+     "id": "entry",
+     "name": "Entry",
+     "kind": "arms",
+     "claim": {
+      "text": "A straight arm enters the water little finger first, in line with the shoulder (11 or 1 o'clock), palm facing out.",
+      "sources": [
+       "se_backstroke_arms"
+      ],
+      "depth": "basic",
+      "status": "verified"
+     }
+    },
+    {
+     "id": "pull",
+     "name": "Pull",
+     "kind": "arms",
+     "claim": {
+      "text": "The body rotates towards the entering arm; the arm bends to about 90° and pushes the water towards the hip.",
+      "sources": [
+       "se_backstroke_arms"
+      ],
+      "depth": "basic",
+      "status": "verified"
+     }
+    },
+    {
+     "id": "exit",
+     "name": "Exit",
+     "kind": "arms",
+     "claim": {
+      "text": "Near the hip the arm straightens and leaves the water thumb or back of the wrist first.",
+      "sources": [
+       "se_backstroke_arms"
+      ],
+      "depth": "basic",
+      "status": "verified"
+     }
+    },
+    {
+     "id": "recovery",
+     "name": "Recovery",
+     "kind": "arms",
+     "claim": {
+      "text": "The straight arm swings over the top in an arc and rotates so the little finger leads back into the water.",
+      "sources": [
+       "se_backstroke",
+       "se_backstroke_arms"
+      ],
+      "depth": "basic",
+      "status": "verified"
+     }
+    },
+    {
+     "id": "kick",
+     "name": "Kick",
+     "kind": "legs",
+     "claim": {
+      "text": "Long legs with pointed toes kick up and down; knees stay under the water and the toes make a small splash.",
+      "sources": [
+       "se_backstroke"
+      ],
+      "depth": "basic",
+      "status": "verified"
+     }
+    },
+    {
+     "id": "head",
+     "name": "Head and body",
+     "kind": "body",
+     "claim": {
+      "text": "Head still and neutral, looking at the ceiling with your chin off your chest, body flat like a plank.",
+      "sources": [
+       "uga_fundamentals"
+      ],
+      "depth": "basic",
+      "status": "verified"
      }
     }
    ]
@@ -839,6 +1002,75 @@
       "url": "https://commons.wikimedia.org/wiki/File:Breaststroke.gif"
      }
     }
+   ],
+   "phases": [
+    {
+     "id": "glide",
+     "name": "Glide",
+     "kind": "body",
+     "claim": {
+      "text": "Start stretched out on your front, face in the water, hands together.",
+      "sources": [
+       "se_breaststroke"
+      ],
+      "depth": "basic",
+      "status": "verified"
+     }
+    },
+    {
+     "id": "pull",
+     "name": "Pull",
+     "kind": "arms",
+     "claim": {
+      "text": "With thumbs down, press both hands out and round; then turn the thumbs up and draw the hands together in a small circle in front of the shoulders.",
+      "sources": [
+       "se_breaststroke"
+      ],
+      "depth": "basic",
+      "status": "verified"
+     }
+    },
+    {
+     "id": "breathe",
+     "name": "Breathe",
+     "kind": "breathing",
+     "claim": {
+      "text": "Lift your head to breathe in as the arms come together, then return it to the water to breathe out.",
+      "sources": [
+       "se_breaststroke"
+      ],
+      "depth": "basic",
+      "status": "verified"
+     }
+    },
+    {
+     "id": "kick",
+     "name": "Kick",
+     "kind": "legs",
+     "claim": {
+      "text": "Bring your heels towards your bottom, turn your feet out, then kick back and slightly down and snap the feet together.",
+      "sources": [
+       "se_breaststroke",
+       "se_breaststroke_kick"
+      ],
+      "depth": "basic",
+      "status": "verified"
+     }
+    },
+    {
+     "id": "timing",
+     "name": "Timing",
+     "kind": "timing",
+     "claim": {
+      "text": "Pull, breathe, kick, glide: breathe every stroke and hold the glide before the next pull.",
+      "sources": [
+       "se_breaststroke",
+       "scouting_strokes"
+      ],
+      "depth": "basic",
+      "status": "verified"
+     }
+    }
    ]
   },
   {
@@ -1050,6 +1282,73 @@
       "url": "https://commons.wikimedia.org/wiki/File:Butterfly_stroke_without_text.gif"
      }
     }
+   ],
+   "phases": [
+    {
+     "id": "entry",
+     "name": "Entry",
+     "kind": "arms",
+     "claim": {
+      "text": "Both hands enter the water at the same time, in line with the shoulders.",
+      "sources": [
+       "se_butterfly"
+      ],
+      "depth": "basic",
+      "status": "verified"
+     }
+    },
+    {
+     "id": "pull",
+     "name": "Pull",
+     "kind": "arms",
+     "claim": {
+      "text": "Both arms pull under the body through to the hips.",
+      "sources": [
+       "se_butterfly"
+      ],
+      "depth": "basic",
+      "status": "verified"
+     }
+    },
+    {
+     "id": "breathe",
+     "name": "Breathe",
+     "kind": "breathing",
+     "claim": {
+      "text": "Push the chin forward to breathe towards the end of the pull; return the face as the arms sweep over.",
+      "sources": [
+       "se_butterfly"
+      ],
+      "depth": "basic",
+      "status": "verified"
+     }
+    },
+    {
+     "id": "recovery",
+     "name": "Recovery",
+     "kind": "arms",
+     "claim": {
+      "text": "Both arms recover together over the water surface, ready to enter again.",
+      "sources": [
+       "se_butterfly"
+      ],
+      "depth": "basic",
+      "status": "verified"
+     }
+    },
+    {
+     "id": "kick",
+     "name": "Body wave and kick",
+     "kind": "legs",
+     "claim": {
+      "text": "The body undulates from head to toes with legs together; kick twice per arm cycle, at the start and towards the end of the pull.",
+      "sources": [
+       "se_butterfly"
+      ],
+      "depth": "basic",
+      "status": "verified"
+     }
+    }
    ]
   },
   {
@@ -1221,7 +1520,74 @@
     "back-float",
     "front-float"
    ],
-   "media": []
+   "media": [],
+   "phases": [
+    {
+     "id": "glide",
+     "name": "Glide",
+     "kind": "body",
+     "claim": {
+      "text": "On your side, ear on the leading arm stretched forward, trailing arm resting along your body.",
+      "sources": [
+       "scouting_strokes"
+      ],
+      "depth": "basic",
+      "status": "verified"
+     }
+    },
+    {
+     "id": "pull",
+     "name": "Leading-arm pull",
+     "kind": "arms",
+     "claim": {
+      "text": "The leading arm pulls down towards the chest while the trailing arm slides up, so both hands meet in front of the upper chest.",
+      "sources": [
+       "scouting_strokes"
+      ],
+      "depth": "basic",
+      "status": "verified"
+     }
+    },
+    {
+     "id": "kick",
+     "name": "Scissors kick",
+     "kind": "legs",
+     "claim": {
+      "text": "Draw the heels up, move the top leg forward and the bottom leg back, then snap them together like closing scissors.",
+      "sources": [
+       "scouting_strokes"
+      ],
+      "depth": "basic",
+      "status": "verified"
+     }
+    },
+    {
+     "id": "push",
+     "name": "Trailing-arm push",
+     "kind": "arms",
+     "claim": {
+      "text": "With the kick, the trailing arm pushes back towards the feet while the leading arm reaches forward again.",
+      "sources": [
+       "scouting_strokes"
+      ],
+      "depth": "basic",
+      "status": "verified"
+     }
+    },
+    {
+     "id": "breathe",
+     "name": "Breathe",
+     "kind": "breathing",
+     "claim": {
+      "text": "Breathe in during the leading arm's pull and out during the trailing arm's push; the mouth stays out of the water.",
+      "sources": [
+       "scouting_strokes"
+      ],
+      "depth": "basic",
+      "status": "verified"
+     }
+    }
+   ]
   },
   {
    "id": "stroke-elementary-backstroke",
@@ -1392,7 +1758,77 @@
     "back-float",
     "breaststroke-kick-on-back"
    ],
-   "media": []
+   "media": [],
+   "phases": [
+    {
+     "id": "glide",
+     "name": "Glide",
+     "kind": "body",
+     "claim": {
+      "text": "On your back, legs straight and toes pointed, hands resting on your thighs.",
+      "sources": [
+       "scouting_strokes"
+      ],
+      "depth": "basic",
+      "status": "verified"
+     }
+    },
+    {
+     "id": "recover",
+     "name": "Recover",
+     "kind": "arms",
+     "claim": {
+      "text": "Slide the hands up the sides to the shoulders while the heels drop back towards you.",
+      "sources": [
+       "uga_watersafety",
+       "scouting_strokes"
+      ],
+      "depth": "basic",
+      "status": "verified"
+     }
+    },
+    {
+     "id": "extend",
+     "name": "Extend",
+     "kind": "arms",
+     "claim": {
+      "text": "Reach the arms out to the sides and the legs out into a V, making an X shape.",
+      "sources": [
+       "uga_watersafety"
+      ],
+      "depth": "basic",
+      "status": "verified"
+     }
+    },
+    {
+     "id": "push",
+     "name": "Push and snap",
+     "kind": "legs",
+     "claim": {
+      "text": "Sweep the arms down to the sides and snap the legs together at the same time, pushing the water away.",
+      "sources": [
+       "uga_watersafety",
+       "scouting_strokes"
+      ],
+      "depth": "basic",
+      "status": "verified"
+     }
+    },
+    {
+     "id": "rest",
+     "name": "Rest",
+     "kind": "timing",
+     "claim": {
+      "text": "Glide for three or four counts until you slow down, then start again. This is a resting stroke.",
+      "sources": [
+       "scouting_strokes",
+       "uga_watersafety"
+      ],
+      "depth": "basic",
+      "status": "verified"
+     }
+    }
+   ]
   },
   {
    "id": "stroke-treading-water",
@@ -1558,7 +1994,48 @@
     "eggbeater-kick",
     "back-float"
    ],
-   "media": []
+   "media": [],
+   "phases": [
+    {
+     "id": "upright",
+     "name": "Stay upright",
+     "kind": "body",
+     "claim": {
+      "text": "Keep your body upright in the water with your head above the surface.",
+      "sources": [
+       "uga_watersafety"
+      ],
+      "depth": "basic",
+      "status": "verified"
+     }
+    },
+    {
+     "id": "scull",
+     "name": "Scull",
+     "kind": "arms",
+     "claim": {
+      "text": "Hands stay under the surface, sculling the water in and out to support the upper body.",
+      "sources": [
+       "uga_watersafety"
+      ],
+      "depth": "basic",
+      "status": "verified"
+     }
+    },
+    {
+     "id": "kick",
+     "name": "Kick",
+     "kind": "legs",
+     "claim": {
+      "text": "Use a freestyle, breaststroke or eggbeater kick (breaststroke-like with the legs alternating) to push yourself up.",
+      "sources": [
+       "uga_watersafety"
+      ],
+      "depth": "basic",
+      "status": "verified"
+     }
+    }
+   ]
   },
   {
    "id": "stroke-floating-and-breathing",
@@ -1713,7 +2190,48 @@
     "front-float",
     "back-float"
    ],
-   "media": []
+   "media": [],
+   "phases": [
+    {
+     "id": "breathe",
+     "name": "Breathe out underwater",
+     "kind": "breathing",
+     "claim": {
+      "text": "Breathe out through your nose under the water, then lift your head to breathe in through your mouth.",
+      "sources": [
+       "uga_fundamentals"
+      ],
+      "depth": "basic",
+      "status": "verified"
+     }
+    },
+    {
+     "id": "front",
+     "name": "Front float",
+     "kind": "body",
+     "claim": {
+      "text": "Lie face-down at your natural floating point, breathing out slowly, lifting your head gently when you need air.",
+      "sources": [
+       "uga_watersafety"
+      ],
+      "depth": "basic",
+      "status": "verified"
+     }
+    },
+    {
+     "id": "back",
+     "name": "Back float",
+     "kind": "body",
+     "claim": {
+      "text": "Lie flat on your back at the surface with a neutral neck, kicking now and then to keep your feet up.",
+      "sources": [
+       "uga_watersafety"
+      ],
+      "depth": "basic",
+      "status": "verified"
+     }
+    }
+   ]
   }
  ],
  "drills": [
@@ -4159,6 +4677,11 @@
    "id": "media-files-and-credits",
    "passed": true,
    "detail": "11 media files present, with alt text and open-licence credits"
+  },
+  {
+   "id": "stroke-phases-cited",
+   "passed": true,
+   "detail": "38 phases across 8 strokes, all cited"
   },
   {
    "id": "benefits-cover-core-topics",

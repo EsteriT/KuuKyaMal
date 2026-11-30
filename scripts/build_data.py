@@ -33,7 +33,7 @@ def load_enums() -> dict[str, set[str]]:
     enums = {}
     for name, body in re.findall(r"export const (\w+) = \[(.*?)\] as const", text, re.S):
         enums[name] = set(re.findall(r"'([^']+)'", body))
-    required = {"LEVELS", "STROKE_KEYS", "BODY_AREAS", "MUSCLES", "GOALS", "GEAR", "BENEFIT_TOPICS", "GUIDE_KEYS"}
+    required = {"LEVELS", "STROKE_KEYS", "BODY_AREAS", "MUSCLES", "GOALS", "GEAR", "BENEFIT_TOPICS", "GUIDE_KEYS", "PHASE_KINDS"}
     missing = required - enums.keys()
     if missing:
         sys.exit(f"Could not read enums {sorted(missing)} from {TYPES}")
@@ -224,6 +224,23 @@ def validate(strokes: list[dict], drills: list[dict], sources: list[dict], enums
     total = sum(len(s.get("media", [])) for s in strokes)
     check(checks, "media-files-and-credits", probs, f"{total} media files present, with alt text and open-licence credits")
 
+    # stroke phases: 3-6 per stroke, unique ids, valid kind, cited claim
+    probs = []
+    for s in strokes:
+        ph = s.get("phases", [])
+        if not 3 <= len(ph) <= 6: probs.append(f"stroke {s['slug']}: {len(ph)} phases (need 3-6)")
+        ids = [p.get("id") for p in ph]
+        if len(set(ids)) != len(ids): probs.append(f"stroke {s['slug']}: duplicate phase ids")
+        for p in ph:
+            if p.get("kind") not in enums["PHASE_KINDS"]: probs.append(f"stroke {s['slug']} phase {p.get('id')}: bad kind")
+            c = p.get("claim", {})
+            if not c.get("sources"): probs.append(f"stroke {s['slug']} phase {p.get('id')}: no source")
+            for sid in c.get("sources", []):
+                if sid not in source_ids: probs.append(f"stroke {s['slug']} phase {p.get('id')}: unknown source '{sid}'")
+                elif c.get("status") == "verified" and sid not in {x["id"] for x in sources if x.get("accessVerified")}:
+                    probs.append(f"stroke {s['slug']} phase {p.get('id')}: verified but cites unopened '{sid}'")
+    check(checks, "stroke-phases-cited", probs, f"{sum(len(s.get('phases', [])) for s in strokes)} phases across {len(strokes)} strokes, all cited")
+
     # every stroke's benefits cover the four core topics
     probs = []
     core = ["fitness", "muscles", "joints", "suits"]
@@ -304,6 +321,7 @@ def main() -> int:
     claims = [c for s in strokes for g in ("steps", "benefits", "safety", "mistakes") for c in s[g]]
     claims += [s["muscles"] for s in strokes] + drills
     claims += [c for g in guides for sec in g["sections"] for c in sec["claims"]]
+    claims += [p["claim"] for s in strokes for p in s.get("phases", [])]
     verified = sum(c["status"] == "verified" for c in claims)
     for c in checks:
         print(f"  {'PASS' if c['passed'] else 'FAIL'}  {c['id']}: {c['detail']}")
