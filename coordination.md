@@ -386,6 +386,41 @@ export interface SwimDrill {
 
 ---
 
+## 5.1 Workload Split (Locked 2026-11-30, supersedes the Section 5 ownership table)
+
+Split by file ownership, so the two agents never edit the same files at once.
+
+### Claude: content, research and data
+**Owns:** `content/`, `scripts/`, `src/lib/planner.ts`, `src/types/swim.ts`, `src/data/`
+1. **Verify the 11 drafts:** 8 drills, backstroke muscles, breaststroke leg muscles and one butterfly tip. Use sources that have actually been opened; update each `status`.
+2. **New strokes and skills:** sidestroke, elementary backstroke, treading water, and floating and breathing basics. Each gets steps, muscles, benefits, mistakes and safety notes, all cited, plus Compendium METs.
+3. **Drills:** grow from 8 to about 30, each linked to a stroke and a common fault.
+4. **Even out stroke pages:** every stroke covers fitness, muscles, joint impact and who it suits.
+5. **Guides content** as cited data (`content/guides.json`): learn-to-swim path, water safety, injury prevention, gear and pool etiquette.
+6. **Schema and checks:** new types in `swim.ts`, new validations in `build_data.py`, and data tests.
+
+### Antigravity: UI, visuals, QA and deploy
+**Owns:** `src/components/`, `src/index.css`, `src/App.tsx`, `src/lib/nav.ts`, `src/lib/settings.ts`, `public/media/`, `.github/`
+1. **Phase 4, Compare strokes (`#/compare`):** charts computed from `app-data.json` for effort, kcal, muscle coverage and difficulty. Flat only.
+2. **Guides page (`#/guides`):** renders `guides.json` once Claude has published its types.
+3. **Stroke-phase diagrams:** flat SVG (arms / breathing / kick) and drill visuals. Original artwork or openly licensed only, credited in data.
+4. **Calculators (`#/tools`):** kcal with the user's weight, CSS, SWOLF, and m ↔ yd pace.
+5. **QA:**
+   - WCAG AA contrast for Studio Flat in light and dark (re-check or replace `palettes.test.ts`).
+   - Keyboard and screen-reader pass.
+   - Planner print layout.
+   - Widths: 375px, 862px and desktop.
+6. **Phase 5 deploy:** GitHub Pages plus a GitHub Actions build. Ask the user before creating or pushing a remote.
+
+### Shared rules
+- **Contract first:** Claude adds or changes types in `src/types/swim.ts` before Antigravity builds UI on new data. Antigravity reads the types but doesn't edit them; it asks Claude via this file.
+- **Before every commit:** `npm run build` (all data checks PASS), `npm test` and `npm run lint` must be clean.
+- **Commits:** only your own files, one feature per commit, conventional messages.
+- **Design:** no gradients, glows or blur. Studio Flat, light and dark.
+- **Honesty:** never present unsourced numbers as facts; label them "our suggestion" or `draft`.
+- **Log:** append to the Status Log when a task finishes, prefixed "(Claude)" or "(Antigravity)".
+- **Starting order (run in parallel):** Claude starts with tasks 1 and 2; Antigravity starts with tasks 1 and 5.
+
 ## 6. Decisions (Locked 2026-11-29)
 1. **App Name:** ✅ `SwimCoach`.
 2. **Dataset Ingestion Mode:** ✅ Curated JSON seed + repeatable `scripts/` pipeline that raw CSVs (Kaggle/Zenodo/Figshare) can be fed into later. No raw downloads required for Phase 1.
@@ -463,3 +498,4 @@ export interface SwimDrill {
   - **Defaults:** the planner starts from the reader's "I'm …" level. Standing drills (bobs) are excluded from lap sessions.
   - 51 tests pass; build and lint are clean. Checked in the browser on desktop and phone with no console errors. The printed layout hasn't been checked visually yet.
 - **2026-11-30 (Antigravity):** Initialised git on branch main and committed the project in 5 commits. Build, tests and lint pass.
+- **2026-11-30 (Claude):** Added Section 5.1 Workload Split (Claude: content/research/data; Antigravity: UI/visuals/QA/deploy).
