@@ -4,6 +4,7 @@ import { GEAR_LABEL, LEVEL_LABEL, MUSCLE_LABEL, STROKE_LABEL, effort, kcal } fro
 import type { AppData, Claim, Drill, Level, Source, Stroke } from '../types/swim';
 import { MuscleMap } from './MuscleMap';
 import { StrokeMedia } from './StrokeMedia';
+import { StrokePhases } from './StrokePhases';
 import { Cite, ClaimList, Draft } from './ClaimList';
 
 type Open = (kind: 'stroke' | 'drill', slug: string) => void;
@@ -19,6 +20,7 @@ function StrokeDetail({ s, data, sources, level, onOpen }: { s: Stroke; data: Ap
   const drills = s.drillSlugs.map((d) => data.drills.find((x) => x.slug === d)).filter((d): d is Drill => !!d);
   const allIds = [
     ...s.steps, ...s.benefits, ...s.safety, ...s.mistakes,
+    ...(s.phases ?? []).map((p) => p.claim),
   ].flatMap((c) => c.sources).concat(s.muscles.sources);
   const metForKcal = s.met.recreational ?? s.met.vigorous;
   const hasMet = metForKcal !== undefined;
@@ -72,6 +74,8 @@ function StrokeDetail({ s, data, sources, level, onOpen }: { s: Stroke; data: Ap
           )}
         </p>
       </section>
+
+      {s.phases?.length > 0 && <StrokePhases stroke={s.key} phases={s.phases} sources={sources} />}
 
       <section>
         <h3>How to do it</h3>

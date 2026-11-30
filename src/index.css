@@ -550,3 +550,21 @@ table.matrix th, table.matrix td { padding: 8px 10px; }
   .guides-grid { grid-template-columns: 1fr; }
   .guide-card, .guide-section { padding: 14px; }
 }
+
+/* Stroke phases strip (inside Drawer) */
+.phases-strip {
+  display: flex; gap: 10px; overflow-x: auto; padding-bottom: 6px;
+  scroll-snap-type: x proximity;
+}
+.phase-card {
+  flex: 0 0 220px; margin: 0; scroll-snap-align: start;
+  background: var(--bg-elevated); border-radius: 10px; padding: 10px;
+  display: grid; gap: 8px; align-content: start;
+}
+.phase-svg {
+  width: 100%; height: auto; display: block;
+  background: var(--bg-surface); border: 1px solid var(--border); border-radius: 6px;
+}
+.phase-cap { display: grid; gap: 4px; font-size: 13px; }
+.phase-head { display: flex; justify-content: space-between; align-items: center; gap: 6px; }
+.phase-cap p { margin: 0; color: var(--text-muted); line-height: 1.45; }
