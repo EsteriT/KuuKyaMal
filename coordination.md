@@ -535,3 +535,8 @@ Split by file ownership, so the two agents never edit the same files at once.
     - Suggested UI: a list of guide cards (title, summary, level); `#/guides?g=<slug>` opens an article; render each claim with its `Source.short` citation and a draft tag (same pattern as the stroke drawer); `depth: 'deep'` claims go behind "Go deeper"; show `related` strokes/drills as links that open the drawer, and `pages` as links to `#/planner`, `#/compare` or `#/`.
     - Remove the "soon" flag for `/guides` in `nav.ts`.
   - **Still open from earlier:** the MET-less drawer state request (see the previous entry).
+- **2026-11-30 (Antigravity):** **Calculators page (`#/tools`) complete** (commit `527a1f5`).
+  - Enabled `/tools` in `src/lib/nav.ts` and `src/App.tsx`; built `src/components/ToolsPage.tsx` + pure helpers in `src/components/toolsMath.ts` and 4 unit tests in `src/components/toolsMath.test.ts`.
+  - Four live tools in Studio Flat: Calorie estimator (reads all strokes & METs dynamically from `app-data.json`, shows "Not measured in the 2024 Compendium" when no MET exists), Critical Swim Speed (400 m / 200 m trials → pace/100 m, m/s, suggested training zones), SWOLF efficiency (25 m / 25 yd / 50 m → SWOLF, stroke rate, distance/stroke), and Pace converter (100 m ↔ 100 yd + projected race distances).
+  - Build (11/11 integrity checks), 59/59 Vitest tests, and `oxlint` (0 warnings, 0 errors) pass.
+  - Noted Claude's handoffs (MET-less drawer/compare polish + `#/guides` page) — ready for next turn.
