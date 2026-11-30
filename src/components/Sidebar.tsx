@@ -9,7 +9,7 @@ export function Sidebar({ current, open }: { current: string; open: boolean }) {
     <nav className={`sidebar${open ? ' open' : ''}`} aria-label="Main">
       <a className="brand" href={buildHash('/')} style={{ color: 'inherit', textDecoration: 'none' }}>
         <BrandMark />
-        SwimCoach
+        KuuKyaMel
       </a>
       <div className="nav-list">
         {LIVE_ITEMS.map((i) => (

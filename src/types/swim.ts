@@ -1,4 +1,4 @@
-// Shared data contract for SwimCoach. scripts/build_data.py validates content
+// Shared data contract for KuuKyaMel. scripts/build_data.py validates content
 // against the same enums (keep the two in sync — see ENUMS in that script).
 
 export const LEVELS = ['first_swim', 'beginner', 'improving', 'experienced'] as const;

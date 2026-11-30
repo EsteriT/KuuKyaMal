@@ -1,4 +1,4 @@
-"""Build SwimCoach's static data from hand-written content.
+"""Build KuuKyaMel's static data from hand-written content.
 
 Reads   content/{sources,strokes,drills}.json
 Checks  enums (read straight from src/types/swim.ts so they can't drift),

@@ -21,9 +21,9 @@ export function TopBar(props: {
       <button className="btn icon-btn menu-btn" onClick={props.onMenu} aria-label="Open menu">
         <Menu size={18} />
       </button>
-      <a className="topbar-brand" href={buildHash('/')} aria-label="SwimCoach home">
+      <a className="topbar-brand" href={buildHash('/')} aria-label="KuuKyaMel home">
         <BrandMark size={22} />
-        <span>SwimCoach</span>
+        <span>KuuKyaMel</span>
       </a>
       <div className="crumbs">
         <strong>{props.page}</strong>
