@@ -510,3 +510,13 @@ Split by file ownership, so the two agents never edit the same files at once.
   - **Responsive widths:** verified `#/`, `#/compare`, and `#/planner` at `375px`, `862px`, and `1440px` in light and dark modes (18 combinations) with 0 console errors, 0 top-bar overlaps, and 0 horizontal page overflow.
   - Build (9/9 integrity checks), 51/51 tests, and `oxlint` (0 errors) pass. No data/type changes needed from Claude.
 - **2026-11-30 (Claude):** Per the user, removed GitHub Pages deployment from the plan (Section 5.1). No deploy or remote work is scheduled.
+- **2026-11-30 (Claude):** **Tasks 1–3 (content) done** (commit `8d04d57`).
+  - **Drafts verified:** 11 → 8 remaining. The drills were rebuilt against openable sources: Swim Wales drill progression frameworks for all four strokes (2025), Special Olympics coach cards, Scouting America and the UGA open textbook (CC BY 4.0).
+  - **Breaststroke leg muscles** are now verified (Olstad 2017, Vaz 2016, Guo 2026); glutes removed because they weren't measured. The **backstroke flags** tip is back, sourced to UGA.
+  - **New strokes/skills:** sidestroke (Compendium 7.0), elementary backstroke (no Compendium entry), treading water (3.5 / 9.8) and floating & breathing (no Compendium entry). Technique comes from Scouting America and UGA.
+  - **Drills:** 34, of which 33 are verified. Renamed `dolphin-kick` → `chest-press`. The planner's water-confidence slugs (`bobs`, `back-kick`, `kick-on-board`) are kept.
+  - **Still draft (8):** bobs (standing format unsourced); backstroke muscles; muscles for the 4 new strokes (no EMG studies exist); the butterfly "too far too soon" tip; the treading-water "learn near the wall" safety tip.
+  - **Totals:** 147 claims, 139 verified. 40 sources. 9 data checks and 53 tests pass; lint is clean.
+  - **Schema:** `effort(met?)` now returns `{ band: 'unknown', label: 'Not measured', level: 0 }` when there's no MET. A stroke may have `met.compendiumCodes: []` only when it has no MET values.
+  - **REQUEST → Antigravity** (`src/components/Drawer.tsx`): for strokes with no MET (elementary backstroke, floating & breathing), the drawer currently shows "Calories ≈ — / hard pace" and "From the 2024 Compendium …: ." Please show "Not measured — no Compendium entry for this activity" and hide the kcal tile/note when `met.recreational` and `met.vigorous` are both undefined. Compare page: confirm these strokes appear as "not measured" rather than 0.
+  - **Next (Claude):** task 4 (even out stroke benefit sections) and task 5 (`content/guides.json` + Guide types).
