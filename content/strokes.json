@@ -211,10 +211,19 @@
       }
     ],
     "drillSlugs": [
-      "bobs",
       "kick-on-board",
+      "body-position-kick",
+      "torpedo-kick",
       "side-kick",
-      "catch-up"
+      "catch-up",
+      "single-arm-switch",
+      "single-arm-freestyle",
+      "three-quarter-catch-up",
+      "fingertrail",
+      "front-crawl-pull",
+      "slow-motion-freestyle",
+      "head-up-freestyle",
+      "water-polo-swim"
     ],
     "media": [
       {
@@ -365,6 +374,22 @@
         ],
         "depth": "deep",
         "status": "verified"
+      },
+      {
+        "text": "Keep your head still and neutral, looking at the ceiling with your chin off your chest.",
+        "sources": [
+          "uga_fundamentals"
+        ],
+        "depth": "deep",
+        "status": "verified"
+      },
+      {
+        "text": "The flags hung across the pool tell you the wall is near. Either roll onto your front as you come in, or reach one hand out and kick into the wall hand first.",
+        "sources": [
+          "uga_fundamentals"
+        ],
+        "depth": "deep",
+        "status": "verified"
       }
     ],
     "benefits": [
@@ -424,6 +449,14 @@
     "firstSession": "Kick on your back for 4 × 25 m, then swim 4 × 25 m backstroke, resting 30–60 seconds after each length.",
     "safety": [
       {
+        "text": "You can't see where you're going, so use the ceiling markings and the backstroke flags to judge the wall.",
+        "sources": [
+          "uga_fundamentals"
+        ],
+        "depth": "basic",
+        "status": "verified"
+      },
+      {
         "text": "Don't swim alone, and don't drink alcohol before swimming. The WHO lists both as behaviours that raise drowning risk.",
         "sources": [
           "who_drowning"
@@ -433,7 +466,13 @@
       }
     ],
     "drillSlugs": [
-      "back-kick"
+      "back-kick",
+      "streamlined-back-kick",
+      "single-arm-back-kick",
+      "backstroke-7-and-7",
+      "double-arm-backstroke",
+      "single-arm-backstroke",
+      "backstroke-catch-up"
     ],
     "media": [
       {
@@ -515,8 +554,7 @@
         "pectoralis_major",
         "triceps",
         "adductors",
-        "quadriceps",
-        "gluteus"
+        "quadriceps"
       ],
       "secondary": [
         "biceps",
@@ -526,10 +564,13 @@
       ],
       "sources": [
         "conceicao2014",
-        "nicol2022_breaststroke"
+        "nicol2022_breaststroke",
+        "olstad2017",
+        "vaz2016",
+        "guo2026"
       ],
-      "status": "draft",
-      "note": "Upper-body muscles (pectoralis major, triceps, biceps, front deltoid) are confirmed by EMG (Conceição 2014). The leg muscles come from coaching knowledge; no open leg EMG source found yet."
+      "status": "verified",
+      "note": "Named in muscle-activity (EMG) studies of breaststroke: chest, triceps, biceps and front shoulder in the arm pull; inner thighs (adductors), front thigh (rectus femoris), hamstrings and calves in the kick. Glutes weren't measured in these studies."
     },
     "steps": [
       {
@@ -680,7 +721,11 @@
     ],
     "drillSlugs": [
       "breaststroke-kick-board",
-      "bobs"
+      "breaststroke-kick-on-back",
+      "two-kicks-one-pull",
+      "sculling",
+      "breaststroke-pull",
+      "breaststroke-arms-flutter-kick"
     ],
     "media": [
       {
@@ -849,9 +894,10 @@
       {
         "fault": "Kicking only from the knees.",
         "fix": "Make the wave travel from your head to your toes, with legs and feet together.",
-        "drillSlug": "dolphin-kick",
+        "drillSlug": "chest-press",
         "sources": [
-          "se_butterfly"
+          "se_butterfly",
+          "swimwales_fly"
         ],
         "status": "verified"
       },
@@ -878,8 +924,10 @@
       }
     ],
     "drillSlugs": [
-      "dolphin-kick",
-      "one-arm-fly"
+      "chest-press",
+      "one-arm-fly",
+      "flat-fly-pull",
+      "six-kicks-one-pull"
     ],
     "media": [
       {
@@ -909,5 +957,593 @@
         }
       }
     ]
+  },
+  {
+    "id": "stroke-sidestroke",
+    "slug": "sidestroke",
+    "key": "sidestroke",
+    "name": "Sidestroke",
+    "aka": [],
+    "level": "beginner",
+    "summary": "A restful stroke swum on your side, with a scissors kick and a long glide. Your mouth stays out of the water, so breathing is easy.",
+    "met": {
+      "vigorous": 7.0,
+      "compendiumCodes": [
+        "18320"
+      ]
+    },
+    "bodyAreas": [
+      "shoulders",
+      "back",
+      "arms",
+      "hips",
+      "legs"
+    ],
+    "goals": [
+      "fitness",
+      "low_impact",
+      "relaxation"
+    ],
+    "gear": [
+      "none"
+    ],
+    "muscles": {
+      "primary": [
+        "latissimus_dorsi",
+        "pectoralis_major",
+        "adductors",
+        "hamstrings"
+      ],
+      "secondary": [
+        "triceps",
+        "deltoids",
+        "obliques",
+        "quadriceps"
+      ],
+      "sources": [
+        "scouting_strokes"
+      ],
+      "status": "draft",
+      "note": "No muscle-activity study of sidestroke found yet. This list is inferred from the arm pull and scissors kick, and needs a source."
+    },
+    "steps": [
+      {
+        "text": "Glide on your side with one ear in the water and your nose, mouth and other ear out.",
+        "sources": [
+          "scouting_strokes"
+        ],
+        "depth": "basic",
+        "status": "verified"
+      },
+      {
+        "text": "Stretch your bottom (leading) arm out in front with your ear resting on that shoulder, palm down. Rest your top (trailing) arm along your body.",
+        "sources": [
+          "scouting_strokes"
+        ],
+        "depth": "basic",
+        "status": "verified"
+      },
+      {
+        "text": "Pull the leading arm down towards your chest, while sliding the trailing arm up your body so both hands meet in front of your upper chest.",
+        "sources": [
+          "scouting_strokes"
+        ],
+        "depth": "basic",
+        "status": "verified"
+      },
+      {
+        "text": "Scissors kick: draw your heels up, move your top leg forward and bottom leg back, then snap them together like closing scissors.",
+        "sources": [
+          "scouting_strokes"
+        ],
+        "depth": "basic",
+        "status": "verified"
+      },
+      {
+        "text": "As you kick, push the trailing arm back towards your feet while the leading arm reaches forward again. Then glide for three or four counts.",
+        "sources": [
+          "scouting_strokes"
+        ],
+        "depth": "basic",
+        "status": "verified"
+      },
+      {
+        "text": "Remember: pull, kick, glide. Breathe in during the leading arm's pull and out during the trailing arm's push.",
+        "sources": [
+          "scouting_strokes"
+        ],
+        "depth": "deep",
+        "status": "verified"
+      }
+    ],
+    "benefits": [
+      {
+        "text": "A good long-distance stroke with a long, restful glide.",
+        "sources": [
+          "scouting_strokes"
+        ],
+        "depth": "basic",
+        "status": "verified"
+      },
+      {
+        "text": "Effort is about 7.0 METs for general sidestroke swimming.",
+        "sources": [
+          "compendium2024"
+        ],
+        "depth": "basic",
+        "status": "verified"
+      },
+      {
+        "text": "Breathing is easy because your mouth stays out of the water.",
+        "sources": [
+          "scouting_strokes"
+        ],
+        "depth": "basic",
+        "status": "verified"
+      }
+    ],
+    "mistakes": [
+      {
+        "fault": "Rushing from stroke to stroke.",
+        "fix": "Hold the glide for three or four counts before the next pull.",
+        "sources": [
+          "scouting_strokes"
+        ],
+        "status": "verified"
+      },
+      {
+        "fault": "Legs drifting apart during the glide.",
+        "fix": "Keep your legs together with toes pointed back while you glide.",
+        "sources": [
+          "scouting_strokes"
+        ],
+        "status": "verified"
+      }
+    ],
+    "firstSession": "Practise the scissors kick holding the wall, then swim 4 × 25 m on your stronger side with plenty of rest. Try the other side too.",
+    "safety": [
+      {
+        "text": "Don't swim alone, and don't drink alcohol before swimming. The WHO lists both as behaviours that raise drowning risk.",
+        "sources": [
+          "who_drowning"
+        ],
+        "depth": "basic",
+        "status": "verified"
+      }
+    ],
+    "drillSlugs": [
+      "back-float",
+      "front-float"
+    ],
+    "media": []
+  },
+  {
+    "id": "stroke-elementary-backstroke",
+    "slug": "elementary-backstroke",
+    "key": "elementary_backstroke",
+    "name": "Elementary backstroke",
+    "aka": [],
+    "level": "beginner",
+    "summary": "A slow, restful stroke on your back. Arms and legs move together, then you glide. A good energy-saving stroke.",
+    "met": {
+      "compendiumCodes": []
+    },
+    "bodyAreas": [
+      "shoulders",
+      "arms",
+      "hips",
+      "legs"
+    ],
+    "goals": [
+      "learn_to_swim",
+      "low_impact",
+      "relaxation"
+    ],
+    "gear": [
+      "none"
+    ],
+    "muscles": {
+      "primary": [
+        "latissimus_dorsi",
+        "triceps",
+        "adductors",
+        "quadriceps"
+      ],
+      "secondary": [
+        "deltoids",
+        "pectoralis_major",
+        "hamstrings",
+        "calves"
+      ],
+      "sources": [
+        "scouting_strokes"
+      ],
+      "status": "draft",
+      "note": "No muscle-activity study of elementary backstroke found yet. This list is inferred from the arm sweep and whip kick, and needs a source."
+    },
+    "steps": [
+      {
+        "text": "Float on your back with your legs straight, toes pointed and hands resting on your thighs.",
+        "sources": [
+          "scouting_strokes"
+        ],
+        "depth": "basic",
+        "status": "verified"
+      },
+      {
+        "text": "Slide your hands up your sides to your shoulders, elbows tucked in, while bringing your heels back towards you (like breaststroke).",
+        "sources": [
+          "uga_watersafety",
+          "scouting_strokes"
+        ],
+        "depth": "basic",
+        "status": "verified"
+      },
+      {
+        "text": "Reach your arms out to the sides and your legs out into a V, making an X shape.",
+        "sources": [
+          "uga_watersafety"
+        ],
+        "depth": "basic",
+        "status": "verified"
+      },
+      {
+        "text": "Sweep your arms down to your sides and snap your legs together at the same time, pushing the water away from you.",
+        "sources": [
+          "uga_watersafety",
+          "scouting_strokes"
+        ],
+        "depth": "basic",
+        "status": "verified"
+      },
+      {
+        "text": "Glide until you start to slow down, then start the next stroke.",
+        "sources": [
+          "uga_watersafety"
+        ],
+        "depth": "basic",
+        "status": "verified"
+      },
+      {
+        "text": "Keep your forehead slightly higher than your chin as your arms push, to keep water out of your nose and mouth.",
+        "sources": [
+          "scouting_strokes"
+        ],
+        "depth": "deep",
+        "status": "verified"
+      }
+    ],
+    "benefits": [
+      {
+        "text": "An energy-saving stroke you can use to keep going for a long time.",
+        "sources": [
+          "uga_watersafety",
+          "scouting_strokes"
+        ],
+        "depth": "basic",
+        "status": "verified"
+      },
+      {
+        "text": "You stay on your back, so you can breathe freely the whole time.",
+        "sources": [
+          "uga_watersafety"
+        ],
+        "depth": "basic",
+        "status": "verified"
+      }
+    ],
+    "mistakes": [
+      {
+        "fault": "Hurrying the next stroke.",
+        "fix": "This is a resting stroke: glide for three or four counts before starting again.",
+        "sources": [
+          "scouting_strokes"
+        ],
+        "status": "verified"
+      },
+      {
+        "fault": "Knees spreading wide in the kick.",
+        "fix": "Keep your knees no wider than your hips; let your feet do the work.",
+        "sources": [
+          "scouting_strokes"
+        ],
+        "status": "verified"
+      }
+    ],
+    "firstSession": "Float on your back for a few seconds to settle, then try 4 × 10–15 m of elementary backstroke in the shallow end, standing up to rest.",
+    "safety": [
+      {
+        "text": "Don't swim alone, and don't drink alcohol before swimming. The WHO lists both as behaviours that raise drowning risk.",
+        "sources": [
+          "who_drowning"
+        ],
+        "depth": "basic",
+        "status": "verified"
+      }
+    ],
+    "drillSlugs": [
+      "back-float",
+      "breaststroke-kick-on-back"
+    ],
+    "media": []
+  },
+  {
+    "id": "stroke-treading-water",
+    "slug": "treading-water",
+    "key": "treading_water",
+    "name": "Treading water",
+    "aka": [],
+    "level": "beginner",
+    "summary": "Staying upright in deep water with your head above the surface. An essential safety skill before swimming out of your depth.",
+    "met": {
+      "recreational": 3.5,
+      "vigorous": 9.8,
+      "compendiumCodes": [
+        "18350",
+        "18340"
+      ]
+    },
+    "bodyAreas": [
+      "shoulders",
+      "arms",
+      "core",
+      "hips",
+      "legs"
+    ],
+    "goals": [
+      "learn_to_swim",
+      "fitness"
+    ],
+    "gear": [
+      "none"
+    ],
+    "muscles": {
+      "primary": [
+        "adductors",
+        "quadriceps",
+        "hamstrings",
+        "deltoids"
+      ],
+      "secondary": [
+        "pectoralis_major",
+        "rectus_abdominis",
+        "calves"
+      ],
+      "sources": [
+        "uga_watersafety"
+      ],
+      "status": "draft",
+      "note": "No muscle-activity study of recreational treading water found yet. This list is inferred from the sculling and kicking actions, and needs a source."
+    },
+    "steps": [
+      {
+        "text": "Stay upright in the water.",
+        "sources": [
+          "uga_watersafety"
+        ],
+        "depth": "basic",
+        "status": "verified"
+      },
+      {
+        "text": "Keep your hands under the surface, sculling the water in and out.",
+        "sources": [
+          "uga_watersafety"
+        ],
+        "depth": "basic",
+        "status": "verified"
+      },
+      {
+        "text": "Kick with a freestyle kick, a breaststroke kick or an eggbeater kick (breaststroke-like, with the legs alternating).",
+        "sources": [
+          "uga_watersafety"
+        ],
+        "depth": "basic",
+        "status": "verified"
+      },
+      {
+        "text": "Let a strong, steady kick push you up while your arms keep your upper body upright and your head supported.",
+        "sources": [
+          "uga_watersafety"
+        ],
+        "depth": "basic",
+        "status": "verified"
+      }
+    ],
+    "benefits": [
+      {
+        "text": "Lets you stay safely in deep water, which you need before swimming out of your depth.",
+        "sources": [
+          "uga_watersafety"
+        ],
+        "depth": "basic",
+        "status": "verified"
+      },
+      {
+        "text": "Effort is about 3.5 METs at a moderate effort and 9.8 METs when done fast and hard.",
+        "sources": [
+          "compendium2024"
+        ],
+        "depth": "basic",
+        "status": "verified"
+      }
+    ],
+    "mistakes": [
+      {
+        "fault": "Lifting your hands out of the water.",
+        "fix": "Keep your hands just under the surface, sculling in and out.",
+        "drillSlug": "sculling",
+        "sources": [
+          "uga_watersafety"
+        ],
+        "status": "verified"
+      },
+      {
+        "fault": "Kicking weakly and sinking.",
+        "fix": "Keep a strong, steady kick. Try the eggbeater kick for efficiency.",
+        "drillSlug": "eggbeater-kick",
+        "sources": [
+          "uga_watersafety"
+        ],
+        "status": "verified"
+      }
+    ],
+    "firstSession": "In water just out of your depth, next to the wall: tread for 15–30 seconds, rest holding the wall, and repeat 4–6 times.",
+    "safety": [
+      {
+        "text": "Learn this in a supervised pool, close to the wall, before relying on it in deep or open water.",
+        "sources": [
+          "uga_watersafety",
+          "who_drowning"
+        ],
+        "depth": "basic",
+        "status": "draft"
+      },
+      {
+        "text": "Don't swim alone, and don't drink alcohol before swimming. The WHO lists both as behaviours that raise drowning risk.",
+        "sources": [
+          "who_drowning"
+        ],
+        "depth": "basic",
+        "status": "verified"
+      }
+    ],
+    "drillSlugs": [
+      "eggbeater-kick",
+      "back-float"
+    ],
+    "media": []
+  },
+  {
+    "id": "stroke-floating-and-breathing",
+    "slug": "floating-and-breathing",
+    "key": "basics",
+    "name": "Floating and breathing",
+    "aka": [],
+    "level": "first_swim",
+    "summary": "The first skills: breathing out underwater and floating on your front and back. They make every stroke easier and safer.",
+    "met": {
+      "compendiumCodes": []
+    },
+    "bodyAreas": [
+      "core"
+    ],
+    "goals": [
+      "learn_to_swim",
+      "relaxation"
+    ],
+    "gear": [
+      "none"
+    ],
+    "muscles": {
+      "primary": [
+        "rectus_abdominis"
+      ],
+      "secondary": [
+        "erector_spinae"
+      ],
+      "sources": [
+        "uga_watersafety"
+      ],
+      "status": "draft",
+      "note": "Floating uses little muscle effort. No muscle-activity study found; this is a placeholder that needs a source."
+    },
+    "steps": [
+      {
+        "text": "Breathe out through your nose under the water, then lift your head out to breathe in through your mouth. Breathing out through the mouth is fine too.",
+        "sources": [
+          "uga_fundamentals"
+        ],
+        "depth": "basic",
+        "status": "verified"
+      },
+      {
+        "text": "Front float: lie face-down at your natural floating point, breathing out slowly; lift your head gently when you need air.",
+        "sources": [
+          "uga_watersafety"
+        ],
+        "depth": "basic",
+        "status": "verified"
+      },
+      {
+        "text": "Back float: lie flat on your back at the surface with a neutral neck, kicking now and then to keep your feet up.",
+        "sources": [
+          "uga_watersafety"
+        ],
+        "depth": "basic",
+        "status": "verified"
+      },
+      {
+        "text": "Everyone floats a little differently. Some people float flat; others float with their legs lower.",
+        "sources": [
+          "uga_watersafety"
+        ],
+        "depth": "deep",
+        "status": "verified"
+      }
+    ],
+    "benefits": [
+      {
+        "text": "Floating on your back lets you breathe and call for help, which makes it one of the most important safety skills.",
+        "sources": [
+          "uga_watersafety"
+        ],
+        "depth": "basic",
+        "status": "verified"
+      },
+      {
+        "text": "Getting comfortable putting your face in the water and breathing out is the first step before learning any stroke.",
+        "sources": [
+          "uga_fundamentals"
+        ],
+        "depth": "basic",
+        "status": "verified"
+      }
+    ],
+    "mistakes": [
+      {
+        "fault": "Holding your breath with your face in the water.",
+        "fix": "Breathe out steadily underwater, then lift to breathe in.",
+        "drillSlug": "bobs",
+        "sources": [
+          "uga_fundamentals"
+        ],
+        "status": "verified"
+      },
+      {
+        "fault": "Tensing up and sinking.",
+        "fix": "Let the water hold you; kick gently now and then to keep your feet up on your back.",
+        "drillSlug": "back-float",
+        "sources": [
+          "uga_watersafety"
+        ],
+        "status": "verified"
+      }
+    ],
+    "firstSession": "In the shallow end, holding the wall: 10 bobs, then 3–5 front floats and 3–5 back floats of a few seconds each, standing between goes.",
+    "safety": [
+      {
+        "text": "Learn in a supervised pool, in water you can stand in. If you can't swim yet, lessons with a qualified teacher are the safest way to learn.",
+        "sources": [
+          "swim_england_adult",
+          "who_drowning"
+        ],
+        "depth": "basic",
+        "status": "verified"
+      },
+      {
+        "text": "Don't swim alone, and don't drink alcohol before swimming. The WHO lists both as behaviours that raise drowning risk.",
+        "sources": [
+          "who_drowning"
+        ],
+        "depth": "basic",
+        "status": "verified"
+      }
+    ],
+    "drillSlugs": [
+      "bobs",
+      "front-float",
+      "back-float"
+    ],
+    "media": []
   }
 ]

@@ -66,13 +66,16 @@ export const MUSCLE_LABEL: Record<Muscle, string> = {
   calves: 'Calves',
 };
 
-export type EffortBand = 'light' | 'moderate' | 'vigorous';
+export type EffortBand = 'unknown' | 'light' | 'moderate' | 'vigorous';
 
 /**
  * Plain-language effort from METs, using the standard ACSM bands
- * (light < 3, moderate 3–5.9, vigorous ≥ 6). `level` is 1–3 for the bar.
+ * (light < 3, moderate 3–5.9, vigorous ≥ 6). `level` is 0–3 for the bar.
+ * Strokes with no Compendium entry (e.g. elementary backstroke) pass
+ * undefined and get "Not measured" instead of a guess.
  */
-export function effort(met: number): { band: EffortBand; label: string; level: 1 | 2 | 3 } {
+export function effort(met: number | undefined): { band: EffortBand; label: string; level: 0 | 1 | 2 | 3 } {
+  if (met === undefined || !Number.isFinite(met)) return { band: 'unknown', label: 'Not measured', level: 0 };
   if (met < 3) return { band: 'light', label: 'Light', level: 1 };
   if (met < 6) return { band: 'moderate', label: 'Moderate', level: 2 };
   return { band: 'vigorous', label: 'Vigorous', level: 3 };

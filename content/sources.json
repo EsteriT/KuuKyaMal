@@ -300,5 +300,153 @@
     "accessVerified": true,
     "notes": "Critical speed from 200 m and 400 m trials (slope of the distance–time line) was reliable in all four strokes in national-level swimmers. Adding longer trials improves validity; the 200/400 version can overestimate.",
     "usedFor": "Plan builder: Critical Swim Speed (CSS) pace for experienced swimmers"
+  },
+  {
+    "id": "swimwales_fc",
+    "title": "Drill Progressions Framework — Frontcrawl",
+    "short": "Swim Wales",
+    "publisher": "Swim Wales",
+    "year": 2025,
+    "url": "https://www.swimwales.org/wp-content/uploads/2025/04/Swim-Wales-Drill-Progressions-Explanations-Frontcrawl.pdf",
+    "kind": "coaching",
+    "accessVerified": true,
+    "notes": "Swim Wales drill progressions framework. Aimed at club and performance swimmers; SwimCoach assigns its own beginner/improving/experienced levels to these drills. 12 drills: body position kick, torpedo kick, single arm kick, single arm kick & switch 12/6, recovery switch, single arm pull, fingertrail, water polo swim, front crawl pull, 3/4 catch-up, slow motion, power on/off."
+  },
+  {
+    "id": "swimwales_br",
+    "title": "Drill Progressions Framework — Breaststroke",
+    "short": "Swim Wales",
+    "publisher": "Swim Wales",
+    "year": 2025,
+    "url": "https://www.swimwales.org/wp-content/uploads/2025/04/Swim-Wales-Drill-Progressions-Explanations-Breaststroke.pdf",
+    "kind": "coaching",
+    "accessVerified": true,
+    "notes": "Swim Wales drill progressions framework. Aimed at club and performance swimmers; SwimCoach assigns its own beginner/improving/experienced levels to these drills."
+  },
+  {
+    "id": "swimwales_bk",
+    "title": "Drill Progression Framework — Backstroke",
+    "short": "Swim Wales",
+    "publisher": "Swim Wales",
+    "year": 2025,
+    "url": "https://www.swimwales.org/wp-content/uploads/2025/04/Swim-Wales-Drill-Progression-Framework-Backstroke-2.pdf",
+    "kind": "coaching",
+    "accessVerified": true,
+    "notes": "Swim Wales drill progressions framework. Aimed at club and performance swimmers; SwimCoach assigns its own beginner/improving/experienced levels to these drills."
+  },
+  {
+    "id": "swimwales_fly",
+    "title": "Drill Progression Framework — Butterfly",
+    "short": "Swim Wales",
+    "publisher": "Swim Wales",
+    "year": 2025,
+    "url": "https://www.swimwales.org/wp-content/uploads/2025/04/Swim-Wales-Drill-Progression-Framework-Butterfly.pdf",
+    "kind": "coaching",
+    "accessVerified": true,
+    "notes": "Swim Wales drill progressions framework. Aimed at club and performance swimmers; SwimCoach assigns its own beginner/improving/experienced levels to these drills."
+  },
+  {
+    "id": "so_freestyle",
+    "title": "Coaches Cards — Freestyle",
+    "short": "Special Olympics",
+    "publisher": "Special Olympics",
+    "year": 2024,
+    "url": "https://media.specialolympics.org/resources/sports-essentials/swimming/m-e-r-c/Coaches-Cards-Freestyle-EN.pdf",
+    "kind": "coaching",
+    "accessVerified": true,
+    "notes": "Drills: catch up, straight arms, one arm drills, goo drill."
+  },
+  {
+    "id": "so_backstroke",
+    "title": "Coaches Cards — Backstroke",
+    "short": "Special Olympics",
+    "publisher": "Special Olympics",
+    "year": 2024,
+    "url": "https://media.specialolympics.org/resources/sports-essentials/swimming/m-e-r-c/Coaches-Cards-Backstroke-EN.pdf",
+    "kind": "coaching",
+    "accessVerified": true,
+    "notes": "Drills: thumb–pinky–thumb, backstroke 7 & 7."
+  },
+  {
+    "id": "uga_watersafety",
+    "title": "Swimming — 1. Water Safety",
+    "short": "UGA open textbook",
+    "publisher": "UGA PEDB Program, University of Georgia",
+    "year": 2024,
+    "url": "https://open.online.uga.edu/swimming/chapter/watersafety/",
+    "kind": "coaching",
+    "license": "CC BY 4.0",
+    "accessVerified": true,
+    "notes": "Prone float, supine float, elementary backstroke, head-up freestyle, treading water (incl. eggbeater kick); rip currents and river rapids."
+  },
+  {
+    "id": "uga_fundamentals",
+    "title": "Swimming — 3. Fundamentals: Freestyle & Backstroke",
+    "short": "UGA open textbook",
+    "publisher": "UGA PEDB Program, University of Georgia",
+    "year": 2024,
+    "url": "https://open.online.uga.edu/swimming/chapter/fundamentals/",
+    "kind": "coaching",
+    "license": "CC BY 4.0",
+    "accessVerified": true,
+    "notes": "Breathing (exhale through the nose underwater, inhale through the mouth); backstroke head position and flags."
+  },
+  {
+    "id": "uga_basictips",
+    "title": "Swimming — 2. Basic Tips",
+    "short": "UGA open textbook",
+    "publisher": "UGA PEDB Program, University of Georgia",
+    "year": 2024,
+    "url": "https://open.online.uga.edu/swimming/chapter/basictips/",
+    "kind": "coaching",
+    "license": "CC BY 4.0",
+    "accessVerified": true,
+    "notes": "Circle swimming, passing by tapping feet, never dive into the shallow end, streamline, length vs lap.",
+    "usedFor": "Guides (pool etiquette), coming next"
+  },
+  {
+    "id": "scouting_strokes",
+    "title": "Basic Swimming Strokes",
+    "short": "Scouting America",
+    "publisher": "Scouting America, Troop Leader Resources",
+    "year": 2026,
+    "url": "https://troopleader.scouting.org/program-features/swimming/basic-swimming-strokes/",
+    "kind": "coaching",
+    "accessVerified": true,
+    "notes": "Front crawl, breaststroke, sidestroke (scissors kick, pull–kick–glide) and elementary backstroke (whip kick, glide)."
+  },
+  {
+    "id": "olstad2017",
+    "title": "Muscle Activation in World-Champion, World-Class, and National Breaststroke Swimmers",
+    "short": "Olstad 2017",
+    "publisher": "Olstad BH et al., International Journal of Sports Physiology and Performance",
+    "year": 2017,
+    "url": "https://doi.org/10.1123/ijspp.2015-0703",
+    "kind": "research",
+    "accessVerified": true,
+    "notes": "Abstract: rectus femoris and gastrocnemius active in the leg glide; biceps femoris in leg recovery; tibialis anterior timing; pectoralis major and triceps brachii in the arm phases."
+  },
+  {
+    "id": "vaz2016",
+    "title": "Muscle coordination during breaststroke swimming: Comparison between elite swimmers and beginners",
+    "short": "Vaz 2016",
+    "publisher": "Vaz JR et al., Journal of Sports Sciences",
+    "year": 2016,
+    "url": "https://doi.org/10.1080/02640414.2016.1143109",
+    "kind": "research",
+    "accessVerified": true,
+    "notes": "Abstract: timing differences between elites and beginners for pectoralis major, biceps brachii, rectus femoris and tibialis anterior."
+  },
+  {
+    "id": "guo2026",
+    "title": "Effects of NMES Combined with Resistance Training Using Underwater Surface EMG Sensors on Neuromuscular Activation of Breaststroke Technique in Breaststroke Athletes",
+    "short": "Guo 2026",
+    "publisher": "Guo Y et al., Sensors",
+    "year": 2026,
+    "url": "https://doi.org/10.3390/s26020671",
+    "kind": "research",
+    "license": "CC BY",
+    "accessVerified": true,
+    "notes": "Abstract: adductor longus, adductor magnus and gastrocnemius lateralis active in the leg-retraction and kick phases."
   }
 ]

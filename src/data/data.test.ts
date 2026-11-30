@@ -19,8 +19,11 @@ describe('generated app data', () => {
     expect(app.checks.length).toBeGreaterThanOrEqual(8);
   });
 
-  it('starts with the four main strokes', () => {
-    expect(app.strokes.map((s) => s.key).sort()).toEqual(['backstroke', 'breaststroke', 'butterfly', 'freestyle']);
+  it('includes the four competitive strokes plus the beginner strokes and skills', () => {
+    const keys = app.strokes.map((s) => s.key);
+    for (const k of ['freestyle', 'backstroke', 'breaststroke', 'butterfly', 'sidestroke', 'elementary_backstroke', 'treading_water', 'basics']) {
+      expect(keys).toContain(k);
+    }
   });
 
   it('uses only values the TypeScript types allow', () => {
@@ -59,13 +62,28 @@ describe('generated app data', () => {
     expect(preview.drills.map((d) => d.slug)).toEqual(app.drills.map((d) => d.slug));
   });
 
-  it('gives every main stroke at least one credited, openly licensed animation', () => {
-    for (const s of app.strokes) {
+  it('gives every competitive stroke at least one credited, openly licensed animation', () => {
+    for (const s of app.strokes.filter((x) => ['freestyle', 'backstroke', 'breaststroke', 'butterfly'].includes(x.key))) {
       expect(s.media.length).toBeGreaterThan(0);
       for (const m of s.media) {
         expect(m.credit.license).toMatch(/^CC BY-SA/);
         expect(m.alt.length).toBeGreaterThan(20);
       }
+    }
+  });
+
+  it('has about 30 or more drills, each linked from a stroke or progression', () => {
+    expect(app.drills.length).toBeGreaterThanOrEqual(30);
+    const linked = new Set(app.strokes.flatMap((s) => s.drillSlugs));
+    for (const d of app.drills) {
+      expect(linked.has(d.slug) || d.relations.progressionOf.length > 0).toBe(true);
+    }
+  });
+
+  it('never gives a MET value without a Compendium code', () => {
+    for (const s of app.strokes) {
+      const has = s.met.recreational !== undefined || s.met.vigorous !== undefined;
+      expect(has ? s.met.compendiumCodes.length > 0 : s.met.compendiumCodes.length === 0).toBe(true);
     }
   });
 });

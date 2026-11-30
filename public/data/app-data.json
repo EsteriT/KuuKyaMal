@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-29T17:16:49+00:00",
+ "generatedAt": "2026-11-30T08:43:46+00:00",
  "version": 1,
  "strokes": [
   {
@@ -214,10 +214,19 @@
     }
    ],
    "drillSlugs": [
-    "bobs",
     "kick-on-board",
+    "body-position-kick",
+    "torpedo-kick",
     "side-kick",
-    "catch-up"
+    "catch-up",
+    "single-arm-switch",
+    "single-arm-freestyle",
+    "three-quarter-catch-up",
+    "fingertrail",
+    "front-crawl-pull",
+    "slow-motion-freestyle",
+    "head-up-freestyle",
+    "water-polo-swim"
    ],
    "media": [
     {
@@ -368,6 +377,22 @@
      ],
      "depth": "deep",
      "status": "verified"
+    },
+    {
+     "text": "Keep your head still and neutral, looking at the ceiling with your chin off your chest.",
+     "sources": [
+      "uga_fundamentals"
+     ],
+     "depth": "deep",
+     "status": "verified"
+    },
+    {
+     "text": "The flags hung across the pool tell you the wall is near. Either roll onto your front as you come in, or reach one hand out and kick into the wall hand first.",
+     "sources": [
+      "uga_fundamentals"
+     ],
+     "depth": "deep",
+     "status": "verified"
     }
    ],
    "benefits": [
@@ -427,6 +452,14 @@
    "firstSession": "Kick on your back for 4 × 25 m, then swim 4 × 25 m backstroke, resting 30–60 seconds after each length.",
    "safety": [
     {
+     "text": "You can't see where you're going, so use the ceiling markings and the backstroke flags to judge the wall.",
+     "sources": [
+      "uga_fundamentals"
+     ],
+     "depth": "basic",
+     "status": "verified"
+    },
+    {
      "text": "Don't swim alone, and don't drink alcohol before swimming. The WHO lists both as behaviours that raise drowning risk.",
      "sources": [
       "who_drowning"
@@ -436,7 +469,13 @@
     }
    ],
    "drillSlugs": [
-    "back-kick"
+    "back-kick",
+    "streamlined-back-kick",
+    "single-arm-back-kick",
+    "backstroke-7-and-7",
+    "double-arm-backstroke",
+    "single-arm-backstroke",
+    "backstroke-catch-up"
    ],
    "media": [
     {
@@ -518,8 +557,7 @@
      "pectoralis_major",
      "triceps",
      "adductors",
-     "quadriceps",
-     "gluteus"
+     "quadriceps"
     ],
     "secondary": [
      "biceps",
@@ -529,10 +567,13 @@
     ],
     "sources": [
      "conceicao2014",
-     "nicol2022_breaststroke"
+     "nicol2022_breaststroke",
+     "olstad2017",
+     "vaz2016",
+     "guo2026"
     ],
-    "status": "draft",
-    "note": "Upper-body muscles (pectoralis major, triceps, biceps, front deltoid) are confirmed by EMG (Conceição 2014). The leg muscles come from coaching knowledge; no open leg EMG source found yet."
+    "status": "verified",
+    "note": "Named in muscle-activity (EMG) studies of breaststroke: chest, triceps, biceps and front shoulder in the arm pull; inner thighs (adductors), front thigh (rectus femoris), hamstrings and calves in the kick. Glutes weren't measured in these studies."
    },
    "steps": [
     {
@@ -683,7 +724,11 @@
    ],
    "drillSlugs": [
     "breaststroke-kick-board",
-    "bobs"
+    "breaststroke-kick-on-back",
+    "two-kicks-one-pull",
+    "sculling",
+    "breaststroke-pull",
+    "breaststroke-arms-flutter-kick"
    ],
    "media": [
     {
@@ -852,9 +897,10 @@
     {
      "fault": "Kicking only from the knees.",
      "fix": "Make the wave travel from your head to your toes, with legs and feet together.",
-     "drillSlug": "dolphin-kick",
+     "drillSlug": "chest-press",
      "sources": [
-      "se_butterfly"
+      "se_butterfly",
+      "swimwales_fly"
      ],
      "status": "verified"
     },
@@ -881,8 +927,10 @@
     }
    ],
    "drillSlugs": [
-    "dolphin-kick",
-    "one-arm-fly"
+    "chest-press",
+    "one-arm-fly",
+    "flat-fly-pull",
+    "six-kicks-one-pull"
    ],
    "media": [
     {
@@ -912,6 +960,594 @@
      }
     }
    ]
+  },
+  {
+   "id": "stroke-sidestroke",
+   "slug": "sidestroke",
+   "key": "sidestroke",
+   "name": "Sidestroke",
+   "aka": [],
+   "level": "beginner",
+   "summary": "A restful stroke swum on your side, with a scissors kick and a long glide. Your mouth stays out of the water, so breathing is easy.",
+   "met": {
+    "vigorous": 7.0,
+    "compendiumCodes": [
+     "18320"
+    ]
+   },
+   "bodyAreas": [
+    "shoulders",
+    "back",
+    "arms",
+    "hips",
+    "legs"
+   ],
+   "goals": [
+    "fitness",
+    "low_impact",
+    "relaxation"
+   ],
+   "gear": [
+    "none"
+   ],
+   "muscles": {
+    "primary": [
+     "latissimus_dorsi",
+     "pectoralis_major",
+     "adductors",
+     "hamstrings"
+    ],
+    "secondary": [
+     "triceps",
+     "deltoids",
+     "obliques",
+     "quadriceps"
+    ],
+    "sources": [
+     "scouting_strokes"
+    ],
+    "status": "draft",
+    "note": "No muscle-activity study of sidestroke found yet. This list is inferred from the arm pull and scissors kick, and needs a source."
+   },
+   "steps": [
+    {
+     "text": "Glide on your side with one ear in the water and your nose, mouth and other ear out.",
+     "sources": [
+      "scouting_strokes"
+     ],
+     "depth": "basic",
+     "status": "verified"
+    },
+    {
+     "text": "Stretch your bottom (leading) arm out in front with your ear resting on that shoulder, palm down. Rest your top (trailing) arm along your body.",
+     "sources": [
+      "scouting_strokes"
+     ],
+     "depth": "basic",
+     "status": "verified"
+    },
+    {
+     "text": "Pull the leading arm down towards your chest, while sliding the trailing arm up your body so both hands meet in front of your upper chest.",
+     "sources": [
+      "scouting_strokes"
+     ],
+     "depth": "basic",
+     "status": "verified"
+    },
+    {
+     "text": "Scissors kick: draw your heels up, move your top leg forward and bottom leg back, then snap them together like closing scissors.",
+     "sources": [
+      "scouting_strokes"
+     ],
+     "depth": "basic",
+     "status": "verified"
+    },
+    {
+     "text": "As you kick, push the trailing arm back towards your feet while the leading arm reaches forward again. Then glide for three or four counts.",
+     "sources": [
+      "scouting_strokes"
+     ],
+     "depth": "basic",
+     "status": "verified"
+    },
+    {
+     "text": "Remember: pull, kick, glide. Breathe in during the leading arm's pull and out during the trailing arm's push.",
+     "sources": [
+      "scouting_strokes"
+     ],
+     "depth": "deep",
+     "status": "verified"
+    }
+   ],
+   "benefits": [
+    {
+     "text": "A good long-distance stroke with a long, restful glide.",
+     "sources": [
+      "scouting_strokes"
+     ],
+     "depth": "basic",
+     "status": "verified"
+    },
+    {
+     "text": "Effort is about 7.0 METs for general sidestroke swimming.",
+     "sources": [
+      "compendium2024"
+     ],
+     "depth": "basic",
+     "status": "verified"
+    },
+    {
+     "text": "Breathing is easy because your mouth stays out of the water.",
+     "sources": [
+      "scouting_strokes"
+     ],
+     "depth": "basic",
+     "status": "verified"
+    }
+   ],
+   "mistakes": [
+    {
+     "fault": "Rushing from stroke to stroke.",
+     "fix": "Hold the glide for three or four counts before the next pull.",
+     "sources": [
+      "scouting_strokes"
+     ],
+     "status": "verified"
+    },
+    {
+     "fault": "Legs drifting apart during the glide.",
+     "fix": "Keep your legs together with toes pointed back while you glide.",
+     "sources": [
+      "scouting_strokes"
+     ],
+     "status": "verified"
+    }
+   ],
+   "firstSession": "Practise the scissors kick holding the wall, then swim 4 × 25 m on your stronger side with plenty of rest. Try the other side too.",
+   "safety": [
+    {
+     "text": "Don't swim alone, and don't drink alcohol before swimming. The WHO lists both as behaviours that raise drowning risk.",
+     "sources": [
+      "who_drowning"
+     ],
+     "depth": "basic",
+     "status": "verified"
+    }
+   ],
+   "drillSlugs": [
+    "back-float",
+    "front-float"
+   ],
+   "media": []
+  },
+  {
+   "id": "stroke-elementary-backstroke",
+   "slug": "elementary-backstroke",
+   "key": "elementary_backstroke",
+   "name": "Elementary backstroke",
+   "aka": [],
+   "level": "beginner",
+   "summary": "A slow, restful stroke on your back. Arms and legs move together, then you glide. A good energy-saving stroke.",
+   "met": {
+    "compendiumCodes": []
+   },
+   "bodyAreas": [
+    "shoulders",
+    "arms",
+    "hips",
+    "legs"
+   ],
+   "goals": [
+    "learn_to_swim",
+    "low_impact",
+    "relaxation"
+   ],
+   "gear": [
+    "none"
+   ],
+   "muscles": {
+    "primary": [
+     "latissimus_dorsi",
+     "triceps",
+     "adductors",
+     "quadriceps"
+    ],
+    "secondary": [
+     "deltoids",
+     "pectoralis_major",
+     "hamstrings",
+     "calves"
+    ],
+    "sources": [
+     "scouting_strokes"
+    ],
+    "status": "draft",
+    "note": "No muscle-activity study of elementary backstroke found yet. This list is inferred from the arm sweep and whip kick, and needs a source."
+   },
+   "steps": [
+    {
+     "text": "Float on your back with your legs straight, toes pointed and hands resting on your thighs.",
+     "sources": [
+      "scouting_strokes"
+     ],
+     "depth": "basic",
+     "status": "verified"
+    },
+    {
+     "text": "Slide your hands up your sides to your shoulders, elbows tucked in, while bringing your heels back towards you (like breaststroke).",
+     "sources": [
+      "uga_watersafety",
+      "scouting_strokes"
+     ],
+     "depth": "basic",
+     "status": "verified"
+    },
+    {
+     "text": "Reach your arms out to the sides and your legs out into a V, making an X shape.",
+     "sources": [
+      "uga_watersafety"
+     ],
+     "depth": "basic",
+     "status": "verified"
+    },
+    {
+     "text": "Sweep your arms down to your sides and snap your legs together at the same time, pushing the water away from you.",
+     "sources": [
+      "uga_watersafety",
+      "scouting_strokes"
+     ],
+     "depth": "basic",
+     "status": "verified"
+    },
+    {
+     "text": "Glide until you start to slow down, then start the next stroke.",
+     "sources": [
+      "uga_watersafety"
+     ],
+     "depth": "basic",
+     "status": "verified"
+    },
+    {
+     "text": "Keep your forehead slightly higher than your chin as your arms push, to keep water out of your nose and mouth.",
+     "sources": [
+      "scouting_strokes"
+     ],
+     "depth": "deep",
+     "status": "verified"
+    }
+   ],
+   "benefits": [
+    {
+     "text": "An energy-saving stroke you can use to keep going for a long time.",
+     "sources": [
+      "uga_watersafety",
+      "scouting_strokes"
+     ],
+     "depth": "basic",
+     "status": "verified"
+    },
+    {
+     "text": "You stay on your back, so you can breathe freely the whole time.",
+     "sources": [
+      "uga_watersafety"
+     ],
+     "depth": "basic",
+     "status": "verified"
+    }
+   ],
+   "mistakes": [
+    {
+     "fault": "Hurrying the next stroke.",
+     "fix": "This is a resting stroke: glide for three or four counts before starting again.",
+     "sources": [
+      "scouting_strokes"
+     ],
+     "status": "verified"
+    },
+    {
+     "fault": "Knees spreading wide in the kick.",
+     "fix": "Keep your knees no wider than your hips; let your feet do the work.",
+     "sources": [
+      "scouting_strokes"
+     ],
+     "status": "verified"
+    }
+   ],
+   "firstSession": "Float on your back for a few seconds to settle, then try 4 × 10–15 m of elementary backstroke in the shallow end, standing up to rest.",
+   "safety": [
+    {
+     "text": "Don't swim alone, and don't drink alcohol before swimming. The WHO lists both as behaviours that raise drowning risk.",
+     "sources": [
+      "who_drowning"
+     ],
+     "depth": "basic",
+     "status": "verified"
+    }
+   ],
+   "drillSlugs": [
+    "back-float",
+    "breaststroke-kick-on-back"
+   ],
+   "media": []
+  },
+  {
+   "id": "stroke-treading-water",
+   "slug": "treading-water",
+   "key": "treading_water",
+   "name": "Treading water",
+   "aka": [],
+   "level": "beginner",
+   "summary": "Staying upright in deep water with your head above the surface. An essential safety skill before swimming out of your depth.",
+   "met": {
+    "recreational": 3.5,
+    "vigorous": 9.8,
+    "compendiumCodes": [
+     "18350",
+     "18340"
+    ]
+   },
+   "bodyAreas": [
+    "shoulders",
+    "arms",
+    "core",
+    "hips",
+    "legs"
+   ],
+   "goals": [
+    "learn_to_swim",
+    "fitness"
+   ],
+   "gear": [
+    "none"
+   ],
+   "muscles": {
+    "primary": [
+     "adductors",
+     "quadriceps",
+     "hamstrings",
+     "deltoids"
+    ],
+    "secondary": [
+     "pectoralis_major",
+     "rectus_abdominis",
+     "calves"
+    ],
+    "sources": [
+     "uga_watersafety"
+    ],
+    "status": "draft",
+    "note": "No muscle-activity study of recreational treading water found yet. This list is inferred from the sculling and kicking actions, and needs a source."
+   },
+   "steps": [
+    {
+     "text": "Stay upright in the water.",
+     "sources": [
+      "uga_watersafety"
+     ],
+     "depth": "basic",
+     "status": "verified"
+    },
+    {
+     "text": "Keep your hands under the surface, sculling the water in and out.",
+     "sources": [
+      "uga_watersafety"
+     ],
+     "depth": "basic",
+     "status": "verified"
+    },
+    {
+     "text": "Kick with a freestyle kick, a breaststroke kick or an eggbeater kick (breaststroke-like, with the legs alternating).",
+     "sources": [
+      "uga_watersafety"
+     ],
+     "depth": "basic",
+     "status": "verified"
+    },
+    {
+     "text": "Let a strong, steady kick push you up while your arms keep your upper body upright and your head supported.",
+     "sources": [
+      "uga_watersafety"
+     ],
+     "depth": "basic",
+     "status": "verified"
+    }
+   ],
+   "benefits": [
+    {
+     "text": "Lets you stay safely in deep water, which you need before swimming out of your depth.",
+     "sources": [
+      "uga_watersafety"
+     ],
+     "depth": "basic",
+     "status": "verified"
+    },
+    {
+     "text": "Effort is about 3.5 METs at a moderate effort and 9.8 METs when done fast and hard.",
+     "sources": [
+      "compendium2024"
+     ],
+     "depth": "basic",
+     "status": "verified"
+    }
+   ],
+   "mistakes": [
+    {
+     "fault": "Lifting your hands out of the water.",
+     "fix": "Keep your hands just under the surface, sculling in and out.",
+     "drillSlug": "sculling",
+     "sources": [
+      "uga_watersafety"
+     ],
+     "status": "verified"
+    },
+    {
+     "fault": "Kicking weakly and sinking.",
+     "fix": "Keep a strong, steady kick. Try the eggbeater kick for efficiency.",
+     "drillSlug": "eggbeater-kick",
+     "sources": [
+      "uga_watersafety"
+     ],
+     "status": "verified"
+    }
+   ],
+   "firstSession": "In water just out of your depth, next to the wall: tread for 15–30 seconds, rest holding the wall, and repeat 4–6 times.",
+   "safety": [
+    {
+     "text": "Learn this in a supervised pool, close to the wall, before relying on it in deep or open water.",
+     "sources": [
+      "uga_watersafety",
+      "who_drowning"
+     ],
+     "depth": "basic",
+     "status": "draft"
+    },
+    {
+     "text": "Don't swim alone, and don't drink alcohol before swimming. The WHO lists both as behaviours that raise drowning risk.",
+     "sources": [
+      "who_drowning"
+     ],
+     "depth": "basic",
+     "status": "verified"
+    }
+   ],
+   "drillSlugs": [
+    "eggbeater-kick",
+    "back-float"
+   ],
+   "media": []
+  },
+  {
+   "id": "stroke-floating-and-breathing",
+   "slug": "floating-and-breathing",
+   "key": "basics",
+   "name": "Floating and breathing",
+   "aka": [],
+   "level": "first_swim",
+   "summary": "The first skills: breathing out underwater and floating on your front and back. They make every stroke easier and safer.",
+   "met": {
+    "compendiumCodes": []
+   },
+   "bodyAreas": [
+    "core"
+   ],
+   "goals": [
+    "learn_to_swim",
+    "relaxation"
+   ],
+   "gear": [
+    "none"
+   ],
+   "muscles": {
+    "primary": [
+     "rectus_abdominis"
+    ],
+    "secondary": [
+     "erector_spinae"
+    ],
+    "sources": [
+     "uga_watersafety"
+    ],
+    "status": "draft",
+    "note": "Floating uses little muscle effort. No muscle-activity study found; this is a placeholder that needs a source."
+   },
+   "steps": [
+    {
+     "text": "Breathe out through your nose under the water, then lift your head out to breathe in through your mouth. Breathing out through the mouth is fine too.",
+     "sources": [
+      "uga_fundamentals"
+     ],
+     "depth": "basic",
+     "status": "verified"
+    },
+    {
+     "text": "Front float: lie face-down at your natural floating point, breathing out slowly; lift your head gently when you need air.",
+     "sources": [
+      "uga_watersafety"
+     ],
+     "depth": "basic",
+     "status": "verified"
+    },
+    {
+     "text": "Back float: lie flat on your back at the surface with a neutral neck, kicking now and then to keep your feet up.",
+     "sources": [
+      "uga_watersafety"
+     ],
+     "depth": "basic",
+     "status": "verified"
+    },
+    {
+     "text": "Everyone floats a little differently. Some people float flat; others float with their legs lower.",
+     "sources": [
+      "uga_watersafety"
+     ],
+     "depth": "deep",
+     "status": "verified"
+    }
+   ],
+   "benefits": [
+    {
+     "text": "Floating on your back lets you breathe and call for help, which makes it one of the most important safety skills.",
+     "sources": [
+      "uga_watersafety"
+     ],
+     "depth": "basic",
+     "status": "verified"
+    },
+    {
+     "text": "Getting comfortable putting your face in the water and breathing out is the first step before learning any stroke.",
+     "sources": [
+      "uga_fundamentals"
+     ],
+     "depth": "basic",
+     "status": "verified"
+    }
+   ],
+   "mistakes": [
+    {
+     "fault": "Holding your breath with your face in the water.",
+     "fix": "Breathe out steadily underwater, then lift to breathe in.",
+     "drillSlug": "bobs",
+     "sources": [
+      "uga_fundamentals"
+     ],
+     "status": "verified"
+    },
+    {
+     "fault": "Tensing up and sinking.",
+     "fix": "Let the water hold you; kick gently now and then to keep your feet up on your back.",
+     "drillSlug": "back-float",
+     "sources": [
+      "uga_watersafety"
+     ],
+     "status": "verified"
+    }
+   ],
+   "firstSession": "In the shallow end, holding the wall: 10 bobs, then 3–5 front floats and 3–5 back floats of a few seconds each, standing between goes.",
+   "safety": [
+    {
+     "text": "Learn in a supervised pool, in water you can stand in. If you can't swim yet, lessons with a qualified teacher are the safest way to learn.",
+     "sources": [
+      "swim_england_adult",
+      "who_drowning"
+     ],
+     "depth": "basic",
+     "status": "verified"
+    },
+    {
+     "text": "Don't swim alone, and don't drink alcohol before swimming. The WHO lists both as behaviours that raise drowning risk.",
+     "sources": [
+      "who_drowning"
+     ],
+     "depth": "basic",
+     "status": "verified"
+    }
+   ],
+   "drillSlugs": [
+    "bobs",
+    "front-float",
+    "back-float"
+   ],
+   "media": []
   }
  ],
  "drills": [
@@ -925,17 +1561,19 @@
     "none"
    ],
    "focus": "breathing",
-   "summary": "Practise breathing out underwater and in above water while standing in shallow water.",
+   "summary": "Practise breathing out underwater and in above water, in shallow water.",
    "steps": [
-    "Stand in chest-deep water holding the wall.",
-    "Take a breath, sink your face under and breathe out steadily through your nose and mouth.",
-    "Come up, breathe in, and repeat 10 times."
+    "Stand in shallow water, holding the wall if you like.",
+    "Breathe in through your mouth, then put your face in the water.",
+    "Breathe out slowly through your nose underwater.",
+    "Lift your head out and breathe in through your mouth. Repeat 10 times."
    ],
    "cues": [
-    "Hum or blow bubbles so you know air is going out.",
-    "Stay relaxed; there's no rush."
+    "Don't hold your breath; keep air flowing out.",
+    "Breathing out through the mouth is fine too."
    ],
    "sources": [
+    "uga_fundamentals",
     "se_front_crawl_breathing"
    ],
    "status": "draft",
@@ -945,13 +1583,155 @@
      "holding_breath"
     ]
    },
-   "note": "The technique this drill practises comes from the cited page. The drill itself is standard coaching practice and still needs a source that describes it.",
+   "note": "The breathing pattern is sourced. Doing it as a standing bob in shallow water is a common teaching format we have not yet found described in an open source.",
    "similarSlugs": [
-    "side-kick",
+    "front-float",
+    "two-kicks-one-pull",
+    "head-up-freestyle",
+    "back-float",
+    "side-kick"
+   ]
+  },
+  {
+   "id": "drill-front-float",
+   "slug": "front-float",
+   "name": "Front float",
+   "stroke": "basics",
+   "level": "first_swim",
+   "gear": [
+    "none"
+   ],
+   "focus": "floating",
+   "summary": "Lie face-down and let the water hold you up, lifting your head only to breathe.",
+   "steps": [
+    "Lie face-down at your natural floating point.",
+    "Keep your face in the water and breathe out more slowly than normal.",
+    "When you need air, lift your head gently, breathe in slowly, and put your face back in."
+   ],
+   "cues": [
+    "Everyone floats a little differently: some float flat, others with their legs lower."
+   ],
+   "sources": [
+    "uga_watersafety"
+   ],
+   "status": "verified",
+   "relations": {
+    "progressionOf": [],
+    "fixes": []
+   },
+   "similarSlugs": [
+    "back-float",
+    "bobs",
+    "sculling",
+    "body-position-kick",
+    "back-kick"
+   ]
+  },
+  {
+   "id": "drill-back-float",
+   "slug": "back-float",
+   "name": "Back float",
+   "stroke": "basics",
+   "level": "first_swim",
+   "gear": [
+    "none"
+   ],
+   "focus": "floating",
+   "summary": "Float on your back with your face out of the water, so you can breathe and call for help.",
+   "steps": [
+    "Lie on your back in a backstroke position.",
+    "Make your body as flat as you can at the surface, keeping your neck neutral.",
+    "Kick now and then if needed to keep your feet up near the surface."
+   ],
+   "cues": [
+    "This is one of the most important safety skills: you can breathe and shout while resting."
+   ],
+   "sources": [
+    "uga_watersafety"
+   ],
+   "status": "verified",
+   "relations": {
+    "progressionOf": [
+     "front-float"
+    ],
+    "fixes": []
+   },
+   "similarSlugs": [
+    "front-float",
     "back-kick",
-    "one-arm-fly",
-    "dolphin-kick",
-    "breaststroke-kick-board"
+    "breaststroke-kick-on-back",
+    "breaststroke-kick-board",
+    "head-up-freestyle"
+   ]
+  },
+  {
+   "id": "drill-eggbeater-kick",
+   "slug": "eggbeater-kick",
+   "name": "Eggbeater kick",
+   "stroke": "treading_water",
+   "level": "improving",
+   "gear": [
+    "none"
+   ],
+   "focus": "treading water",
+   "summary": "The alternating, breaststroke-like kick used to tread water efficiently.",
+   "steps": [
+    "Stay upright in deep water with your hands sculling just under the surface.",
+    "Kick like breaststroke, but with the legs alternating instead of moving together.",
+    "Keep a strong, steady kick to push your body up, and use your arms to keep your head supported."
+   ],
+   "cues": [
+    "Freestyle or breaststroke kicks also work for treading water."
+   ],
+   "sources": [
+    "uga_watersafety"
+   ],
+   "status": "verified",
+   "relations": {
+    "progressionOf": [],
+    "fixes": []
+   },
+   "similarSlugs": [
+    "breaststroke-arms-flutter-kick",
+    "breaststroke-kick-board",
+    "breaststroke-kick-on-back",
+    "two-kicks-one-pull",
+    "head-up-freestyle"
+   ]
+  },
+  {
+   "id": "drill-head-up-freestyle",
+   "slug": "head-up-freestyle",
+   "name": "Head-up freestyle",
+   "stroke": "freestyle",
+   "level": "improving",
+   "gear": [
+    "none"
+   ],
+   "focus": "sighting and safety",
+   "summary": "Freestyle with your chin out of the water, so you can see where you are going or call for help.",
+   "steps": [
+    "Swim normal freestyle arms and legs.",
+    "Keep your head raised so your chin is out of the water.",
+    "Keep your head as still as possible; don't swivel it side to side."
+   ],
+   "cues": [
+    "Useful in open water to keep track of the shore."
+   ],
+   "sources": [
+    "uga_watersafety"
+   ],
+   "status": "verified",
+   "relations": {
+    "progressionOf": [],
+    "fixes": []
+   },
+   "similarSlugs": [
+    "water-polo-swim",
+    "single-arm-freestyle",
+    "back-float",
+    "side-kick",
+    "eggbeater-kick"
    ]
   },
   {
@@ -964,76 +1744,231 @@
     "kickboard"
    ],
    "focus": "kick",
-   "summary": "Hold a kickboard in front of you and kick freestyle legs to learn a relaxed kick from the hips.",
+   "summary": "Practise the flutter kick while holding a kickboard or the pool edge.",
    "steps": [
-    "Hold the board with straight arms.",
-    "Kick with fairly straight legs from the hips and loose ankles.",
-    "Kick one length, rest, repeat."
+    "Hold a kickboard in front of you, or hold the edge of the pool.",
+    "Kick from your hips and thighs, not from your knees.",
+    "Keep your ankles relaxed and toes pointed behind you, with knees only slightly bent.",
+    "Keep your feet just under the water so only your heels break the surface."
    ],
    "cues": [
-    "Small, quick kicks.",
-    "Toes pointed, ankles loose."
+    "Your big toes should almost touch as they pass.",
+    "Smooth and steady, not big splashes."
    ],
    "sources": [
-    "se_front_crawl"
+    "scouting_strokes"
    ],
-   "status": "draft",
+   "status": "verified",
    "relations": {
-    "progressionOf": [
-     "bobs"
-    ],
+    "progressionOf": [],
     "fixes": [
      "knee_kick"
     ]
    },
-   "note": "The technique this drill practises comes from the cited page. The drill itself is standard coaching practice and still needs a source that describes it.",
    "similarSlugs": [
+    "breaststroke-kick-on-back",
     "breaststroke-kick-board",
-    "back-kick",
-    "side-kick",
-    "dolphin-kick",
-    "catch-up"
+    "streamlined-back-kick",
+    "six-kicks-one-pull",
+    "body-position-kick"
    ]
   },
   {
-   "id": "drill-side-kick",
-   "slug": "side-kick",
-   "name": "Side kick",
+   "id": "drill-body-position-kick",
+   "slug": "body-position-kick",
+   "name": "Body position kick",
    "stroke": "freestyle",
    "level": "beginner",
    "gear": [
-    "fins"
+    "fins",
+    "snorkel"
    ],
-   "focus": "breathing",
-   "summary": "Kick on your side with one arm stretched forward to practise the freestyle breathing position.",
+   "focus": "body position",
+   "summary": "Kick face-down with your arms by your sides to find a flat, horizontal body position.",
    "steps": [
-    "Lie on your side, bottom arm stretched forward, top arm on your hip.",
-    "Kick freestyle legs with one goggle in the water.",
-    "Roll your face down to breathe out, back to the side to breathe in."
+    "Put your face in the water, looking down and slightly forward.",
+    "Let your hips and heels rise so your body is flat.",
+    "Draw your tummy up towards the surface to engage your core.",
+    "Kick gently with your heels bubbling at the surface. Later, add a gentle side-to-side rotation."
    ],
    "cues": [
-    "Head stays on the stretched arm.",
-    "Roll your whole body, not just your head."
+    "Adding rotation needs a bit more kick so you don't sink."
    ],
    "sources": [
-    "se_front_crawl_breathing"
+    "swimwales_fc"
    ],
-   "status": "draft",
+   "status": "verified",
    "relations": {
     "progressionOf": [
      "kick-on-board"
     ],
     "fixes": [
+     "sinking_hips"
+    ]
+   },
+   "similarSlugs": [
+    "back-kick",
+    "side-kick",
+    "torpedo-kick",
+    "breaststroke-kick-board",
+    "streamlined-back-kick"
+   ]
+  },
+  {
+   "id": "drill-torpedo-kick",
+   "slug": "torpedo-kick",
+   "name": "Torpedo kick",
+   "stroke": "freestyle",
+   "level": "beginner",
+   "gear": [
+    "fins"
+   ],
+   "focus": "streamline",
+   "summary": "Kick with your arms stretched overhead in a streamline, the basic shape for every stroke.",
+   "steps": [
+    "Get into the flat body position from the body position kick.",
+    "Raise your arms overhead into a streamline.",
+    "Kick and hold a flat line. Beginners may find it easier on their back first, because breathing is easier."
+   ],
+   "cues": [
+    "Don't let your upper back round and lift, or your lower back sink."
+   ],
+   "sources": [
+    "swimwales_fc"
+   ],
+   "status": "verified",
+   "relations": {
+    "progressionOf": [
+     "body-position-kick"
+    ],
+    "fixes": []
+   },
+   "similarSlugs": [
+    "streamlined-back-kick",
+    "breaststroke-kick-board",
+    "two-kicks-one-pull",
+    "body-position-kick",
+    "back-kick"
+   ]
+  },
+  {
+   "id": "drill-side-kick",
+   "slug": "side-kick",
+   "name": "Single-arm kick (side kick)",
+   "stroke": "freestyle",
+   "level": "beginner",
+   "gear": [
+    "fins",
+    "snorkel"
+   ],
+   "focus": "rotation and breathing position",
+   "summary": "Kick on your side with one arm stretched forward, to learn the freestyle rotation.",
+   "steps": [
+    "Stretch one arm forward and keep the other by your side.",
+    "Rotate your hips and shoulders together to about 45 degrees.",
+    "Lengthen your body from fingertip to toe and keep your head still.",
+    "Press gently down with the fingertips of the front hand."
+   ],
+   "cues": [
+    "Rotate from the hips and shoulders together.",
+    "Keep head and body position as you rotate."
+   ],
+   "sources": [
+    "swimwales_fc"
+   ],
+   "status": "verified",
+   "relations": {
+    "progressionOf": [
+     "torpedo-kick"
+    ],
+    "fixes": [
      "head_lift_breathing"
     ]
    },
-   "note": "The technique this drill practises comes from the cited page. The drill itself is standard coaching practice and still needs a source that describes it.",
    "similarSlugs": [
+    "single-arm-back-kick",
+    "body-position-kick",
+    "single-arm-freestyle",
+    "backstroke-7-and-7",
+    "single-arm-switch"
+   ]
+  },
+  {
+   "id": "drill-single-arm-switch",
+   "slug": "single-arm-switch",
+   "name": "Single-arm kick and switch (12/6)",
+   "stroke": "freestyle",
+   "level": "improving",
+   "gear": [
+    "fins",
+    "snorkel"
+   ],
+   "focus": "arm recovery",
+   "summary": "Kick on your side, then recover one arm over the water and switch sides.",
+   "steps": [
+    "Kick 12 times on your side, as in the single-arm kick.",
+    "Recover the arm: slide the hand up past the hip with the elbow lifting towards the ceiling.",
+    "Swing the hand forward past your head and enter fingertips first, then wrist, then elbow, and extend.",
+    "When that feels smooth, cut the kicks between switches to 6."
+   ],
+   "cues": [
+    "Clean, precise hand entry."
+   ],
+   "sources": [
+    "swimwales_fc"
+   ],
+   "status": "verified",
+   "relations": {
+    "progressionOf": [
+     "side-kick"
+    ],
+    "fixes": []
+   },
+   "similarSlugs": [
+    "side-kick",
+    "single-arm-freestyle",
+    "catch-up",
+    "fingertrail",
+    "single-arm-back-kick"
+   ]
+  },
+  {
+   "id": "drill-single-arm-freestyle",
+   "slug": "single-arm-freestyle",
+   "name": "Single-arm freestyle",
+   "stroke": "freestyle",
+   "level": "improving",
+   "gear": [
+    "fins"
+   ],
+   "focus": "balance and pull",
+   "summary": "Swim freestyle with one arm while the other stays by your side.",
+   "steps": [
+    "Keep one arm by your side and swim with the other.",
+    "Breathe to the side of the non-pulling arm.",
+    "Swim slowly with a steady head position, then switch arms."
+   ],
+   "cues": [
+    "Builds balanced rotation and helps avoid overusing one side.",
+    "Notice how too much head movement upsets the stroke."
+   ],
+   "sources": [
+    "swimwales_fc",
+    "so_freestyle"
+   ],
+   "status": "verified",
+   "relations": {
+    "progressionOf": [
+     "single-arm-switch"
+    ],
+    "fixes": []
+   },
+   "similarSlugs": [
+    "side-kick",
     "one-arm-fly",
     "catch-up",
-    "bobs",
-    "kick-on-board",
-    "dolphin-kick"
+    "backstroke-7-and-7",
+    "single-arm-switch"
    ]
   },
   {
@@ -1046,20 +1981,22 @@
     "none"
    ],
    "focus": "arm timing",
-   "summary": "Swim freestyle but wait for one hand to touch the other in front before the next arm pulls.",
+   "summary": "Swim freestyle but leave one arm stretched forward until the other hand arrives next to it.",
    "steps": [
     "Start with both arms stretched forward.",
-    "Pull one arm through and back to the front until it touches the other hand.",
-    "Then pull with the other arm."
+    "Pull one arm through and bring it back to the front, next to the waiting hand.",
+    "Only then start the pull with the other arm."
    ],
    "cues": [
-    "Hands enter in line with your shoulders.",
-    "Stay long in the glide."
+    "Teaches balance and reaching fully forward on each stroke.",
+    "Slide the hand in fingers first.",
+    "Swim Wales notes that plain catch-up limits hip rotation; move on to the 3/4 catch-up once comfortable."
    ],
    "sources": [
-    "se_front_crawl"
+    "so_freestyle",
+    "swimwales_fc"
    ],
-   "status": "draft",
+   "status": "verified",
    "relations": {
     "progressionOf": [
      "side-kick"
@@ -1068,131 +2005,726 @@
      "crossover_entry"
     ]
    },
-   "note": "The technique this drill practises comes from the cited page. The drill itself is standard coaching practice and still needs a source that describes it.",
    "similarSlugs": [
+    "backstroke-catch-up",
+    "three-quarter-catch-up",
+    "single-arm-freestyle",
+    "one-arm-fly",
+    "single-arm-switch"
+   ]
+  },
+  {
+   "id": "drill-three-quarter-catch-up",
+   "slug": "three-quarter-catch-up",
+   "name": "3/4 catch-up",
+   "stroke": "freestyle",
+   "level": "improving",
+   "gear": [
+    "snorkel",
+    "fins"
+   ],
+   "focus": "timing and rotation",
+   "summary": "A catch-up where the next arm starts just before the hand lands, so the hips can rotate.",
+   "steps": [
+    "Swim catch-up, but pause just before the recovering hand enters the water.",
+    "Then complete the stroke at speed and with precision.",
+    "Let the hips drive forward with each hand entry."
+   ],
+   "cues": [
+    "Timing matters most here.",
+    "Avoid a flat catch, which tends to cause a dropped elbow."
+   ],
+   "sources": [
+    "swimwales_fc"
+   ],
+   "status": "verified",
+   "relations": {
+    "progressionOf": [
+     "catch-up"
+    ],
+    "fixes": []
+   },
+   "similarSlugs": [
+    "catch-up",
+    "backstroke-catch-up",
+    "water-polo-swim",
+    "side-kick",
+    "breaststroke-arms-flutter-kick"
+   ]
+  },
+  {
+   "id": "drill-fingertrail",
+   "slug": "fingertrail",
+   "name": "Fingertrail",
+   "stroke": "freestyle",
+   "level": "improving",
+   "gear": [
+    "fins",
+    "snorkel"
+   ],
+   "focus": "relaxed recovery",
+   "summary": "Drag your fingertips along the surface during the arm recovery to keep it relaxed.",
+   "steps": [
+    "Swim freestyle, trailing your fingertips along the water as each arm recovers.",
+    "Keep the stroke long and relaxed.",
+    "Keep the hand relaxed except at entry and during the push."
+   ],
+   "cues": [
+    "The recovery is a chance to save energy."
+   ],
+   "sources": [
+    "swimwales_fc"
+   ],
+   "status": "verified",
+   "relations": {
+    "progressionOf": [
+     "single-arm-switch"
+    ],
+    "fixes": []
+   },
+   "similarSlugs": [
+    "single-arm-switch",
+    "breaststroke-arms-flutter-kick",
     "one-arm-fly",
     "side-kick",
-    "kick-on-board",
-    "breaststroke-kick-board",
-    "back-kick"
+    "single-arm-freestyle"
+   ]
+  },
+  {
+   "id": "drill-front-crawl-pull",
+   "slug": "front-crawl-pull",
+   "name": "Front crawl pull",
+   "stroke": "freestyle",
+   "level": "improving",
+   "gear": [
+    "pull_buoy"
+   ],
+   "focus": "pull and core",
+   "summary": "Freestyle arms only, with a pull buoy holding your legs up.",
+   "steps": [
+    "Put a pull buoy between your thighs and swim freestyle arms only.",
+    "Use your core to stay balanced and straight.",
+    "Over time, progress to swimming without the buoy."
+   ],
+   "cues": [
+    "Add paddles only gradually, once technique is solid."
+   ],
+   "sources": [
+    "swimwales_fc"
+   ],
+   "status": "verified",
+   "relations": {
+    "progressionOf": [
+     "single-arm-freestyle"
+    ],
+    "fixes": []
+   },
+   "similarSlugs": [
+    "flat-fly-pull",
+    "breaststroke-pull",
+    "double-arm-backstroke",
+    "slow-motion-freestyle",
+    "single-arm-freestyle"
+   ]
+  },
+  {
+   "id": "drill-water-polo-swim",
+   "slug": "water-polo-swim",
+   "name": "Water polo swim",
+   "stroke": "freestyle",
+   "level": "experienced",
+   "gear": [
+    "fins"
+   ],
+   "focus": "catch strength",
+   "summary": "Short, hard bursts of freestyle with your head up and still.",
+   "steps": [
+    "Swim freestyle with your chin on the surface and head still.",
+    "Keep your hips high.",
+    "Kick hard and swim only short bursts."
+   ],
+   "cues": [
+    "The raised head shortens the stroke and builds a high-elbow catch."
+   ],
+   "sources": [
+    "swimwales_fc"
+   ],
+   "status": "verified",
+   "relations": {
+    "progressionOf": [
+     "front-crawl-pull"
+    ],
+    "fixes": []
+   },
+   "similarSlugs": [
+    "head-up-freestyle",
+    "three-quarter-catch-up",
+    "backstroke-catch-up",
+    "breaststroke-arms-flutter-kick",
+    "catch-up"
+   ]
+  },
+  {
+   "id": "drill-slow-motion-freestyle",
+   "slug": "slow-motion-freestyle",
+   "name": "Slow-motion freestyle",
+   "stroke": "freestyle",
+   "level": "improving",
+   "gear": [
+    "none"
+   ],
+   "focus": "technique check",
+   "summary": "Swim freestyle very slowly so mistakes become easy to spot.",
+   "steps": [
+    "Swim freestyle in slow motion without any equipment.",
+    "Focus on every part of the stroke: body position, rotation, entry and pull."
+   ],
+   "cues": [
+    "Slow swimming exaggerates faults, so it's a good time for a coach or friend to watch."
+   ],
+   "sources": [
+    "swimwales_fc"
+   ],
+   "status": "verified",
+   "relations": {
+    "progressionOf": [],
+    "fixes": []
+   },
+   "similarSlugs": [
+    "front-crawl-pull",
+    "single-arm-freestyle",
+    "catch-up",
+    "water-polo-swim",
+    "backstroke-catch-up"
    ]
   },
   {
    "id": "drill-back-kick",
    "slug": "back-kick",
-   "name": "Backstroke kick with arms at sides",
+   "name": "Backstroke kick with arms by your sides",
    "stroke": "backstroke",
    "level": "first_swim",
    "gear": [
     "none"
    ],
    "focus": "body position",
-   "summary": "Kick on your back with arms by your sides to learn a high, flat body position.",
+   "summary": "Kick on your back with your arms by your sides to learn a high, flat position.",
    "steps": [
-    "Float on your back, ears in the water, arms at your sides.",
-    "Kick from the hips with knees under the surface.",
-    "Push your hips up toward the ceiling."
+    "Float on your back, eyes looking up and slightly towards your feet.",
+    "Kick from your hips with very little knee bend.",
+    "Don't tip your head too far back; keep your core connected.",
+    "Later, add a gentle rotation from the hips."
    ],
    "cues": [
-    "Look straight up.",
-    "Knees stay under the water."
+    "Beginners can hold a float at their sides, above the hips."
    ],
    "sources": [
+    "swimwales_bk",
     "se_backstroke"
    ],
-   "status": "draft",
+   "status": "verified",
    "relations": {
-    "progressionOf": [],
+    "progressionOf": [
+     "back-float"
+    ],
     "fixes": [
      "sinking_hips",
      "knee_kick"
     ]
    },
-   "note": "The technique this drill practises comes from the cited page. The drill itself is standard coaching practice and still needs a source that describes it.",
    "similarSlugs": [
-    "kick-on-board",
-    "dolphin-kick",
+    "body-position-kick",
+    "streamlined-back-kick",
+    "back-float",
+    "torpedo-kick",
+    "breaststroke-kick-on-back"
+   ]
+  },
+  {
+   "id": "drill-streamlined-back-kick",
+   "slug": "streamlined-back-kick",
+   "name": "Streamlined backstroke kick",
+   "stroke": "backstroke",
+   "level": "beginner",
+   "gear": [
+    "fins"
+   ],
+   "focus": "streamline and kick",
+   "summary": "Kick on your back with your arms stretched overhead.",
+   "steps": [
+    "Start with the arms-by-side kick, then raise your arms overhead into a streamline.",
+    "Don't let your ribs flare up as your arms go back.",
+    "Kick strongly from the hips, keeping steady pressure.",
+    "Add a little rotation as you kick."
+   ],
+   "cues": [
+    "Good for both skill and endurance."
+   ],
+   "sources": [
+    "swimwales_bk"
+   ],
+   "status": "verified",
+   "relations": {
+    "progressionOf": [
+     "back-kick"
+    ],
+    "fixes": []
+   },
+   "similarSlugs": [
+    "torpedo-kick",
     "breaststroke-kick-board",
+    "back-kick",
+    "single-arm-back-kick",
+    "breaststroke-kick-on-back"
+   ]
+  },
+  {
+   "id": "drill-single-arm-back-kick",
+   "slug": "single-arm-back-kick",
+   "name": "Single-arm backstroke kick",
+   "stroke": "backstroke",
+   "level": "improving",
+   "gear": [
+    "fins"
+   ],
+   "focus": "rotation",
+   "summary": "Kick on your back with one arm extended, rotated to about 45 degrees.",
+   "steps": [
+    "Extend one arm overhead and keep the other by your side.",
+    "Rotate your hips and shoulders together to about 45 degrees.",
+    "Keep your head still, and don't let the top shoulder lift towards your chin."
+   ],
+   "cues": [
+    "Stretch long from fingertip to toe."
+   ],
+   "sources": [
+    "swimwales_bk"
+   ],
+   "status": "verified",
+   "relations": {
+    "progressionOf": [
+     "streamlined-back-kick"
+    ],
+    "fixes": []
+   },
+   "similarSlugs": [
     "side-kick",
-    "bobs"
+    "backstroke-7-and-7",
+    "single-arm-backstroke",
+    "streamlined-back-kick",
+    "single-arm-switch"
+   ]
+  },
+  {
+   "id": "drill-backstroke-7-and-7",
+   "slug": "backstroke-7-and-7",
+   "name": "Backstroke 7 and 7",
+   "stroke": "backstroke",
+   "level": "improving",
+   "gear": [
+    "fins"
+   ],
+   "focus": "rotation timing",
+   "summary": "Kick 7 counts on one side, take half a stroke to roll to the other side, and repeat.",
+   "steps": [
+    "Push off on your back with one arm extended and the other at your side.",
+    "Kick for 7 counts.",
+    "Take half a backstroke arm stroke to roll onto the other side.",
+    "Kick 7 counts there, then switch back. Keep going."
+   ],
+   "cues": [
+    "The shoulder should pop up on the side you roll away from.",
+    "Hips rotate together with the shoulders."
+   ],
+   "sources": [
+    "so_backstroke"
+   ],
+   "status": "verified",
+   "relations": {
+    "progressionOf": [
+     "single-arm-back-kick"
+    ],
+    "fixes": []
+   },
+   "similarSlugs": [
+    "side-kick",
+    "single-arm-back-kick",
+    "single-arm-freestyle",
+    "backstroke-catch-up",
+    "streamlined-back-kick"
+   ]
+  },
+  {
+   "id": "drill-double-arm-backstroke",
+   "slug": "double-arm-backstroke",
+   "name": "Double-arm backstroke",
+   "stroke": "backstroke",
+   "level": "improving",
+   "gear": [
+    "pull_buoy"
+   ],
+   "focus": "entry and pull",
+   "summary": "Swim backstroke with both arms moving together, like rowing a boat.",
+   "steps": [
+    "Bring both arms over together and enter little finger first, just outside shoulder width.",
+    "Press with the fingertips and speed up through the pull.",
+    "Glide at the end, then repeat."
+   ],
+   "cues": [
+    "Your face should never go under, and your body shouldn't bob as your hands enter."
+   ],
+   "sources": [
+    "swimwales_bk"
+   ],
+   "status": "verified",
+   "relations": {
+    "progressionOf": [
+     "streamlined-back-kick"
+    ],
+    "fixes": []
+   },
+   "similarSlugs": [
+    "flat-fly-pull",
+    "breaststroke-pull",
+    "front-crawl-pull",
+    "single-arm-backstroke",
+    "catch-up"
+   ]
+  },
+  {
+   "id": "drill-single-arm-backstroke",
+   "slug": "single-arm-backstroke",
+   "name": "Single-arm backstroke",
+   "stroke": "backstroke",
+   "level": "improving",
+   "gear": [
+    "pull_buoy"
+   ],
+   "focus": "sequence",
+   "summary": "Swim backstroke with one arm, following the order hips, shoulders, hands.",
+   "steps": [
+    "Swim with one arm while the other stays still.",
+    "Let the hips rotate first, then the shoulders, then the hand.",
+    "Go slowly and get it right rather than rushing."
+   ],
+   "cues": [
+    "Don't cut corners on the sequence."
+   ],
+   "sources": [
+    "swimwales_bk"
+   ],
+   "status": "verified",
+   "relations": {
+    "progressionOf": [
+     "backstroke-7-and-7"
+    ],
+    "fixes": []
+   },
+   "similarSlugs": [
+    "single-arm-back-kick",
+    "side-kick",
+    "one-arm-fly",
+    "single-arm-freestyle",
+    "backstroke-catch-up"
+   ]
+  },
+  {
+   "id": "drill-backstroke-catch-up",
+   "slug": "backstroke-catch-up",
+   "name": "Backstroke catch-up",
+   "stroke": "backstroke",
+   "level": "improving",
+   "gear": [
+    "fins"
+   ],
+   "focus": "timing",
+   "summary": "Backstroke where each arm waits at your hip until the other arrives.",
+   "steps": [
+    "Swim backstroke, holding one hand at your hip.",
+    "Start the next stroke only when the other arm finishes at your hip.",
+    "Check body position, head position, timing and distance per stroke."
+   ],
+   "cues": [
+    "Keep a high elbow at the catch."
+   ],
+   "sources": [
+    "swimwales_bk"
+   ],
+   "status": "verified",
+   "relations": {
+    "progressionOf": [
+     "single-arm-backstroke"
+    ],
+    "fixes": []
+   },
+   "similarSlugs": [
+    "catch-up",
+    "three-quarter-catch-up",
+    "backstroke-7-and-7",
+    "water-polo-swim",
+    "single-arm-backstroke"
    ]
   },
   {
    "id": "drill-breaststroke-kick-board",
    "slug": "breaststroke-kick-board",
-   "name": "Breaststroke kick on a board",
+   "name": "Streamlined breaststroke kick",
    "stroke": "breaststroke",
    "level": "beginner",
    "gear": [
     "kickboard"
    ],
    "focus": "kick",
-   "summary": "Hold a kickboard and practise the breaststroke kick on its own.",
+   "summary": "Practise the breaststroke kick on its own from a flat, streamlined position.",
    "steps": [
-    "Hold the board with straight arms.",
-    "Bring heels toward your bottom, turn feet out.",
-    "Kick round and back until legs snap together, then glide."
+    "Get flat and streamlined at the surface.",
+    "Start with big kicks, keeping your upper body and lower back still.",
+    "As you go, make the kick narrower and more powerful.",
+    "Snap your feet together back into streamline after every kick."
    ],
    "cues": [
-    "Both feet move the same way.",
-    "Glide after every kick."
+    "You can hold a small float, but let it rise to your hands; don't push it down."
    ],
    "sources": [
+    "swimwales_br",
     "se_breaststroke_kick"
    ],
-   "status": "draft",
+   "status": "verified",
    "relations": {
     "progressionOf": [],
     "fixes": [
      "scissor_kick"
     ]
    },
-   "note": "The technique this drill practises comes from the cited page. The drill itself is standard coaching practice and still needs a source that describes it.",
    "similarSlugs": [
-    "kick-on-board",
-    "back-kick",
-    "side-kick",
-    "dolphin-kick",
-    "catch-up"
+    "streamlined-back-kick",
+    "torpedo-kick",
+    "breaststroke-kick-on-back",
+    "body-position-kick",
+    "breaststroke-arms-flutter-kick"
    ]
   },
   {
-   "id": "drill-dolphin-kick",
-   "slug": "dolphin-kick",
-   "name": "Dolphin kick with fins",
-   "stroke": "butterfly",
+   "id": "drill-breaststroke-kick-on-back",
+   "slug": "breaststroke-kick-on-back",
+   "name": "Breaststroke kick on your back",
+   "stroke": "breaststroke",
+   "level": "beginner",
+   "gear": [
+    "pull_buoy"
+   ],
+   "focus": "knee position",
+   "summary": "Do the breaststroke kick on your back, keeping your knees at the surface.",
+   "steps": [
+    "Lie flat on your back without letting your ribs flare.",
+    "Bring your feet up under your knees, keeping the knees at the surface.",
+    "Turn your feet out, then kick back, snapping your heels together and pointing your toes."
+   ],
+   "cues": [
+    "Knees can separate a little but should stay neutral."
+   ],
+   "sources": [
+    "swimwales_br"
+   ],
+   "status": "verified",
+   "relations": {
+    "progressionOf": [
+     "breaststroke-kick-board"
+    ],
+    "fixes": []
+   },
+   "similarSlugs": [
+    "breaststroke-kick-board",
+    "kick-on-board",
+    "back-float",
+    "flat-fly-pull",
+    "back-kick"
+   ]
+  },
+  {
+   "id": "drill-sculling",
+   "slug": "sculling",
+   "name": "Flat sculling",
+   "stroke": "breaststroke",
+   "level": "improving",
+   "gear": [
+    "snorkel"
+   ],
+   "focus": "feel for the water",
+   "summary": "Small sweeping hand movements in front of you that move you forwards or backwards.",
+   "steps": [
+    "Lie flat and streamlined with your face in the water and arms forward.",
+    "With fingers pointing down, sweep out to shoulder width and back in to move forwards.",
+    "Point your fingers up and repeat to travel backwards."
+   ],
+   "cues": [
+    "Hold your core and keep a streamlined line."
+   ],
+   "sources": [
+    "swimwales_br"
+   ],
+   "status": "verified",
+   "relations": {
+    "progressionOf": [],
+    "fixes": []
+   },
+   "similarSlugs": [
+    "breaststroke-kick-board",
+    "front-float",
+    "eggbeater-kick",
+    "catch-up",
+    "body-position-kick"
+   ]
+  },
+  {
+   "id": "drill-breaststroke-pull",
+   "slug": "breaststroke-pull",
+   "name": "Breaststroke pull",
+   "stroke": "breaststroke",
+   "level": "improving",
+   "gear": [
+    "pull_buoy"
+   ],
+   "focus": "pull",
+   "summary": "Breaststroke arms only, returning to streamline after every pull.",
+   "steps": [
+    "Start in streamline with a pull buoy between your thighs.",
+    "Scull out and hold as much water as you can, usually wider than your shoulders.",
+    "Turn your hands to face your feet and pull your body to your hands, not your hands to your body.",
+    "Return to streamline after every pull."
+   ],
+   "cues": [
+    "Pull yourself forward over your hands."
+   ],
+   "sources": [
+    "swimwales_br"
+   ],
+   "status": "verified",
+   "relations": {
+    "progressionOf": [
+     "sculling"
+    ],
+    "fixes": []
+   },
+   "similarSlugs": [
+    "flat-fly-pull",
+    "front-crawl-pull",
+    "two-kicks-one-pull",
+    "breaststroke-arms-flutter-kick",
+    "double-arm-backstroke"
+   ]
+  },
+  {
+   "id": "drill-two-kicks-one-pull",
+   "slug": "two-kicks-one-pull",
+   "name": "Two kicks, one pull",
+   "stroke": "breaststroke",
+   "level": "improving",
+   "gear": [
+    "none"
+   ],
+   "focus": "streamline and breathing",
+   "summary": "Breaststroke with two kicks for every arm pull, to work on streamline and breathing control.",
+   "steps": [
+    "Swim one breaststroke pull and breathe.",
+    "Get your head back into streamline as quickly as possible, diving forward and shallow.",
+    "Do two kicks in streamline before the next pull."
+   ],
+   "cues": [
+    "The second kick should drive you forward like an arrow."
+   ],
+   "sources": [
+    "swimwales_br"
+   ],
+   "status": "verified",
+   "relations": {
+    "progressionOf": [
+     "breaststroke-kick-board"
+    ],
+    "fixes": []
+   },
+   "similarSlugs": [
+    "breaststroke-pull",
+    "torpedo-kick",
+    "breaststroke-arms-flutter-kick",
+    "flat-fly-pull",
+    "breaststroke-kick-board"
+   ]
+  },
+  {
+   "id": "drill-breaststroke-arms-flutter-kick",
+   "slug": "breaststroke-arms-flutter-kick",
+   "name": "Breaststroke arms, freestyle kick",
+   "stroke": "breaststroke",
    "level": "improving",
    "gear": [
     "fins"
    ],
-   "focus": "body wave",
-   "summary": "Kick both legs together from a chest-led body wave, using fins for extra support.",
+   "focus": "catch and recovery",
+   "summary": "Breaststroke arms with a strong freestyle kick, focusing on fast hands and hitting streamline.",
    "steps": [
-    "Lie face-down with arms at your sides or stretched forward.",
-    "Press your chest down gently, let your hips rise, and let the wave reach your feet.",
-    "Keep the movement small and rhythmic."
+    "Push off in streamline and kick freestyle legs hard.",
+    "Do breaststroke arm pulls with a strong catch and fast hand recovery.",
+    "Hit streamline after every pull, without letting your body sink fully under."
    ],
    "cues": [
-    "Lead from the chest, not the knees.",
-    "Small wave."
+    "Fast hands forward, not down."
    ],
    "sources": [
-    "se_butterfly"
+    "swimwales_br"
    ],
-   "status": "draft",
+   "status": "verified",
+   "relations": {
+    "progressionOf": [
+     "breaststroke-pull"
+    ],
+    "fixes": []
+   },
+   "similarSlugs": [
+    "breaststroke-pull",
+    "breaststroke-kick-board",
+    "two-kicks-one-pull",
+    "catch-up",
+    "fingertrail"
+   ]
+  },
+  {
+   "id": "drill-chest-press",
+   "slug": "chest-press",
+   "name": "Chest press (body wave)",
+   "stroke": "butterfly",
+   "level": "improving",
+   "gear": [
+    "fins",
+    "snorkel"
+   ],
+   "focus": "body wave",
+   "summary": "Make the butterfly body wave from your chest, without kicking.",
+   "steps": [
+    "Push off at the surface with your head neutral and the top of your cap at the surface.",
+    "Press your chest down to lift your hips.",
+    "Use your shoulders to move forwards and backwards, sending the wave through to your toes.",
+    "Don't kick; focus on the upper body."
+   ],
+   "cues": [
+    "Fins and a snorkel let you think only about the wave."
+   ],
+   "sources": [
+    "swimwales_fly"
+   ],
+   "status": "verified",
    "relations": {
     "progressionOf": [],
     "fixes": [
      "big_waist_bend"
     ]
    },
-   "note": "The technique this drill practises comes from the cited page. The drill itself is standard coaching practice and still needs a source that describes it.",
    "similarSlugs": [
-    "back-kick",
-    "one-arm-fly",
+    "body-position-kick",
     "side-kick",
-    "kick-on-board",
-    "breaststroke-kick-board"
+    "flat-fly-pull",
+    "sculling",
+    "six-kicks-one-pull"
    ]
   },
   {
@@ -1202,38 +2734,113 @@
    "stroke": "butterfly",
    "level": "improving",
    "gear": [
-    "fins"
+    "none"
    ],
-   "focus": "arm timing",
-   "summary": "Swim butterfly with one arm while the other stays forward, to learn timing without exhausting yourself.",
+   "focus": "arm pattern",
+   "summary": "Swim butterfly with one arm while the other stays forward to keep you steady.",
    "steps": [
-    "One arm stays stretched in front.",
-    "The other arm pulls and swings over the water, timed with two dolphin kicks.",
-    "Switch arms each length."
+    "Keep one arm stretched in front to stabilise your body.",
+    "Swim butterfly with the other arm, recovering it low and round to the side, straight but relaxed.",
+    "Mix right arm, left arm and full strokes.",
+    "Only breathe to the front on full strokes."
    ],
    "cues": [
-    "Breathe to the side or forward, low.",
-    "Keep the body wave going."
+    "Keeping the front arm still stops your body twisting."
    ],
    "sources": [
-    "se_butterfly"
+    "swimwales_fly"
    ],
-   "status": "draft",
+   "status": "verified",
    "relations": {
     "progressionOf": [
-     "dolphin-kick"
+     "chest-press"
     ],
     "fixes": [
      "fatigue_early"
     ]
    },
-   "note": "The technique this drill practises comes from the cited page. The drill itself is standard coaching practice and still needs a source that describes it.",
    "similarSlugs": [
+    "single-arm-freestyle",
     "catch-up",
     "side-kick",
-    "dolphin-kick",
-    "bobs",
-    "back-kick"
+    "single-arm-backstroke",
+    "single-arm-switch"
+   ]
+  },
+  {
+   "id": "drill-flat-fly-pull",
+   "slug": "flat-fly-pull",
+   "name": "Flat butterfly pull",
+   "stroke": "butterfly",
+   "level": "improving",
+   "gear": [
+    "pull_buoy"
+   ],
+   "focus": "pull",
+   "summary": "Butterfly arms only with a pull buoy, keeping your head, hips and heels at the surface.",
+   "steps": [
+    "Start in streamline with a pull buoy between your thighs.",
+    "Pull both hands straight back with a high elbow, keeping your head neutral and back flat.",
+    "Finish with relaxed hands by your thighs.",
+    "Bring the hands slowly back over the surface to streamline."
+   ],
+   "cues": [
+    "Press with the fingers and keep the elbows high."
+   ],
+   "sources": [
+    "swimwales_fly"
+   ],
+   "status": "verified",
+   "relations": {
+    "progressionOf": [
+     "chest-press"
+    ],
+    "fixes": []
+   },
+   "similarSlugs": [
+    "breaststroke-pull",
+    "front-crawl-pull",
+    "double-arm-backstroke",
+    "two-kicks-one-pull",
+    "breaststroke-kick-on-back"
+   ]
+  },
+  {
+   "id": "drill-six-kicks-one-pull",
+   "slug": "six-kicks-one-pull",
+   "name": "Six kicks, one pull",
+   "stroke": "butterfly",
+   "level": "experienced",
+   "gear": [
+    "fins"
+   ],
+   "focus": "kick timing",
+   "summary": "Six dolphin kicks for each butterfly arm pull, to learn when to kick.",
+   "steps": [
+    "Dolphin kick as a whip coming from your upper body.",
+    "Only your heels and toe tips should break the surface.",
+    "Add one arm pull every six kicks, kicking down as the hands leave the water and again as they enter."
+   ],
+   "cues": [
+    "Timing is critical: one kick at hand exit, one at hand entry."
+   ],
+   "sources": [
+    "swimwales_fly"
+   ],
+   "status": "verified",
+   "relations": {
+    "progressionOf": [
+     "chest-press",
+     "one-arm-fly"
+    ],
+    "fixes": []
+   },
+   "similarSlugs": [
+    "flat-fly-pull",
+    "single-arm-switch",
+    "catch-up",
+    "breaststroke-kick-board",
+    "two-kicks-one-pull"
    ]
   }
  ],
@@ -1539,13 +3146,161 @@
    "accessVerified": true,
    "notes": "Critical speed from 200 m and 400 m trials (slope of the distance–time line) was reliable in all four strokes in national-level swimmers. Adding longer trials improves validity; the 200/400 version can overestimate.",
    "usedFor": "Plan builder: Critical Swim Speed (CSS) pace for experienced swimmers"
+  },
+  {
+   "id": "swimwales_fc",
+   "title": "Drill Progressions Framework — Frontcrawl",
+   "short": "Swim Wales",
+   "publisher": "Swim Wales",
+   "year": 2025,
+   "url": "https://www.swimwales.org/wp-content/uploads/2025/04/Swim-Wales-Drill-Progressions-Explanations-Frontcrawl.pdf",
+   "kind": "coaching",
+   "accessVerified": true,
+   "notes": "Swim Wales drill progressions framework. Aimed at club and performance swimmers; SwimCoach assigns its own beginner/improving/experienced levels to these drills. 12 drills: body position kick, torpedo kick, single arm kick, single arm kick & switch 12/6, recovery switch, single arm pull, fingertrail, water polo swim, front crawl pull, 3/4 catch-up, slow motion, power on/off."
+  },
+  {
+   "id": "swimwales_br",
+   "title": "Drill Progressions Framework — Breaststroke",
+   "short": "Swim Wales",
+   "publisher": "Swim Wales",
+   "year": 2025,
+   "url": "https://www.swimwales.org/wp-content/uploads/2025/04/Swim-Wales-Drill-Progressions-Explanations-Breaststroke.pdf",
+   "kind": "coaching",
+   "accessVerified": true,
+   "notes": "Swim Wales drill progressions framework. Aimed at club and performance swimmers; SwimCoach assigns its own beginner/improving/experienced levels to these drills."
+  },
+  {
+   "id": "swimwales_bk",
+   "title": "Drill Progression Framework — Backstroke",
+   "short": "Swim Wales",
+   "publisher": "Swim Wales",
+   "year": 2025,
+   "url": "https://www.swimwales.org/wp-content/uploads/2025/04/Swim-Wales-Drill-Progression-Framework-Backstroke-2.pdf",
+   "kind": "coaching",
+   "accessVerified": true,
+   "notes": "Swim Wales drill progressions framework. Aimed at club and performance swimmers; SwimCoach assigns its own beginner/improving/experienced levels to these drills."
+  },
+  {
+   "id": "swimwales_fly",
+   "title": "Drill Progression Framework — Butterfly",
+   "short": "Swim Wales",
+   "publisher": "Swim Wales",
+   "year": 2025,
+   "url": "https://www.swimwales.org/wp-content/uploads/2025/04/Swim-Wales-Drill-Progression-Framework-Butterfly.pdf",
+   "kind": "coaching",
+   "accessVerified": true,
+   "notes": "Swim Wales drill progressions framework. Aimed at club and performance swimmers; SwimCoach assigns its own beginner/improving/experienced levels to these drills."
+  },
+  {
+   "id": "so_freestyle",
+   "title": "Coaches Cards — Freestyle",
+   "short": "Special Olympics",
+   "publisher": "Special Olympics",
+   "year": 2024,
+   "url": "https://media.specialolympics.org/resources/sports-essentials/swimming/m-e-r-c/Coaches-Cards-Freestyle-EN.pdf",
+   "kind": "coaching",
+   "accessVerified": true,
+   "notes": "Drills: catch up, straight arms, one arm drills, goo drill."
+  },
+  {
+   "id": "so_backstroke",
+   "title": "Coaches Cards — Backstroke",
+   "short": "Special Olympics",
+   "publisher": "Special Olympics",
+   "year": 2024,
+   "url": "https://media.specialolympics.org/resources/sports-essentials/swimming/m-e-r-c/Coaches-Cards-Backstroke-EN.pdf",
+   "kind": "coaching",
+   "accessVerified": true,
+   "notes": "Drills: thumb–pinky–thumb, backstroke 7 & 7."
+  },
+  {
+   "id": "uga_watersafety",
+   "title": "Swimming — 1. Water Safety",
+   "short": "UGA open textbook",
+   "publisher": "UGA PEDB Program, University of Georgia",
+   "year": 2024,
+   "url": "https://open.online.uga.edu/swimming/chapter/watersafety/",
+   "kind": "coaching",
+   "license": "CC BY 4.0",
+   "accessVerified": true,
+   "notes": "Prone float, supine float, elementary backstroke, head-up freestyle, treading water (incl. eggbeater kick); rip currents and river rapids."
+  },
+  {
+   "id": "uga_fundamentals",
+   "title": "Swimming — 3. Fundamentals: Freestyle & Backstroke",
+   "short": "UGA open textbook",
+   "publisher": "UGA PEDB Program, University of Georgia",
+   "year": 2024,
+   "url": "https://open.online.uga.edu/swimming/chapter/fundamentals/",
+   "kind": "coaching",
+   "license": "CC BY 4.0",
+   "accessVerified": true,
+   "notes": "Breathing (exhale through the nose underwater, inhale through the mouth); backstroke head position and flags."
+  },
+  {
+   "id": "uga_basictips",
+   "title": "Swimming — 2. Basic Tips",
+   "short": "UGA open textbook",
+   "publisher": "UGA PEDB Program, University of Georgia",
+   "year": 2024,
+   "url": "https://open.online.uga.edu/swimming/chapter/basictips/",
+   "kind": "coaching",
+   "license": "CC BY 4.0",
+   "accessVerified": true,
+   "notes": "Circle swimming, passing by tapping feet, never dive into the shallow end, streamline, length vs lap.",
+   "usedFor": "Guides (pool etiquette), coming next"
+  },
+  {
+   "id": "scouting_strokes",
+   "title": "Basic Swimming Strokes",
+   "short": "Scouting America",
+   "publisher": "Scouting America, Troop Leader Resources",
+   "year": 2026,
+   "url": "https://troopleader.scouting.org/program-features/swimming/basic-swimming-strokes/",
+   "kind": "coaching",
+   "accessVerified": true,
+   "notes": "Front crawl, breaststroke, sidestroke (scissors kick, pull–kick–glide) and elementary backstroke (whip kick, glide)."
+  },
+  {
+   "id": "olstad2017",
+   "title": "Muscle Activation in World-Champion, World-Class, and National Breaststroke Swimmers",
+   "short": "Olstad 2017",
+   "publisher": "Olstad BH et al., International Journal of Sports Physiology and Performance",
+   "year": 2017,
+   "url": "https://doi.org/10.1123/ijspp.2015-0703",
+   "kind": "research",
+   "accessVerified": true,
+   "notes": "Abstract: rectus femoris and gastrocnemius active in the leg glide; biceps femoris in leg recovery; tibialis anterior timing; pectoralis major and triceps brachii in the arm phases."
+  },
+  {
+   "id": "vaz2016",
+   "title": "Muscle coordination during breaststroke swimming: Comparison between elite swimmers and beginners",
+   "short": "Vaz 2016",
+   "publisher": "Vaz JR et al., Journal of Sports Sciences",
+   "year": 2016,
+   "url": "https://doi.org/10.1080/02640414.2016.1143109",
+   "kind": "research",
+   "accessVerified": true,
+   "notes": "Abstract: timing differences between elites and beginners for pectoralis major, biceps brachii, rectus femoris and tibialis anterior."
+  },
+  {
+   "id": "guo2026",
+   "title": "Effects of NMES Combined with Resistance Training Using Underwater Surface EMG Sensors on Neuromuscular Activation of Breaststroke Technique in Breaststroke Athletes",
+   "short": "Guo 2026",
+   "publisher": "Guo Y et al., Sensors",
+   "year": 2026,
+   "url": "https://doi.org/10.3390/s26020671",
+   "kind": "research",
+   "license": "CC BY",
+   "accessVerified": true,
+   "notes": "Abstract: adductor longus, adductor magnus and gastrocnemius lateralis active in the leg-retraction and kick phases."
   }
  ],
  "checks": [
   {
    "id": "unique-ids-and-slugs",
    "passed": true,
-   "detail": "27 sources, 4 strokes, 8 drills, all unique"
+   "detail": "40 sources, 8 strokes, 34 drills, all unique"
   },
   {
    "id": "every-row-has-required-fields",
@@ -1570,7 +3325,7 @@
   {
    "id": "valid-met-values",
    "passed": true,
-   "detail": "MET values in range and tied to Compendium codes"
+   "detail": "MET values in range and tied to Compendium codes (strokes with no Compendium entry show 'not measured')"
   },
   {
    "id": "verified-claims-use-opened-sources",

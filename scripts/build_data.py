@@ -183,13 +183,16 @@ def validate(strokes: list[dict], drills: list[dict], sources: list[dict], enums
         for k in ("recreational", "vigorous"):
             if k in met and not (1.0 <= met[k] <= 25.0):
                 probs.append(f"stroke {s['slug']}: {k} MET {met[k]} out of range")
-        if not met.get("compendiumCodes"):
-            probs.append(f"stroke {s['slug']}: no Compendium code")
+        has_value = "recreational" in met or "vigorous" in met
+        if has_value and not met.get("compendiumCodes"):
+            probs.append(f"stroke {s['slug']}: MET value without a Compendium code")
+        if not has_value and met.get("compendiumCodes"):
+            probs.append(f"stroke {s['slug']}: Compendium code but no MET value")
         for code in met.get("compendiumCodes", []):
             if not re.fullmatch(r"\d{5}", code): probs.append(f"stroke {s['slug']}: bad code '{code}'")
         if "recreational" in met and "vigorous" in met and met["recreational"] > met["vigorous"]:
             probs.append(f"stroke {s['slug']}: recreational MET above vigorous")
-    check(checks, "valid-met-values", probs, "MET values in range and tied to Compendium codes")
+    check(checks, "valid-met-values", probs, "MET values in range and tied to Compendium codes (strokes with no Compendium entry show 'not measured')")
 
     # a claim can only be "verified" if every source it cites was actually opened
     probs = []
