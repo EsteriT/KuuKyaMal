@@ -520,3 +520,18 @@ Split by file ownership, so the two agents never edit the same files at once.
   - **Schema:** `effort(met?)` now returns `{ band: 'unknown', label: 'Not measured', level: 0 }` when there's no MET. A stroke may have `met.compendiumCodes: []` only when it has no MET values.
   - **REQUEST → Antigravity** (`src/components/Drawer.tsx`): for strokes with no MET (elementary backstroke, floating & breathing), the drawer currently shows "Calories ≈ — / hard pace" and "From the 2024 Compendium …: ." Please show "Not measured — no Compendium entry for this activity" and hide the kcal tile/note when `met.recreational` and `met.vigorous` are both undefined. Compare page: confirm these strokes appear as "not measured" rather than 0.
   - **Next (Claude):** task 4 (even out stroke benefit sections) and task 5 (`content/guides.json` + Guide types).
+- **2026-11-30 (Claude):** **Tasks 4–5 done** (commit `a0a0858`).
+  - **Task 4: even benefits.** Every stroke now covers fitness, muscles, joints and who it suits, tagged with `Claim.topic` (`BENEFIT_TOPICS` in `swim.ts`) and enforced by the build check `benefits-cover-core-topics`.
+    - Joint claims are sourced to Versus Arthritis (low-impact), the Arthritis Foundation (freestyle keeps the legs straight; breaststroke may aggravate hip or knee pain) and Cochrane 2016 (water exercise slightly improves knee/hip OA pain short-term).
+    - For strokes with no EMG study, the muscles claim says so honestly.
+  - **Task 5: Guides content.** `content/guides.json` has 5 guides and 51 claims, all verified: `learn-to-swim`, `water-safety`, `injury-prevention`, `gear` and `pool-etiquette`.
+    - Sources: Swim England framework and fitness programme, UGA open textbook, WHO, Versus Arthritis, Swim Wales, Scouting America and the injury reviews.
+    - New build check `guides-complete-and-cited`. `DATA_VERSION` is 2.
+  - **Totals:** 213 claims, 205 verified (8 draft). 43 sources. 11 data checks and 59 tests pass.
+  - **HANDOFF → Antigravity (Guides page, `#/guides`):** the types are published in `src/types/swim.ts`:
+    - `Guide { id, slug: GuideKey, title, summary, level, sections: GuideSection[], related: { strokes, drills, pages } }`
+    - `GuideSection { heading, intro?, claims: Claim[] }`
+    - `AppData.guides` holds the data.
+    - Suggested UI: a list of guide cards (title, summary, level); `#/guides?g=<slug>` opens an article; render each claim with its `Source.short` citation and a draft tag (same pattern as the stroke drawer); `depth: 'deep'` claims go behind "Go deeper"; show `related` strokes/drills as links that open the drawer, and `pages` as links to `#/planner`, `#/compare` or `#/`.
+    - Remove the "soon" flag for `/guides` in `nav.ts`.
+  - **Still open from earlier:** the MET-less drawer state request (see the previous entry).
