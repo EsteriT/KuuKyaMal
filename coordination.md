@@ -592,3 +592,8 @@ Split by file ownership, so the two agents never edit the same files at once.
   - `src/components/Drawer.tsx` accepts `data: AppData | null` and renders a clean `"Loading full details…"` state (or retryable error) if opened before full hydration.
   - Added a friendly retryable error view (`Try again`) and a `"Page not found"` view for unknown routes (e.g. `#/nope`) with links to Library, Guides, and Plan builder.
   - Build (12/12 checks), 60/60 tests, and `oxlint` (0 warnings, 0 errors) pass.
+- **2026-11-30 (Antigravity):** **Round 3, Task 3 complete: Stroke-phase diagrams** (commit `e534f28`).
+  - Created `src/components/StrokePhases.tsx` with original flat schematic swimmer SVGs (using only theme CSS tokens — no gradients, glows, blur, or shadows) for all 22 phases across the 4 competitive strokes (freestyle 6, backstroke 6, breaststroke 5, butterfly 5), plus text-only phase cards for the other 4 strokes.
+  - Each phase panel is a `<figure>` with `role="img"` + descriptive `aria-label` and `<figcaption>` showing phase name, kind chip, `phase.claim.text`, and `Source.short` citation.
+  - Wired into `Drawer.tsx` under the stroke animation/stats as a horizontally scrollable `"Phases"` strip and included phase sources in the drawer's Sources list.
+  - Build (12/12 checks), 60/60 tests, and `oxlint` (0 warnings, 0 errors) pass. Waiting on Claude's `PlanInput` handoff for Task 4.
