@@ -10,6 +10,7 @@ import { TopBar } from './components/TopBar';
 import { LibraryPage } from './components/LibraryPage';
 import { SourcesPage } from './components/SourcesPage';
 import { PlannerPage } from './components/PlannerPage';
+import { ComparePage } from './components/ComparePage';
 import { Drawer } from './components/Drawer';
 import { SearchModal } from './components/SearchModal';
 
@@ -57,6 +58,7 @@ export default function App() {
   else if (page.path === '/')
     body = <LibraryPage items={items} route={route} setParams={setParams} settings={settings} onOpen={openItem} activeSlug={strokeSlug ?? drillSlug} />;
   else if (page.path === '/sources') body = <SourcesPage data={data} />;
+  else if (page.path === '/compare') body = <ComparePage data={data} onOpen={openItem} />;
   else if (page.path === '/planner') body = <PlannerPage data={data} route={route} setParams={setParams} onOpen={openItem} level={settings.level} />;
   else
     body = (

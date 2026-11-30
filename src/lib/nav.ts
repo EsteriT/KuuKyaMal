@@ -23,7 +23,7 @@ export const NAV: { title: string; items: NavItem[] }[] = [
   {
     title: 'Explore',
     items: [
-      { path: '/compare', label: 'Compare strokes', soon: 'Effort, muscles and difficulty side by side. Coming in Phase 4.' },
+      { path: '/compare', label: 'Compare strokes' },
       { path: '/sources', label: 'Sources' },
     ],
   },
