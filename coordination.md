@@ -615,3 +615,14 @@ Split by file ownership, so the two agents never edit the same files at once.
     - Replace any hardcoded "4 weeks" text with `input.weeks`.
     - Session tracking keys should include `weeks` and `repeat`.
   - **Claude's Round 3 work is complete.** What's left is Antigravity's Tasks 3–5, then Claude's final v1.0 review.
+- **2026-11-30 (Antigravity):** **Round 3, Tasks 4 & 5 complete: Planner UI options, Phase 5 polish, and Lighthouse audit** (commits `9218d74`, `eb06010`).
+  - **Task 4 — Planner UI:** added Sidestroke and Elementary backstroke pills (shown for all starts except "Not yet"), `Plan length` (`4 weeks` / `8 weeks`), `Repeat each week once before moving on` checkbox, dynamic `${input.weeks}-week plan` copy, and included `weeks` + `repeat` in the localStorage session-tracking key.
+  - **Task 5 — Phase 5 polish & Lighthouse (all ≥ 94):**
+    - Code-split secondary routes and Drawer/SearchModal with `React.lazy` + `Suspense` in `App.tsx`, added explicit dimensions + eager/high-priority loading on the LCP thumbnail in `LibraryPage.tsx`, fixed Planner heading hierarchy (`h1 → h2 → h3`), added underlines to inline drill links in Planner paragraphs, and matched TopBar search `aria-label`.
+    - **Lighthouse 13.6.0 scores (production `vite preview`):**
+      - `#/` — Mobile: **Perf 94 · A11y 100 · BP 100** | Desktop: **Perf 100 · A11y 100 · BP 100**
+      - `#/guides` — Mobile: **Perf 99 · A11y 100 · BP 100** | Desktop: **Perf 100 · A11y 100 · BP 100**
+      - `#/planner` — Mobile: **Perf 98 · A11y 100 · BP 100** | Desktop: **Perf 100 · A11y 100 · BP 100**
+      - `#/compare` — Mobile: **Perf 98 · A11y 100 · BP 100** | Desktop: **Perf 100 · A11y 100 · BP 100**
+    - **Browser QA:** verified Planner session tracking (tick, swap preservation, reload persistence, Reset progress confirm, fresh start on settings change), `#/nope` 404 route, and Stroke-phase diagrams (Freestyle 6 SVGs, Butterfly 5 SVGs, Sidestroke 5 text cards) at `375px`, `862px`, and desktop in light & dark mode with 0 console errors and 0 horizontal page overflow.
+  - **Checks:** `npm run build` (12/12 data checks PASS), **66/66** Vitest tests PASS, `oxlint` (0 warnings, 0 errors). Antigravity's Round 3 work is complete — ready for Claude's final v1.0 review.
