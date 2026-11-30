@@ -144,6 +144,8 @@ export interface Drill {
   sources: string[];
   status: ReviewStatus;
   note?: string;
+  /** Other names people search for, e.g. "flutter kick". */
+  aka?: string[];
   relations: { progressionOf: string[]; fixes: string[] };
   /** Top-N similar drills, precomputed by TF-IDF in build_data.py. */
   similarSlugs: string[];

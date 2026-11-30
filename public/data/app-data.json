@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-30T09:25:50+00:00",
+ "generatedAt": "2026-11-30T09:30:45+00:00",
  "version": 2,
  "strokes": [
   {
@@ -1228,13 +1228,14 @@
      "status": "verified"
     },
     {
-     "fault": "Trying long distances too soon.",
-     "fix": "Butterfly takes a lot of energy, so swim short bits with good form, then switch strokes.",
+     "fault": "Trying full butterfly for long distances too soon.",
+     "fix": "Butterfly is the most tiring stroke. Practise one-arm butterfly first, which Swim Wales uses to make the arm pattern easier, then add full strokes.",
      "drillSlug": "one-arm-fly",
      "sources": [
-      "se_butterfly"
+      "se_butterfly",
+      "swimwales_fly"
      ],
-     "status": "draft"
+     "status": "verified"
     }
    ],
    "firstSession": "Only once you're comfortable with freestyle: 6 × 10–15 m of dolphin kick with fins, then a few strokes of one-arm fly. Rest as long as you need.",
@@ -1517,6 +1518,8 @@
     }
    ],
    "drillSlugs": [
+    "scissors-kick",
+    "sidestroke-arms",
     "back-float",
     "front-float"
    ],
@@ -1756,6 +1759,8 @@
    ],
    "drillSlugs": [
     "back-float",
+    "whip-kick-on-back",
+    "elementary-backstroke-arms",
     "breaststroke-kick-on-back"
    ],
    "media": [],
@@ -1862,21 +1867,21 @@
    ],
    "muscles": {
     "primary": [
-     "adductors",
      "quadriceps",
      "hamstrings",
-     "deltoids"
+     "adductors"
     ],
     "secondary": [
-     "pectoralis_major",
      "rectus_abdominis",
-     "calves"
+     "pectoralis_major"
     ],
     "sources": [
+     "oliveira2017_eggbeater",
+     "zinner2015_waterpolo",
      "uga_watersafety"
     ],
-    "status": "draft",
-    "note": "No muscle-activity study of recreational treading water found yet. This list is inferred from the sculling and kicking actions, and needs a source."
+    "status": "verified",
+    "note": "Based on the eggbeater kick in water polo players: the front thigh and hamstrings work together in the kick (EMG), and inner-thigh, stomach and chest strength is linked to treading endurance. Recreational treading with other kicks hasn't been measured."
    },
    "steps": [
     {
@@ -1923,9 +1928,10 @@
      "topic": "fitness"
     },
     {
-     "text": "Muscle-activity research has measured the four competitive strokes; we haven't found a study of recreational treading water, so the muscle list above is our best estimate.",
+     "text": "Studies of the eggbeater kick in water polo players show the front thigh and hamstrings working together, and link inner-thigh, stomach and chest strength to how long players can tread.",
      "sources": [
-      "martens2015_review"
+      "oliveira2017_eggbeater",
+      "zinner2015_waterpolo"
      ],
      "depth": "basic",
      "status": "verified",
@@ -1954,7 +1960,7 @@
     {
      "fault": "Lifting your hands out of the water.",
      "fix": "Keep your hands just under the surface, sculling in and out.",
-     "drillSlug": "sculling",
+     "drillSlug": "upright-sculling",
      "sources": [
       "uga_watersafety"
      ],
@@ -1973,13 +1979,13 @@
    "firstSession": "In water just out of your depth, next to the wall: tread for 15–30 seconds, rest holding the wall, and repeat 4–6 times.",
    "safety": [
     {
-     "text": "Learn this in a supervised pool, close to the wall, before relying on it in deep or open water.",
+     "text": "Practise in a supervised pool before relying on it in open water, which can be tough and may have no lifeguard.",
      "sources": [
-      "uga_watersafety",
-      "who_drowning"
+      "versus_arthritis",
+      "uga_watersafety"
      ],
      "depth": "basic",
-     "status": "draft"
+     "status": "verified"
     },
     {
      "text": "Don't swim alone, and don't drink alcohol before swimming. The WHO lists both as behaviours that raise drowning risk.",
@@ -1991,6 +1997,7 @@
     }
    ],
    "drillSlugs": [
+    "upright-sculling",
     "eggbeater-kick",
     "back-float"
    ],
@@ -2268,12 +2275,16 @@
     ]
    },
    "note": "The breathing pattern is sourced. Doing it as a standing bob in shallow water is a common teaching format we have not yet found described in an open source.",
+   "aka": [
+    "bobbing",
+    "blowing bubbles"
+   ],
    "similarSlugs": [
     "front-float",
     "two-kicks-one-pull",
-    "head-up-freestyle",
+    "upright-sculling",
     "back-float",
-    "side-kick"
+    "head-up-freestyle"
    ]
   },
   {
@@ -2303,12 +2314,15 @@
     "progressionOf": [],
     "fixes": []
    },
+   "aka": [
+    "prone float"
+   ],
    "similarSlugs": [
     "back-float",
     "bobs",
-    "sculling",
     "body-position-kick",
-    "back-kick"
+    "sculling",
+    "head-up-freestyle"
    ]
   },
   {
@@ -2340,10 +2354,13 @@
     ],
     "fixes": []
    },
+   "aka": [
+    "supine float"
+   ],
    "similarSlugs": [
     "front-float",
-    "back-kick",
     "breaststroke-kick-on-back",
+    "back-kick",
     "breaststroke-kick-board",
     "head-up-freestyle"
    ]
@@ -2375,12 +2392,15 @@
     "progressionOf": [],
     "fixes": []
    },
+   "aka": [
+    "egg beater"
+   ],
    "similarSlugs": [
-    "breaststroke-arms-flutter-kick",
+    "upright-sculling",
     "breaststroke-kick-board",
+    "breaststroke-arms-flutter-kick",
     "breaststroke-kick-on-back",
-    "two-kicks-one-pull",
-    "head-up-freestyle"
+    "two-kicks-one-pull"
    ]
   },
   {
@@ -2410,6 +2430,10 @@
     "progressionOf": [],
     "fixes": []
    },
+   "aka": [
+    "water polo freestyle",
+    "sighting"
+   ],
    "similarSlugs": [
     "water-polo-swim",
     "single-arm-freestyle",
@@ -2449,12 +2473,16 @@
      "knee_kick"
     ]
    },
+   "aka": [
+    "flutter kick",
+    "kickboard kick"
+   ],
    "similarSlugs": [
-    "breaststroke-kick-on-back",
+    "whip-kick-on-back",
+    "scissors-kick",
     "breaststroke-kick-board",
-    "streamlined-back-kick",
-    "six-kicks-one-pull",
-    "body-position-kick"
+    "breaststroke-kick-on-back",
+    "six-kicks-one-pull"
    ]
   },
   {
@@ -2490,6 +2518,9 @@
      "sinking_hips"
     ]
    },
+   "aka": [
+    "front kick with arms by side"
+   ],
    "similarSlugs": [
     "back-kick",
     "side-kick",
@@ -2527,6 +2558,7 @@
     ],
     "fixes": []
    },
+   "aka": [],
    "similarSlugs": [
     "streamlined-back-kick",
     "breaststroke-kick-board",
@@ -2569,6 +2601,10 @@
      "head_lift_breathing"
     ]
    },
+   "aka": [
+    "side kicking",
+    "kick on side"
+   ],
    "similarSlugs": [
     "single-arm-back-kick",
     "body-position-kick",
@@ -2608,11 +2644,12 @@
     ],
     "fixes": []
    },
+   "aka": [],
    "similarSlugs": [
     "side-kick",
     "single-arm-freestyle",
-    "catch-up",
     "fingertrail",
+    "catch-up",
     "single-arm-back-kick"
    ]
   },
@@ -2647,10 +2684,13 @@
     ],
     "fixes": []
    },
+   "aka": [
+    "one-arm freestyle"
+   ],
    "similarSlugs": [
     "side-kick",
-    "one-arm-fly",
     "catch-up",
+    "one-arm-fly",
     "backstroke-7-and-7",
     "single-arm-switch"
    ]
@@ -2689,12 +2729,15 @@
      "crossover_entry"
     ]
    },
+   "aka": [
+    "catchup"
+   ],
    "similarSlugs": [
     "backstroke-catch-up",
     "three-quarter-catch-up",
     "single-arm-freestyle",
     "one-arm-fly",
-    "single-arm-switch"
+    "sidestroke-arms"
    ]
   },
   {
@@ -2728,6 +2771,10 @@
     ],
     "fixes": []
    },
+   "aka": [
+    "three-quarter catch-up",
+    "3/4 catchup"
+   ],
    "similarSlugs": [
     "catch-up",
     "backstroke-catch-up",
@@ -2766,12 +2813,16 @@
     ],
     "fixes": []
    },
+   "aka": [
+    "finger drag",
+    "fingertip drag"
+   ],
    "similarSlugs": [
     "single-arm-switch",
     "breaststroke-arms-flutter-kick",
     "one-arm-fly",
     "side-kick",
-    "single-arm-freestyle"
+    "sidestroke-arms"
    ]
   },
   {
@@ -2803,12 +2854,16 @@
     ],
     "fixes": []
    },
+   "aka": [
+    "freestyle pull",
+    "arms only"
+   ],
    "similarSlugs": [
     "flat-fly-pull",
     "breaststroke-pull",
     "double-arm-backstroke",
     "slow-motion-freestyle",
-    "single-arm-freestyle"
+    "catch-up"
    ]
   },
   {
@@ -2840,12 +2895,15 @@
     ],
     "fixes": []
    },
+   "aka": [
+    "head-up sprint"
+   ],
    "similarSlugs": [
     "head-up-freestyle",
     "three-quarter-catch-up",
     "backstroke-catch-up",
-    "breaststroke-arms-flutter-kick",
-    "catch-up"
+    "catch-up",
+    "breaststroke-arms-flutter-kick"
    ]
   },
   {
@@ -2874,12 +2932,13 @@
     "progressionOf": [],
     "fixes": []
    },
+   "aka": [],
    "similarSlugs": [
     "front-crawl-pull",
     "single-arm-freestyle",
     "catch-up",
     "water-polo-swim",
-    "backstroke-catch-up"
+    "head-up-freestyle"
    ]
   },
   {
@@ -2916,12 +2975,16 @@
      "knee_kick"
     ]
    },
+   "aka": [
+    "backstroke kick",
+    "flutter kick on back"
+   ],
    "similarSlugs": [
     "body-position-kick",
     "streamlined-back-kick",
-    "back-float",
     "torpedo-kick",
-    "breaststroke-kick-on-back"
+    "breaststroke-kick-on-back",
+    "side-kick"
    ]
   },
   {
@@ -2954,6 +3017,7 @@
     ],
     "fixes": []
    },
+   "aka": [],
    "similarSlugs": [
     "torpedo-kick",
     "breaststroke-kick-board",
@@ -2991,6 +3055,7 @@
     ],
     "fixes": []
    },
+   "aka": [],
    "similarSlugs": [
     "side-kick",
     "backstroke-7-and-7",
@@ -3030,6 +3095,7 @@
     ],
     "fixes": []
    },
+   "aka": [],
    "similarSlugs": [
     "side-kick",
     "single-arm-back-kick",
@@ -3067,12 +3133,13 @@
     ],
     "fixes": []
    },
+   "aka": [],
    "similarSlugs": [
     "flat-fly-pull",
     "breaststroke-pull",
     "front-crawl-pull",
     "single-arm-backstroke",
-    "catch-up"
+    "six-kicks-one-pull"
    ]
   },
   {
@@ -3104,6 +3171,9 @@
     ],
     "fixes": []
    },
+   "aka": [
+    "one-arm backstroke"
+   ],
    "similarSlugs": [
     "single-arm-back-kick",
     "side-kick",
@@ -3141,6 +3211,7 @@
     ],
     "fixes": []
    },
+   "aka": [],
    "similarSlugs": [
     "catch-up",
     "three-quarter-catch-up",
@@ -3180,6 +3251,10 @@
      "scissor_kick"
     ]
    },
+   "aka": [
+    "frog kick",
+    "whip kick"
+   ],
    "similarSlugs": [
     "streamlined-back-kick",
     "torpedo-kick",
@@ -3217,12 +3292,15 @@
     ],
     "fixes": []
    },
+   "aka": [
+    "whip kick on back"
+   ],
    "similarSlugs": [
+    "whip-kick-on-back",
     "breaststroke-kick-board",
-    "kick-on-board",
     "back-float",
-    "flat-fly-pull",
-    "back-kick"
+    "back-kick",
+    "flat-fly-pull"
    ]
   },
   {
@@ -3252,11 +3330,14 @@
     "progressionOf": [],
     "fixes": []
    },
+   "aka": [
+    "sculling drill"
+   ],
    "similarSlugs": [
     "breaststroke-kick-board",
     "front-float",
+    "upright-sculling",
     "eggbeater-kick",
-    "catch-up",
     "body-position-kick"
    ]
   },
@@ -3290,6 +3371,7 @@
     ],
     "fixes": []
    },
+   "aka": [],
    "similarSlugs": [
     "flat-fly-pull",
     "front-crawl-pull",
@@ -3327,6 +3409,7 @@
     ],
     "fixes": []
    },
+   "aka": [],
    "similarSlugs": [
     "breaststroke-pull",
     "torpedo-kick",
@@ -3364,12 +3447,13 @@
     ],
     "fixes": []
    },
+   "aka": [],
    "similarSlugs": [
     "breaststroke-pull",
-    "breaststroke-kick-board",
     "two-kicks-one-pull",
-    "catch-up",
-    "fingertrail"
+    "breaststroke-kick-board",
+    "fingertrail",
+    "catch-up"
    ]
   },
   {
@@ -3403,12 +3487,16 @@
      "big_waist_bend"
     ]
    },
+   "aka": [
+    "body dolphin",
+    "undulation"
+   ],
    "similarSlugs": [
     "body-position-kick",
     "side-kick",
     "flat-fly-pull",
-    "sculling",
-    "six-kicks-one-pull"
+    "six-kicks-one-pull",
+    "single-arm-back-kick"
    ]
   },
   {
@@ -3443,12 +3531,15 @@
      "fatigue_early"
     ]
    },
+   "aka": [
+    "single-arm butterfly"
+   ],
    "similarSlugs": [
+    "sidestroke-arms",
     "single-arm-freestyle",
     "catch-up",
     "side-kick",
-    "single-arm-backstroke",
-    "single-arm-switch"
+    "single-arm-backstroke"
    ]
   },
   {
@@ -3481,6 +3572,7 @@
     ],
     "fixes": []
    },
+   "aka": [],
    "similarSlugs": [
     "breaststroke-pull",
     "front-crawl-pull",
@@ -3519,12 +3611,217 @@
     ],
     "fixes": []
    },
+   "aka": [
+    "dolphin kick timing"
+   ],
    "similarSlugs": [
     "flat-fly-pull",
     "single-arm-switch",
-    "catch-up",
+    "two-kicks-one-pull",
+    "breaststroke-pull",
+    "breaststroke-kick-board"
+   ]
+  },
+  {
+   "id": "drill-scissors-kick",
+   "slug": "scissors-kick",
+   "name": "Scissors kick on your side",
+   "aka": [
+    "scissor kick"
+   ],
+   "stroke": "sidestroke",
+   "level": "beginner",
+   "gear": [
+    "kickboard"
+   ],
+   "focus": "kick",
+   "summary": "Practise the sidestroke's scissors kick on its own, then hold the glide.",
+   "steps": [
+    "Lie on your side, holding the wall or a kickboard with your leading hand.",
+    "Bring your knees together and draw your heels up.",
+    "Move your top leg forward and bottom leg back until both are straight.",
+    "Snap them together like closing scissors, then glide with legs together and toes pointed."
+   ],
+   "cues": [
+    "Forceful snap, then a relaxed glide."
+   ],
+   "sources": [
+    "scouting_strokes"
+   ],
+   "status": "verified",
+   "relations": {
+    "progressionOf": [],
+    "fixes": []
+   },
+   "similarSlugs": [
+    "kick-on-board",
+    "sidestroke-arms",
     "breaststroke-kick-board",
-    "two-kicks-one-pull"
+    "whip-kick-on-back",
+    "breaststroke-kick-on-back"
+   ]
+  },
+  {
+   "id": "drill-sidestroke-arms",
+   "slug": "sidestroke-arms",
+   "name": "Sidestroke arms",
+   "aka": [],
+   "stroke": "sidestroke",
+   "level": "beginner",
+   "gear": [
+    "pull_buoy"
+   ],
+   "focus": "arm timing",
+   "summary": "Practise the two-arm pattern of sidestroke: the leading arm pulls as the trailing arm slides up.",
+   "steps": [
+    "Glide on your side, leading arm stretched forward, trailing arm on your thigh.",
+    "Pull the leading arm down towards your chest while sliding the trailing arm up.",
+    "Meet both hands in front of your upper chest.",
+    "Push the trailing arm back to your thigh as the leading arm reaches forward again, then glide."
+   ],
+   "cues": [
+    "Keep your ear on your leading shoulder.",
+    "Pull, then glide."
+   ],
+   "sources": [
+    "scouting_strokes"
+   ],
+   "status": "verified",
+   "relations": {
+    "progressionOf": [
+     "scissors-kick"
+    ],
+    "fixes": []
+   },
+   "similarSlugs": [
+    "one-arm-fly",
+    "scissors-kick",
+    "catch-up",
+    "single-arm-freestyle",
+    "single-arm-switch"
+   ]
+  },
+  {
+   "id": "drill-whip-kick-on-back",
+   "slug": "whip-kick-on-back",
+   "name": "Whip kick on your back",
+   "aka": [
+    "frog kick on back"
+   ],
+   "stroke": "elementary_backstroke",
+   "level": "beginner",
+   "gear": [
+    "none"
+   ],
+   "focus": "kick",
+   "summary": "The elementary backstroke kick on its own: heels drop, feet turn out, then whip round and together.",
+   "steps": [
+    "Float on your back with legs straight and toes pointed.",
+    "Drop your heels by bending your knees, keeping knees no wider than your hips and just under the surface.",
+    "Turn your toes out and flex your ankles.",
+    "Whip your feet out and round in an oval and finish with legs straight and feet together."
+   ],
+   "cues": [
+    "Feet move wider than the knees.",
+    "Toes end pointed, just under the surface."
+   ],
+   "sources": [
+    "scouting_strokes"
+   ],
+   "status": "verified",
+   "relations": {
+    "progressionOf": [
+     "back-float"
+    ],
+    "fixes": []
+   },
+   "similarSlugs": [
+    "breaststroke-kick-on-back",
+    "kick-on-board",
+    "scissors-kick",
+    "elementary-backstroke-arms",
+    "breaststroke-kick-board"
+   ]
+  },
+  {
+   "id": "drill-elementary-backstroke-arms",
+   "slug": "elementary-backstroke-arms",
+   "name": "Elementary backstroke arms",
+   "aka": [],
+   "stroke": "elementary_backstroke",
+   "level": "beginner",
+   "gear": [
+    "none"
+   ],
+   "focus": "arm sweep",
+   "summary": "Practise the slow arm sweep of elementary backstroke, then glide.",
+   "steps": [
+    "Float on your back with your hands on your thighs.",
+    "Slide your hands up your sides to your shoulders, elbows tucked in.",
+    "Reach your arms straight out, palms facing your feet.",
+    "Sweep them quickly down to your thighs, then glide for a few counts."
+   ],
+   "cues": [
+    "Keep your forehead slightly higher than your chin as you push."
+   ],
+   "sources": [
+    "scouting_strokes",
+    "uga_watersafety"
+   ],
+   "status": "verified",
+   "relations": {
+    "progressionOf": [
+     "back-float"
+    ],
+    "fixes": []
+   },
+   "similarSlugs": [
+    "whip-kick-on-back",
+    "back-kick",
+    "sidestroke-arms",
+    "upright-sculling",
+    "single-arm-backstroke"
+   ]
+  },
+  {
+   "id": "drill-upright-sculling",
+   "slug": "upright-sculling",
+   "name": "Upright sculling",
+   "aka": [
+    "treading arms"
+   ],
+   "stroke": "treading_water",
+   "level": "beginner",
+   "gear": [
+    "none"
+   ],
+   "focus": "arm support",
+   "summary": "Practise the hand movement for treading water: sculling in and out just under the surface.",
+   "steps": [
+    "In water just out of your depth, next to the wall, stay upright.",
+    "Keep your hands just under the surface and sweep them in and out.",
+    "Add a gentle kick, and hold the wall whenever you need to."
+   ],
+   "cues": [
+    "Hands stay under the water.",
+    "Let the arms keep your upper body upright."
+   ],
+   "sources": [
+    "uga_watersafety"
+   ],
+   "status": "verified",
+   "relations": {
+    "progressionOf": [
+     "back-float"
+    ],
+    "fixes": []
+   },
+   "similarSlugs": [
+    "eggbeater-kick",
+    "bobs",
+    "elementary-backstroke-arms",
+    "whip-kick-on-back",
+    "sculling"
    ]
   }
  ],
@@ -4635,13 +4932,36 @@
    "kind": "research",
    "accessVerified": true,
    "notes": "13 trials, 1,190 people. Aquatic exercise probably improves pain and disability slightly (about 5 points on a 0–100 scale) right after a course of up to 12 weeks. Short-term evidence."
+  },
+  {
+   "id": "oliveira2017_eggbeater",
+   "title": "Effects of knee action phase and fatigue on Rectus Femoris and Biceps Femoris co-activation during the eggbeater kick",
+   "short": "Oliveira 2017",
+   "publisher": "Oliveira N, Sanders RH, Human Movement Science",
+   "year": 2017,
+   "url": "https://doi.org/10.1016/j.humov.2016.11.006",
+   "kind": "research",
+   "accessVerified": true,
+   "notes": "Abstract: EMG of rectus femoris (front thigh) and biceps femoris (hamstring) co-activation during the eggbeater kick."
+  },
+  {
+   "id": "zinner2015_waterpolo",
+   "title": "Strength, Endurance, Throwing Velocity and in-Water Jump Performance of Elite German Water Polo Players",
+   "short": "Zinner 2015",
+   "publisher": "Zinner C et al., Journal of Human Kinetics",
+   "year": 2015,
+   "url": "https://doi.org/10.1515/hukin-2015-0015",
+   "kind": "research",
+   "license": "CC BY",
+   "accessVerified": true,
+   "notes": "Abstract: adductor, abdominal and pectoralis strength was positively related to eggbeater-kick endurance in elite water polo players (a strength link, not muscle activity)."
   }
  ],
  "checks": [
   {
    "id": "unique-ids-and-slugs",
    "passed": true,
-   "detail": "43 sources, 8 strokes, 34 drills, all unique"
+   "detail": "45 sources, 8 strokes, 39 drills, all unique"
   },
   {
    "id": "every-row-has-required-fields",

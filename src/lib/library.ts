@@ -52,7 +52,7 @@ export function toItems(data: AppData): LibraryItem[] {
     gear: d.gear,
     focus: d.focus,
     verified: d.status === 'verified',
-    searchText: [d.name, d.focus, d.summary, ...d.steps, ...d.cues].join(' ').toLowerCase(),
+    searchText: [d.name, ...(d.aka ?? []), d.focus, d.summary, ...d.steps, ...d.cues].join(' ').toLowerCase(),
   }));
   return [...strokes, ...drills];
 }

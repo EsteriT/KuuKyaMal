@@ -89,3 +89,11 @@ describe('effort bands', () => {
     expect(effort(13.8).level).toBe(3);
   });
 });
+
+describe('drill synonyms', () => {
+  it('finds drills by their other names', () => {
+    expect(filterItems(items, { q: 'flutter kick' }).map((i) => i.slug)).toContain('kick-on-board');
+    expect(filterItems(items, { q: 'egg beater' }).map((i) => i.slug)).toContain('eggbeater-kick');
+  });
+});
+

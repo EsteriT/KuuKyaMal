@@ -481,5 +481,28 @@
     "kind": "research",
     "accessVerified": true,
     "notes": "13 trials, 1,190 people. Aquatic exercise probably improves pain and disability slightly (about 5 points on a 0–100 scale) right after a course of up to 12 weeks. Short-term evidence."
+  },
+  {
+    "id": "oliveira2017_eggbeater",
+    "title": "Effects of knee action phase and fatigue on Rectus Femoris and Biceps Femoris co-activation during the eggbeater kick",
+    "short": "Oliveira 2017",
+    "publisher": "Oliveira N, Sanders RH, Human Movement Science",
+    "year": 2017,
+    "url": "https://doi.org/10.1016/j.humov.2016.11.006",
+    "kind": "research",
+    "accessVerified": true,
+    "notes": "Abstract: EMG of rectus femoris (front thigh) and biceps femoris (hamstring) co-activation during the eggbeater kick."
+  },
+  {
+    "id": "zinner2015_waterpolo",
+    "title": "Strength, Endurance, Throwing Velocity and in-Water Jump Performance of Elite German Water Polo Players",
+    "short": "Zinner 2015",
+    "publisher": "Zinner C et al., Journal of Human Kinetics",
+    "year": 2015,
+    "url": "https://doi.org/10.1515/hukin-2015-0015",
+    "kind": "research",
+    "license": "CC BY",
+    "accessVerified": true,
+    "notes": "Abstract: adductor, abdominal and pectoralis strength was positively related to eggbeater-kick endurance in elite water polo players (a strength link, not muscle activity)."
   }
 ]

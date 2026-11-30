@@ -31,7 +31,11 @@
         "holding_breath"
       ]
     },
-    "note": "The breathing pattern is sourced. Doing it as a standing bob in shallow water is a common teaching format we have not yet found described in an open source."
+    "note": "The breathing pattern is sourced. Doing it as a standing bob in shallow water is a common teaching format we have not yet found described in an open source.",
+    "aka": [
+      "bobbing",
+      "blowing bubbles"
+    ]
   },
   {
     "id": "drill-front-float",
@@ -59,7 +63,10 @@
     "relations": {
       "progressionOf": [],
       "fixes": []
-    }
+    },
+    "aka": [
+      "prone float"
+    ]
   },
   {
     "id": "drill-back-float",
@@ -89,7 +96,10 @@
         "front-float"
       ],
       "fixes": []
-    }
+    },
+    "aka": [
+      "supine float"
+    ]
   },
   {
     "id": "drill-eggbeater-kick",
@@ -117,7 +127,10 @@
     "relations": {
       "progressionOf": [],
       "fixes": []
-    }
+    },
+    "aka": [
+      "egg beater"
+    ]
   },
   {
     "id": "drill-head-up-freestyle",
@@ -145,7 +158,11 @@
     "relations": {
       "progressionOf": [],
       "fixes": []
-    }
+    },
+    "aka": [
+      "water polo freestyle",
+      "sighting"
+    ]
   },
   {
     "id": "drill-kick-on-board",
@@ -177,7 +194,11 @@
       "fixes": [
         "knee_kick"
       ]
-    }
+    },
+    "aka": [
+      "flutter kick",
+      "kickboard kick"
+    ]
   },
   {
     "id": "drill-body-position-kick",
@@ -211,7 +232,10 @@
       "fixes": [
         "sinking_hips"
       ]
-    }
+    },
+    "aka": [
+      "front kick with arms by side"
+    ]
   },
   {
     "id": "drill-torpedo-kick",
@@ -241,7 +265,8 @@
         "body-position-kick"
       ],
       "fixes": []
-    }
+    },
+    "aka": []
   },
   {
     "id": "drill-side-kick",
@@ -276,7 +301,11 @@
       "fixes": [
         "head_lift_breathing"
       ]
-    }
+    },
+    "aka": [
+      "side kicking",
+      "kick on side"
+    ]
   },
   {
     "id": "drill-single-arm-switch",
@@ -308,7 +337,8 @@
         "side-kick"
       ],
       "fixes": []
-    }
+    },
+    "aka": []
   },
   {
     "id": "drill-single-arm-freestyle",
@@ -340,7 +370,10 @@
         "single-arm-switch"
       ],
       "fixes": []
-    }
+    },
+    "aka": [
+      "one-arm freestyle"
+    ]
   },
   {
     "id": "drill-catch-up",
@@ -375,7 +408,10 @@
       "fixes": [
         "crossover_entry"
       ]
-    }
+    },
+    "aka": [
+      "catchup"
+    ]
   },
   {
     "id": "drill-three-quarter-catch-up",
@@ -407,7 +443,11 @@
         "catch-up"
       ],
       "fixes": []
-    }
+    },
+    "aka": [
+      "three-quarter catch-up",
+      "3/4 catchup"
+    ]
   },
   {
     "id": "drill-fingertrail",
@@ -438,7 +478,11 @@
         "single-arm-switch"
       ],
       "fixes": []
-    }
+    },
+    "aka": [
+      "finger drag",
+      "fingertip drag"
+    ]
   },
   {
     "id": "drill-front-crawl-pull",
@@ -468,7 +512,11 @@
         "single-arm-freestyle"
       ],
       "fixes": []
-    }
+    },
+    "aka": [
+      "freestyle pull",
+      "arms only"
+    ]
   },
   {
     "id": "drill-water-polo-swim",
@@ -498,7 +546,10 @@
         "front-crawl-pull"
       ],
       "fixes": []
-    }
+    },
+    "aka": [
+      "head-up sprint"
+    ]
   },
   {
     "id": "drill-slow-motion-freestyle",
@@ -525,7 +576,8 @@
     "relations": {
       "progressionOf": [],
       "fixes": []
-    }
+    },
+    "aka": []
   },
   {
     "id": "drill-back-kick",
@@ -560,7 +612,11 @@
         "sinking_hips",
         "knee_kick"
       ]
-    }
+    },
+    "aka": [
+      "backstroke kick",
+      "flutter kick on back"
+    ]
   },
   {
     "id": "drill-streamlined-back-kick",
@@ -591,7 +647,8 @@
         "back-kick"
       ],
       "fixes": []
-    }
+    },
+    "aka": []
   },
   {
     "id": "drill-single-arm-back-kick",
@@ -621,7 +678,8 @@
         "streamlined-back-kick"
       ],
       "fixes": []
-    }
+    },
+    "aka": []
   },
   {
     "id": "drill-backstroke-7-and-7",
@@ -653,7 +711,8 @@
         "single-arm-back-kick"
       ],
       "fixes": []
-    }
+    },
+    "aka": []
   },
   {
     "id": "drill-double-arm-backstroke",
@@ -683,7 +742,8 @@
         "streamlined-back-kick"
       ],
       "fixes": []
-    }
+    },
+    "aka": []
   },
   {
     "id": "drill-single-arm-backstroke",
@@ -713,7 +773,10 @@
         "backstroke-7-and-7"
       ],
       "fixes": []
-    }
+    },
+    "aka": [
+      "one-arm backstroke"
+    ]
   },
   {
     "id": "drill-backstroke-catch-up",
@@ -743,7 +806,8 @@
         "single-arm-backstroke"
       ],
       "fixes": []
-    }
+    },
+    "aka": []
   },
   {
     "id": "drill-breaststroke-kick-board",
@@ -775,7 +839,11 @@
       "fixes": [
         "scissor_kick"
       ]
-    }
+    },
+    "aka": [
+      "frog kick",
+      "whip kick"
+    ]
   },
   {
     "id": "drill-breaststroke-kick-on-back",
@@ -805,7 +873,10 @@
         "breaststroke-kick-board"
       ],
       "fixes": []
-    }
+    },
+    "aka": [
+      "whip kick on back"
+    ]
   },
   {
     "id": "drill-sculling",
@@ -833,7 +904,10 @@
     "relations": {
       "progressionOf": [],
       "fixes": []
-    }
+    },
+    "aka": [
+      "sculling drill"
+    ]
   },
   {
     "id": "drill-breaststroke-pull",
@@ -864,7 +938,8 @@
         "sculling"
       ],
       "fixes": []
-    }
+    },
+    "aka": []
   },
   {
     "id": "drill-two-kicks-one-pull",
@@ -894,7 +969,8 @@
         "breaststroke-kick-board"
       ],
       "fixes": []
-    }
+    },
+    "aka": []
   },
   {
     "id": "drill-breaststroke-arms-flutter-kick",
@@ -924,7 +1000,8 @@
         "breaststroke-pull"
       ],
       "fixes": []
-    }
+    },
+    "aka": []
   },
   {
     "id": "drill-chest-press",
@@ -956,7 +1033,11 @@
       "fixes": [
         "big_waist_bend"
       ]
-    }
+    },
+    "aka": [
+      "body dolphin",
+      "undulation"
+    ]
   },
   {
     "id": "drill-one-arm-fly",
@@ -989,7 +1070,10 @@
       "fixes": [
         "fatigue_early"
       ]
-    }
+    },
+    "aka": [
+      "single-arm butterfly"
+    ]
   },
   {
     "id": "drill-flat-fly-pull",
@@ -1020,7 +1104,8 @@
         "chest-press"
       ],
       "fixes": []
-    }
+    },
+    "aka": []
   },
   {
     "id": "drill-six-kicks-one-pull",
@@ -1049,6 +1134,176 @@
       "progressionOf": [
         "chest-press",
         "one-arm-fly"
+      ],
+      "fixes": []
+    },
+    "aka": [
+      "dolphin kick timing"
+    ]
+  },
+  {
+    "id": "drill-scissors-kick",
+    "slug": "scissors-kick",
+    "name": "Scissors kick on your side",
+    "aka": [
+      "scissor kick"
+    ],
+    "stroke": "sidestroke",
+    "level": "beginner",
+    "gear": [
+      "kickboard"
+    ],
+    "focus": "kick",
+    "summary": "Practise the sidestroke's scissors kick on its own, then hold the glide.",
+    "steps": [
+      "Lie on your side, holding the wall or a kickboard with your leading hand.",
+      "Bring your knees together and draw your heels up.",
+      "Move your top leg forward and bottom leg back until both are straight.",
+      "Snap them together like closing scissors, then glide with legs together and toes pointed."
+    ],
+    "cues": [
+      "Forceful snap, then a relaxed glide."
+    ],
+    "sources": [
+      "scouting_strokes"
+    ],
+    "status": "verified",
+    "relations": {
+      "progressionOf": [],
+      "fixes": []
+    }
+  },
+  {
+    "id": "drill-sidestroke-arms",
+    "slug": "sidestroke-arms",
+    "name": "Sidestroke arms",
+    "aka": [],
+    "stroke": "sidestroke",
+    "level": "beginner",
+    "gear": [
+      "pull_buoy"
+    ],
+    "focus": "arm timing",
+    "summary": "Practise the two-arm pattern of sidestroke: the leading arm pulls as the trailing arm slides up.",
+    "steps": [
+      "Glide on your side, leading arm stretched forward, trailing arm on your thigh.",
+      "Pull the leading arm down towards your chest while sliding the trailing arm up.",
+      "Meet both hands in front of your upper chest.",
+      "Push the trailing arm back to your thigh as the leading arm reaches forward again, then glide."
+    ],
+    "cues": [
+      "Keep your ear on your leading shoulder.",
+      "Pull, then glide."
+    ],
+    "sources": [
+      "scouting_strokes"
+    ],
+    "status": "verified",
+    "relations": {
+      "progressionOf": [
+        "scissors-kick"
+      ],
+      "fixes": []
+    }
+  },
+  {
+    "id": "drill-whip-kick-on-back",
+    "slug": "whip-kick-on-back",
+    "name": "Whip kick on your back",
+    "aka": [
+      "frog kick on back"
+    ],
+    "stroke": "elementary_backstroke",
+    "level": "beginner",
+    "gear": [
+      "none"
+    ],
+    "focus": "kick",
+    "summary": "The elementary backstroke kick on its own: heels drop, feet turn out, then whip round and together.",
+    "steps": [
+      "Float on your back with legs straight and toes pointed.",
+      "Drop your heels by bending your knees, keeping knees no wider than your hips and just under the surface.",
+      "Turn your toes out and flex your ankles.",
+      "Whip your feet out and round in an oval and finish with legs straight and feet together."
+    ],
+    "cues": [
+      "Feet move wider than the knees.",
+      "Toes end pointed, just under the surface."
+    ],
+    "sources": [
+      "scouting_strokes"
+    ],
+    "status": "verified",
+    "relations": {
+      "progressionOf": [
+        "back-float"
+      ],
+      "fixes": []
+    }
+  },
+  {
+    "id": "drill-elementary-backstroke-arms",
+    "slug": "elementary-backstroke-arms",
+    "name": "Elementary backstroke arms",
+    "aka": [],
+    "stroke": "elementary_backstroke",
+    "level": "beginner",
+    "gear": [
+      "none"
+    ],
+    "focus": "arm sweep",
+    "summary": "Practise the slow arm sweep of elementary backstroke, then glide.",
+    "steps": [
+      "Float on your back with your hands on your thighs.",
+      "Slide your hands up your sides to your shoulders, elbows tucked in.",
+      "Reach your arms straight out, palms facing your feet.",
+      "Sweep them quickly down to your thighs, then glide for a few counts."
+    ],
+    "cues": [
+      "Keep your forehead slightly higher than your chin as you push."
+    ],
+    "sources": [
+      "scouting_strokes",
+      "uga_watersafety"
+    ],
+    "status": "verified",
+    "relations": {
+      "progressionOf": [
+        "back-float"
+      ],
+      "fixes": []
+    }
+  },
+  {
+    "id": "drill-upright-sculling",
+    "slug": "upright-sculling",
+    "name": "Upright sculling",
+    "aka": [
+      "treading arms"
+    ],
+    "stroke": "treading_water",
+    "level": "beginner",
+    "gear": [
+      "none"
+    ],
+    "focus": "arm support",
+    "summary": "Practise the hand movement for treading water: sculling in and out just under the surface.",
+    "steps": [
+      "In water just out of your depth, next to the wall, stay upright.",
+      "Keep your hands just under the surface and sweep them in and out.",
+      "Add a gentle kick, and hold the wall whenever you need to."
+    ],
+    "cues": [
+      "Hands stay under the water.",
+      "Let the arms keep your upper body upright."
+    ],
+    "sources": [
+      "uga_watersafety"
+    ],
+    "status": "verified",
+    "relations": {
+      "progressionOf": [
+        "back-float"
       ],
       "fixes": []
     }

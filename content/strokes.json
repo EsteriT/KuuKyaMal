@@ -1225,13 +1225,14 @@
         "status": "verified"
       },
       {
-        "fault": "Trying long distances too soon.",
-        "fix": "Butterfly takes a lot of energy, so swim short bits with good form, then switch strokes.",
+        "fault": "Trying full butterfly for long distances too soon.",
+        "fix": "Butterfly is the most tiring stroke. Practise one-arm butterfly first, which Swim Wales uses to make the arm pattern easier, then add full strokes.",
         "drillSlug": "one-arm-fly",
         "sources": [
-          "se_butterfly"
+          "se_butterfly",
+          "swimwales_fly"
         ],
-        "status": "draft"
+        "status": "verified"
       }
     ],
     "firstSession": "Only once you're comfortable with freestyle: 6 × 10–15 m of dolphin kick with fins, then a few strokes of one-arm fly. Rest as long as you need.",
@@ -1514,6 +1515,8 @@
       }
     ],
     "drillSlugs": [
+      "scissors-kick",
+      "sidestroke-arms",
       "back-float",
       "front-float"
     ],
@@ -1753,6 +1756,8 @@
     ],
     "drillSlugs": [
       "back-float",
+      "whip-kick-on-back",
+      "elementary-backstroke-arms",
       "breaststroke-kick-on-back"
     ],
     "media": [],
@@ -1859,21 +1864,21 @@
     ],
     "muscles": {
       "primary": [
-        "adductors",
         "quadriceps",
         "hamstrings",
-        "deltoids"
+        "adductors"
       ],
       "secondary": [
-        "pectoralis_major",
         "rectus_abdominis",
-        "calves"
+        "pectoralis_major"
       ],
       "sources": [
+        "oliveira2017_eggbeater",
+        "zinner2015_waterpolo",
         "uga_watersafety"
       ],
-      "status": "draft",
-      "note": "No muscle-activity study of recreational treading water found yet. This list is inferred from the sculling and kicking actions, and needs a source."
+      "status": "verified",
+      "note": "Based on the eggbeater kick in water polo players: the front thigh and hamstrings work together in the kick (EMG), and inner-thigh, stomach and chest strength is linked to treading endurance. Recreational treading with other kicks hasn't been measured."
     },
     "steps": [
       {
@@ -1920,9 +1925,10 @@
         "topic": "fitness"
       },
       {
-        "text": "Muscle-activity research has measured the four competitive strokes; we haven't found a study of recreational treading water, so the muscle list above is our best estimate.",
+        "text": "Studies of the eggbeater kick in water polo players show the front thigh and hamstrings working together, and link inner-thigh, stomach and chest strength to how long players can tread.",
         "sources": [
-          "martens2015_review"
+          "oliveira2017_eggbeater",
+          "zinner2015_waterpolo"
         ],
         "depth": "basic",
         "status": "verified",
@@ -1951,7 +1957,7 @@
       {
         "fault": "Lifting your hands out of the water.",
         "fix": "Keep your hands just under the surface, sculling in and out.",
-        "drillSlug": "sculling",
+        "drillSlug": "upright-sculling",
         "sources": [
           "uga_watersafety"
         ],
@@ -1970,13 +1976,13 @@
     "firstSession": "In water just out of your depth, next to the wall: tread for 15–30 seconds, rest holding the wall, and repeat 4–6 times.",
     "safety": [
       {
-        "text": "Learn this in a supervised pool, close to the wall, before relying on it in deep or open water.",
+        "text": "Practise in a supervised pool before relying on it in open water, which can be tough and may have no lifeguard.",
         "sources": [
-          "uga_watersafety",
-          "who_drowning"
+          "versus_arthritis",
+          "uga_watersafety"
         ],
         "depth": "basic",
-        "status": "draft"
+        "status": "verified"
       },
       {
         "text": "Don't swim alone, and don't drink alcohol before swimming. The WHO lists both as behaviours that raise drowning risk.",
@@ -1988,6 +1994,7 @@
       }
     ],
     "drillSlugs": [
+      "upright-sculling",
       "eggbeater-kick",
       "back-float"
     ],
