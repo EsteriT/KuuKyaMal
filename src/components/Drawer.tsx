@@ -217,20 +217,23 @@ function DrillDetail({ d, data, sources, onOpen }: { d: Drill; data: AppData; so
 }
 
 export function Drawer(props: {
-  data: AppData;
+  data: AppData | null;
+  error?: string | null;
+  onRetry?: () => void;
   strokeSlug: string | null;
   drillSlug: string | null;
   level: Level;
   onClose: () => void;
   onOpen: Open;
 }) {
-  const { data } = props;
+  const { data, error, onRetry } = props;
   const panelRef = useRef<HTMLElement>(null);
   const bodyRef = useRef<HTMLDivElement>(null);
-  const sources = new Map(data.sources.map((s) => [s.id, s]));
-  const stroke = props.strokeSlug ? data.strokes.find((s) => s.slug === props.strokeSlug) : undefined;
-  const drill = !stroke && props.drillSlug ? data.drills.find((d) => d.slug === props.drillSlug) : undefined;
-  const title = stroke?.name ?? drill?.name ?? 'Not found';
+  const sources = new Map((data?.sources ?? []).map((s) => [s.id, s]));
+  const stroke = data && props.strokeSlug ? data.strokes.find((s) => s.slug === props.strokeSlug) : undefined;
+  const drill = data && !stroke && props.drillSlug ? data.drills.find((d) => d.slug === props.drillSlug) : undefined;
+  const loading = !data && !error;
+  const title = loading ? 'Loading…' : error && !data ? 'Couldn’t load details' : stroke?.name ?? drill?.name ?? 'Not found';
   const sub = stroke ? (stroke.aka.length ? `Also called ${stroke.aka.join(', ').toLowerCase()}` : '') : drill ? `${STROKE_LABEL[drill.stroke]} drill` : '';
 
   useEffect(() => {
@@ -255,9 +258,16 @@ export function Drawer(props: {
           <button className="btn icon-btn" onClick={props.onClose} aria-label="Close"><X size={18} /></button>
         </div>
         <div className="drawer-body" ref={bodyRef}>
-          {stroke ? (
+          {loading ? (
+            <p className="muted">Loading full details…</p>
+          ) : error && !data ? (
+            <div className="empty" role="alert" style={{ marginTop: 16 }}>
+              <p>{error}</p>
+              {onRetry && <button type="button" className="btn" onClick={onRetry}>Try again</button>}
+            </div>
+          ) : data && stroke ? (
             <StrokeDetail s={stroke} data={data} sources={sources} level={props.level} onOpen={props.onOpen} />
-          ) : drill ? (
+          ) : data && drill ? (
             <DrillDetail d={drill} data={data} sources={sources} onOpen={props.onOpen} />
           ) : (
             <p className="muted">That stroke or drill doesn't exist (yet).</p>
