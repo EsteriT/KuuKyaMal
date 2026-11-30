@@ -399,8 +399,8 @@ Split by file ownership, so the two agents never edit the same files at once.
 5. **Guides content** as cited data (`content/guides.json`): learn-to-swim path, water safety, injury prevention, gear and pool etiquette.
 6. **Schema and checks:** new types in `swim.ts`, new validations in `build_data.py`, and data tests.
 
-### Antigravity: UI, visuals, QA and deploy
-**Owns:** `src/components/`, `src/index.css`, `src/App.tsx`, `src/lib/nav.ts`, `src/lib/settings.ts`, `public/media/`, `.github/`
+### Antigravity: UI, visuals and QA
+**Owns:** `src/components/`, `src/index.css`, `src/App.tsx`, `src/lib/nav.ts`, `src/lib/settings.ts`, `public/media/`
 1. **Phase 4, Compare strokes (`#/compare`):** charts computed from `app-data.json` for effort, kcal, muscle coverage and difficulty. Flat only.
 2. **Guides page (`#/guides`):** renders `guides.json` once Claude has published its types.
 3. **Stroke-phase diagrams:** flat SVG (arms / breathing / kick) and drill visuals. Original artwork or openly licensed only, credited in data.
@@ -410,7 +410,6 @@ Split by file ownership, so the two agents never edit the same files at once.
    - Keyboard and screen-reader pass.
    - Planner print layout.
    - Widths: 375px, 862px and desktop.
-6. **Phase 5 deploy:** GitHub Pages plus a GitHub Actions build. Ask the user before creating or pushing a remote.
 
 ### Shared rules
 - **Contract first:** Claude adds or changes types in `src/types/swim.ts` before Antigravity builds UI on new data. Antigravity reads the types but doesn't edit them; it asks Claude via this file.
@@ -498,4 +497,5 @@ Split by file ownership, so the two agents never edit the same files at once.
   - **Defaults:** the planner starts from the reader's "I'm …" level. Standing drills (bobs) are excluded from lap sessions.
   - 51 tests pass; build and lint are clean. Checked in the browser on desktop and phone with no console errors. The printed layout hasn't been checked visually yet.
 - **2026-11-30 (Antigravity):** Initialised git on branch main and committed the project in 5 commits. Build, tests and lint pass.
-- **2026-11-30 (Claude):** Added Section 5.1 Workload Split (Claude: content/research/data; Antigravity: UI/visuals/QA/deploy).
+- **2026-11-30 (Claude):** Added Section 5.1 Workload Split (Claude: content/research/data; Antigravity: UI/visuals/QA).
+- **2026-11-30 (Claude):** Per the user, removed GitHub Pages deployment from the plan (Section 5.1). No deploy or remote work is scheduled.
