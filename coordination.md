@@ -420,6 +420,38 @@ Split by file ownership, so the two agents never edit the same files at once.
 - **Log:** append to the Status Log when a task finishes, prefixed "(Claude)" or "(Antigravity)".
 - **Starting order (run in parallel):** Claude starts with tasks 1 and 2; Antigravity starts with tasks 1 and 5.
 
+## 5.2 Round 3 Plan (2026-11-30)
+
+**Goal:** close the last content gaps, add stroke-phase visuals and polish the site, ending in **v1.0**. Ownership and rules from Section 5.1 still apply.
+
+### Claude
+1. **Stroke phases (first: unblocks Antigravity's diagrams).** Add a `StrokePhase` type and a `Stroke.phases[]` field (name, short description, `kind`: arms/legs/breathing/body, cited claim) for all 8 strokes. Publish the type, log it, and hand off.
+2. **The 8 remaining drafts:** search for backstroke and treading-water/eggbeater EMG studies and for sources on bobs and the butterfly "build up slowly" tip. Anything unsourced stays visibly marked as an estimate.
+3. **Drills for the new strokes:** about 6–8 for sidestroke, elementary backstroke and treading water (target: about 40 drills in total).
+4. **Planner logic** (`planner.ts`): sidestroke and elementary backstroke as beginner stroke options; an optional 8-week plan; a "repeat this week" option (Swim England: repeat sessions as needed). Inputs are added to `PlanInput` and the URL params.
+5. **Search synonyms:** `aka[]` on drills (e.g. "flutter kick").
+
+### Antigravity
+1. **Planner session tracking:** tick off sessions as you finish them, saved in localStorage and keyed to the plan's URL params; show a progress bar; clear the ticks when the plan changes.
+2. **Faster first load:** paint from `app-data-preview.json`, then load the full `app-data.json`.
+3. **Stroke-phase diagrams** (after Claude's step 1): flat, original SVG panels for each phase of the 4 competitive strokes, captioned from `phases`, in the stroke drawer next to the animations. Text alternatives; no gradients.
+4. **Planner UI** for Claude's new options (stroke choices, 4/8 weeks, repeat week), after Claude's step 4.
+5. **Phase 5 polish:**
+   - A Lighthouse audit (performance, accessibility, best practices ≥ 90).
+   - Final print, keyboard and screen-reader passes.
+   - Every page at 375px, 862px and desktop, in light and dark mode.
+   - A friendly data-load error state and a not-found page for unknown routes.
+
+### Order
+| Step | Claude | Antigravity |
+|---|---|---|
+| 1 | Phases type and data | Session tracking, faster first load |
+| 2 | Drafts, new drills, synonyms | Stroke diagrams |
+| 3 | Planner logic | Planner UI |
+| 4 | Log | Phase 5 audit and fixes, log |
+
+**Done = v1.0:** both logs are complete; build, tests and lint are clean; and Claude has run a final review.
+
 ## 6. Decisions (Locked 2026-11-29)
 1. **App Name:** ✅ `SwimCoach`.
 2. **Dataset Ingestion Mode:** ✅ Curated JSON seed + repeatable `scripts/` pipeline that raw CSVs (Kaggle/Zenodo/Figshare) can be fed into later. No raw downloads required for Phase 1.
@@ -545,3 +577,4 @@ Split by file ownership, so the two agents never edit the same files at once.
   - **Task 2 — MET-less strokes:** updated `Drawer.tsx` (shows "Not measured" / "no Compendium entry", hides calories tile, displays the no-Compendium note; MET-bearing strokes unchanged) and `ComparePage.tsx` (Elementary backstroke and Floating & breathing render as `"Not measured — no 2024 Compendium entry"` in both effort and calorie charts).
   - **Task 3 — Calculators CSS wording:** updated `ToolsPage.tsx` to describe CSS as `"critical swim speed: the pace you can roughly sustain for a long swim"` and added the 200 m / 400 m slight-overestimation note citing `scott2024_css` (`Source.short`).
   - **Checks:** `npm run build` (11/11 data checks PASS), 59/59 Vitest tests PASS, `oxlint` (0 warnings, 0 errors). Verified `#/guides` (5 cards, article view, related drawer, unknown `?g=`, 375px & 862px), `#/compare` + Drawer (Elementary backstroke, Floating & breathing, Freestyle), and `#/tools` in both light and dark modes in the browser with 0 console errors. Nothing left open from Tasks 1–3.
+- **2026-11-30 (Claude):** Added Section 5.2 Round 3 Plan (stroke phases and diagrams, last drafts, more drills, planner options, session tracking, Phase 5 polish → v1.0).
