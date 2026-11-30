@@ -22,6 +22,7 @@ export function GuidesPage(props: {
   onOpen: Open;
 }) {
   const { data, route, setParams, level, onOpen } = props;
+  const guides = data.guides ?? [];
   const slug = route.params.get('g');
   const sources = useMemo(() => new Map<string, Source>(data.sources.map((s) => [s.id, s])), [data.sources]);
 
@@ -48,7 +49,7 @@ export function GuidesPage(props: {
           </div>
         </div>
         <div className="guides-grid">
-          {data.guides.map((g) => (
+          {guides.map((g) => (
             <article
               key={g.slug}
               className="guide-card clickable"
@@ -75,7 +76,7 @@ export function GuidesPage(props: {
   }
 
   // Unknown ?g= slug
-  const guide = data.guides.find((g) => g.slug === slug);
+  const guide = guides.find((g) => g.slug === slug);
   if (!guide) {
     return (
       <div className="empty">
