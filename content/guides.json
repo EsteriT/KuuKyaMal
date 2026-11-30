@@ -1,0 +1,624 @@
+[
+  {
+    "id": "guide-learn-to-swim",
+    "slug": "learn-to-swim",
+    "title": "Learning to swim as an adult",
+    "summary": "A step-by-step path from your first time in the water to swimming regular laps.",
+    "level": "first_swim",
+    "sections": [
+      {
+        "heading": "You're not alone",
+        "claims": [
+          {
+            "text": "Around 30% of adults in the UK can't swim a length, and about a quarter of adult non-swimmers say they'd like to learn.",
+            "sources": [
+              "swim_england_adult"
+            ],
+            "depth": "basic",
+            "status": "verified"
+          },
+          {
+            "text": "Swim England runs an Adult Swimming Framework for anyone aged 16 and over, with no upper age limit. It has four progressive stages, from complete beginners to experienced swimmers who want help with technique.",
+            "sources": [
+              "swim_england_adult"
+            ],
+            "depth": "basic",
+            "status": "verified"
+          }
+        ]
+      },
+      {
+        "heading": "Step 1: get comfortable in the water",
+        "claims": [
+          {
+            "text": "Being comfortable putting your face in the water and learning to breathe comes before any stroke.",
+            "sources": [
+              "uga_fundamentals"
+            ],
+            "depth": "basic",
+            "status": "verified"
+          },
+          {
+            "text": "Breathe out through your nose underwater, then lift your head and breathe in through your mouth. Breathing out through the mouth is fine too.",
+            "sources": [
+              "uga_fundamentals"
+            ],
+            "depth": "basic",
+            "status": "verified"
+          },
+          {
+            "text": "Practise floating on your front and on your back. Back floating is one of the most important skills, because you can breathe and call for help.",
+            "sources": [
+              "uga_watersafety"
+            ],
+            "depth": "basic",
+            "status": "verified"
+          }
+        ],
+        "intro": "Start in water you can stand in, at a supervised pool."
+      },
+      {
+        "heading": "Step 2: take lessons",
+        "claims": [
+          {
+            "text": "If you can't swim yet, look for lessons at your pool or lanes set aside for new or slower swimmers.",
+            "sources": [
+              "versus_arthritis"
+            ],
+            "depth": "basic",
+            "status": "verified"
+          },
+          {
+            "text": "Lessons using Swim England's adult framework help you build the skills to be confident, safe and competent in the water. Over 1,000 UK leisure centres and swim schools deliver them.",
+            "sources": [
+              "swim_england_adult"
+            ],
+            "depth": "basic",
+            "status": "verified"
+          }
+        ]
+      },
+      {
+        "heading": "Step 3: learn the strokes",
+        "claims": [
+          {
+            "text": "Swim England teaches the main strokes after the basic skills are in place, at Stage 3 of its adult pathway. The strokes themselves can take a lifetime to master.",
+            "sources": [
+              "se_front_crawl"
+            ],
+            "depth": "basic",
+            "status": "verified"
+          },
+          {
+            "text": "Restful strokes such as elementary backstroke and sidestroke let you keep going for longer while you build stamina.",
+            "sources": [
+              "uga_watersafety",
+              "scouting_strokes"
+            ],
+            "depth": "basic",
+            "status": "verified"
+          }
+        ]
+      },
+      {
+        "heading": "Step 4: build fitness",
+        "claims": [
+          {
+            "text": "Swim England's 20-session fitness programme starts at 12 lengths and builds to 38 lengths by session 10, then on to more than 70. Each session has a warm up, a skill set, a main set and a swim down.",
+            "sources": [
+              "se_fitness_programme"
+            ],
+            "depth": "basic",
+            "status": "verified"
+          },
+          {
+            "text": "Start at session 1 and repeat sessions as needed, or begin at a later session if you're more experienced.",
+            "sources": [
+              "se_fitness_programme"
+            ],
+            "depth": "basic",
+            "status": "verified"
+          }
+        ]
+      }
+    ],
+    "related": {
+      "strokes": [
+        "floating-and-breathing",
+        "elementary-backstroke",
+        "freestyle",
+        "breaststroke"
+      ],
+      "drills": [
+        "bobs",
+        "front-float",
+        "back-float",
+        "kick-on-board"
+      ],
+      "pages": [
+        "planner",
+        "library"
+      ]
+    }
+  },
+  {
+    "id": "guide-water-safety",
+    "slug": "water-safety",
+    "title": "Water safety",
+    "summary": "The habits and skills that keep you safe in pools, lakes, rivers and the sea.",
+    "level": "first_swim",
+    "sections": [
+      {
+        "heading": "Everyday habits",
+        "claims": [
+          {
+            "text": "Don't swim alone, and don't drink alcohol before swimming. The WHO lists both as behaviours that raise drowning risk.",
+            "sources": [
+              "who_drowning"
+            ],
+            "depth": "basic",
+            "status": "verified"
+          },
+          {
+            "text": "Never dive into the shallow end of a pool.",
+            "sources": [
+              "uga_basictips"
+            ],
+            "depth": "basic",
+            "status": "verified"
+          },
+          {
+            "text": "Open water such as a lake, river or the sea can be tough, and there may be no lifeguard. Build stamina and confidence in a pool first.",
+            "sources": [
+              "versus_arthritis"
+            ],
+            "depth": "basic",
+            "status": "verified"
+          }
+        ]
+      },
+      {
+        "heading": "Skills that save energy in an emergency",
+        "claims": [
+          {
+            "text": "Energy-saving skills use your body's natural buoyancy and keep movement to a minimum. They work in any depth of water.",
+            "sources": [
+              "uga_watersafety"
+            ],
+            "depth": "basic",
+            "status": "verified"
+          },
+          {
+            "text": "Back float: lie flat at the surface so you can breathe and call for help.",
+            "sources": [
+              "uga_watersafety"
+            ],
+            "depth": "basic",
+            "status": "verified"
+          },
+          {
+            "text": "Front float: face down, breathing out slowly, lifting your head gently to breathe.",
+            "sources": [
+              "uga_watersafety"
+            ],
+            "depth": "basic",
+            "status": "verified"
+          },
+          {
+            "text": "Elementary backstroke: a slow, symmetrical stroke on your back that saves energy.",
+            "sources": [
+              "uga_watersafety"
+            ],
+            "depth": "basic",
+            "status": "verified"
+          },
+          {
+            "text": "Head-up freestyle: freestyle with your chin out of the water, to see the shore or call for help.",
+            "sources": [
+              "uga_watersafety"
+            ],
+            "depth": "basic",
+            "status": "verified"
+          },
+          {
+            "text": "Treading water: stay upright with your hands sculling under the surface and a steady kick.",
+            "sources": [
+              "uga_watersafety"
+            ],
+            "depth": "basic",
+            "status": "verified"
+          }
+        ]
+      },
+      {
+        "heading": "Rip currents and rivers",
+        "claims": [
+          {
+            "text": "If a rip current pulls you out to sea, stay calm and swim parallel to the shore. Never fight the current by swimming straight back in. Head for shore once you no longer feel the pull.",
+            "sources": [
+              "uga_watersafety"
+            ],
+            "depth": "basic",
+            "status": "verified"
+          },
+          {
+            "text": "If you're carried into river rapids, go through feet first, lying on your back, with your feet up so they don't catch on rocks.",
+            "sources": [
+              "uga_watersafety"
+            ],
+            "depth": "basic",
+            "status": "verified"
+          }
+        ]
+      }
+    ],
+    "related": {
+      "strokes": [
+        "floating-and-breathing",
+        "treading-water",
+        "elementary-backstroke"
+      ],
+      "drills": [
+        "back-float",
+        "front-float",
+        "eggbeater-kick",
+        "head-up-freestyle"
+      ],
+      "pages": [
+        "library"
+      ]
+    }
+  },
+  {
+    "id": "guide-injury-prevention",
+    "slug": "injury-prevention",
+    "title": "Avoiding injury",
+    "summary": "Warming up, pacing yourself and the injuries swimmers get most.",
+    "level": "beginner",
+    "sections": [
+      {
+        "heading": "Warm up and cool down",
+        "claims": [
+          {
+            "text": "Gently swim or walk briskly for about five minutes before stretching; stretching cold muscles does little for flexibility.",
+            "sources": [
+              "se_warmup"
+            ],
+            "depth": "basic",
+            "status": "verified"
+          },
+          {
+            "text": "Warm up by relaxing and gliding, raising your pulse gradually. Bursting straight into hard strokes such as butterfly isn't kind to your shoulders.",
+            "sources": [
+              "se_warmup"
+            ],
+            "depth": "basic",
+            "status": "verified"
+          },
+          {
+            "text": "Stretch after training too, holding each stretch for 30 to 40 seconds.",
+            "sources": [
+              "se_warmup"
+            ],
+            "depth": "basic",
+            "status": "verified"
+          }
+        ]
+      },
+      {
+        "heading": "Pace yourself",
+        "claims": [
+          {
+            "text": "Build fitness slowly rather than pushing too hard too soon. Some muscle soreness is normal when you start.",
+            "sources": [
+              "versus_arthritis"
+            ],
+            "depth": "basic",
+            "status": "verified"
+          },
+          {
+            "text": "If you're new to exercise, returning after surgery or haven't exercised in a while, it can help to talk to a physiotherapist first.",
+            "sources": [
+              "versus_arthritis"
+            ],
+            "depth": "basic",
+            "status": "verified"
+          }
+        ]
+      },
+      {
+        "heading": "Common swimming injuries",
+        "claims": [
+          {
+            "text": "Shoulder pain is the most common injury among competitive swimmers.",
+            "sources": [
+              "wanivenhaus2012"
+            ],
+            "depth": "basic",
+            "status": "verified"
+          },
+          {
+            "text": "Overuse injuries of the shoulder, knee and lower back are common in adult swimmers.",
+            "sources": [
+              "trinidad2021"
+            ],
+            "depth": "basic",
+            "status": "verified"
+          },
+          {
+            "text": "A previous shoulder injury, loose or unstable shoulder joints, and shoulder rotation range are among the better-supported risk factors for shoulder pain, though no risk factor is certain.",
+            "sources": [
+              "hill2015_shoulder"
+            ],
+            "depth": "basic",
+            "status": "verified"
+          },
+          {
+            "text": "Breaststroke swimmers report knee pain more often than other swimmers. Mixing in other strokes can help if your knee aches.",
+            "sources": [
+              "wanivenhaus2012"
+            ],
+            "depth": "basic",
+            "status": "verified"
+          }
+        ],
+        "intro": "Most of this research is on competitive swimmers, who swim far more than most people."
+      },
+      {
+        "heading": "Swimming with joint pain",
+        "claims": [
+          {
+            "text": "Swimming works the whole body without much weight or strain on the joints, so it's often recommended for people with arthritis.",
+            "sources": [
+              "versus_arthritis"
+            ],
+            "depth": "basic",
+            "status": "verified"
+          },
+          {
+            "text": "For knee and hip osteoarthritis, water exercise probably improves pain and disability slightly in the short term, right after a course of up to 12 weeks.",
+            "sources": [
+              "cochrane_aquatic_oa"
+            ],
+            "depth": "basic",
+            "status": "verified"
+          },
+          {
+            "text": "Choose a comfortable stroke: your legs stay fairly straight in freestyle, while breaststroke could aggravate hip or knee pain.",
+            "sources": [
+              "arthritis_foundation"
+            ],
+            "depth": "basic",
+            "status": "verified"
+          }
+        ]
+      }
+    ],
+    "related": {
+      "strokes": [
+        "freestyle",
+        "breaststroke",
+        "butterfly"
+      ],
+      "drills": [
+        "body-position-kick",
+        "catch-up"
+      ],
+      "pages": [
+        "planner"
+      ]
+    }
+  },
+  {
+    "id": "guide-gear",
+    "slug": "gear",
+    "title": "Swimming gear",
+    "summary": "What kickboards, floats, fins, snorkels, pull buoys and paddles are for, and when to use them.",
+    "level": "beginner",
+    "sections": [
+      {
+        "heading": "Floats and kickboards",
+        "claims": [
+          {
+            "text": "A kickboard lets you practise the kick on its own; you can also just hold the pool edge.",
+            "sources": [
+              "scouting_strokes"
+            ],
+            "depth": "basic",
+            "status": "verified"
+          },
+          {
+            "text": "When kicking with a small float, let it rise up to your hands rather than pushing it down.",
+            "sources": [
+              "swimwales_br"
+            ],
+            "depth": "basic",
+            "status": "verified"
+          },
+          {
+            "text": "For early backstroke kicking, you can hold a float at your sides, above your hips.",
+            "sources": [
+              "swimwales_bk"
+            ],
+            "depth": "basic",
+            "status": "verified"
+          },
+          {
+            "text": "Flotation aids such as noodles, floats or armbands let you rest one part of your body while you work another.",
+            "sources": [
+              "versus_arthritis"
+            ],
+            "depth": "basic",
+            "status": "verified"
+          }
+        ]
+      },
+      {
+        "heading": "Fins",
+        "claims": [
+          {
+            "text": "Fins are used in many drills. Soft fins favour precision and core development; hard fins build power and speed.",
+            "sources": [
+              "swimwales_fc"
+            ],
+            "depth": "basic",
+            "status": "verified"
+          },
+          {
+            "text": "Soft fins can also help ankle flexibility in backstroke kick.",
+            "sources": [
+              "swimwales_bk"
+            ],
+            "depth": "basic",
+            "status": "verified"
+          }
+        ]
+      },
+      {
+        "heading": "Snorkel",
+        "claims": [
+          {
+            "text": "A front snorkel lets you keep your face down and focus on body position without turning to breathe.",
+            "sources": [
+              "swimwales_fc"
+            ],
+            "depth": "basic",
+            "status": "verified"
+          },
+          {
+            "text": "Take it off sometimes so you still practise your head position and breathing.",
+            "sources": [
+              "swimwales_fc"
+            ],
+            "depth": "basic",
+            "status": "verified"
+          }
+        ]
+      },
+      {
+        "heading": "Pull buoys and paddles",
+        "claims": [
+          {
+            "text": "A pull buoy between your thighs holds your legs up so you can focus on your arms. Progress to swimming without it over time.",
+            "sources": [
+              "swimwales_fc"
+            ],
+            "depth": "basic",
+            "status": "verified"
+          },
+          {
+            "text": "Add paddles very gradually, starting with finger paddles before hand paddles. Swim Wales keeps hand paddles for senior swimmers in harder drills.",
+            "sources": [
+              "swimwales_fc"
+            ],
+            "depth": "basic",
+            "status": "verified"
+          }
+        ]
+      }
+    ],
+    "related": {
+      "strokes": [],
+      "drills": [
+        "kick-on-board",
+        "body-position-kick",
+        "front-crawl-pull",
+        "breaststroke-kick-board"
+      ],
+      "pages": [
+        "library"
+      ]
+    }
+  },
+  {
+    "id": "guide-pool-etiquette",
+    "slug": "pool-etiquette",
+    "title": "Pool etiquette",
+    "summary": "How lanes work, how to pass, and a few words swimmers use.",
+    "level": "first_swim",
+    "sections": [
+      {
+        "heading": "Sharing a lane",
+        "claims": [
+          {
+            "text": "Circle swim: keep to the right side of the lane, like driving on the right, so several people can share it.",
+            "sources": [
+              "uga_basictips"
+            ],
+            "depth": "basic",
+            "status": "verified"
+          },
+          {
+            "text": "To pass someone, tap their foot. If your foot is tapped, stop at the next wall and let them go by.",
+            "sources": [
+              "uga_basictips"
+            ],
+            "depth": "basic",
+            "status": "verified"
+          },
+          {
+            "text": "Many pools have lanes for new or slower swimmers, so look out for them.",
+            "sources": [
+              "versus_arthritis"
+            ],
+            "depth": "basic",
+            "status": "verified"
+          }
+        ]
+      },
+      {
+        "heading": "Words swimmers use",
+        "claims": [
+          {
+            "text": "A length is one end of the pool to the other; a lap is there and back. So 100 yards in a 25-yard pool is 4 lengths, or 2 laps.",
+            "sources": [
+              "uga_basictips"
+            ],
+            "depth": "basic",
+            "status": "verified"
+          },
+          {
+            "text": "Streamline is the stretched-out shape you push off the wall in: arms overhead with hands on top of each other, legs together.",
+            "sources": [
+              "uga_basictips"
+            ],
+            "depth": "basic",
+            "status": "verified"
+          }
+        ]
+      },
+      {
+        "heading": "Safety in the pool",
+        "claims": [
+          {
+            "text": "Never dive into the shallow end.",
+            "sources": [
+              "uga_basictips"
+            ],
+            "depth": "basic",
+            "status": "verified"
+          },
+          {
+            "text": "Use the backstroke flags to tell when the wall is near.",
+            "sources": [
+              "uga_fundamentals"
+            ],
+            "depth": "basic",
+            "status": "verified"
+          }
+        ]
+      }
+    ],
+    "related": {
+      "strokes": [
+        "backstroke"
+      ],
+      "drills": [
+        "torpedo-kick"
+      ],
+      "pages": [
+        "library"
+      ]
+    }
+  }
+]

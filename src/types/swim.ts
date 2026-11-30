@@ -54,11 +54,17 @@ export interface Source {
 }
 
 /** A sentence-level claim that must point at one or more sources. */
+/** What a benefit claim is about. Every stroke covers the first four. */
+export const BENEFIT_TOPICS = ['fitness', 'muscles', 'joints', 'suits', 'health', 'technique'] as const;
+export type BenefitTopic = (typeof BENEFIT_TOPICS)[number];
+
 export interface Claim {
   text: string;
   sources: string[];
   depth: Depth;
   status: ReviewStatus;
+  /** Set on stroke benefits: fitness, muscles, joints, who it suits, plus extras. */
+  topic?: BenefitTopic;
 }
 
 export interface MetValues {
@@ -134,11 +140,34 @@ export interface IntegrityCheck {
   detail: string;
 }
 
+export const GUIDE_KEYS = ['learn-to-swim', 'water-safety', 'injury-prevention', 'gear', 'pool-etiquette'] as const;
+export type GuideKey = (typeof GUIDE_KEYS)[number];
+
+export interface GuideSection {
+  heading: string;
+  /** Short intro line in plain words (no claims inside, so no citation needed). */
+  intro?: string;
+  claims: Claim[];
+}
+
+/** A Guides page article (#/guides?g=<slug>). Every fact is a cited Claim. */
+export interface Guide {
+  id: string;
+  slug: GuideKey;
+  title: string;
+  summary: string;
+  /** Who it's mainly for; the page can still show every guide to everyone. */
+  level: Level;
+  sections: GuideSection[];
+  related: { strokes: string[]; drills: string[]; pages: ('planner' | 'compare' | 'library')[] };
+}
+
 export interface AppData {
   generatedAt: string;
   version: number;
   strokes: Stroke[];
   drills: Drill[];
+  guides: Guide[];
   sources: Source[];
   checks: IntegrityCheck[];
 }

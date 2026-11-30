@@ -1,7 +1,7 @@
 import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import {
-  BODY_AREAS, GEAR, GOALS, LEVELS, MUSCLES, STROKE_KEYS,
+  BODY_AREAS, GEAR, GOALS, GUIDE_KEYS, LEVELS, MUSCLES, STROKE_KEYS,
   type AppData, type AppDataPreview,
 } from '../types/swim';
 
@@ -86,4 +86,24 @@ describe('generated app data', () => {
       expect(has ? s.met.compendiumCodes.length > 0 : s.met.compendiumCodes.length === 0).toBe(true);
     }
   });
+
+  it('publishes all five guides, each with cited claims', () => {
+    expect(app.guides.map((g) => g.slug).sort()).toEqual([...GUIDE_KEYS].sort());
+    const ids = new Set(app.sources.map((x) => x.id));
+    for (const g of app.guides) {
+      expect(g.sections.length).toBeGreaterThanOrEqual(2);
+      for (const sec of g.sections) {
+        expect(sec.claims.length).toBeGreaterThan(0);
+        for (const c of sec.claims) c.sources.forEach((id) => expect(ids.has(id)).toBe(true));
+      }
+    }
+  });
+
+  it('covers fitness, muscles, joints and who it suits on every stroke', () => {
+    for (const st of app.strokes) {
+      const topics = new Set(st.benefits.map((b) => b.topic));
+      for (const t of ['fitness', 'muscles', 'joints', 'suits'] as const) expect(topics.has(t)).toBe(true);
+    }
+  });
 });
+

@@ -448,5 +448,38 @@
     "license": "CC BY",
     "accessVerified": true,
     "notes": "Abstract: adductor longus, adductor magnus and gastrocnemius lateralis active in the leg-retraction and kick phases."
+  },
+  {
+    "id": "versus_arthritis",
+    "title": "Top tips for swimming with arthritis",
+    "short": "Versus Arthritis",
+    "publisher": "Versus Arthritis (Arthritis UK)",
+    "year": 2022,
+    "url": "https://versusarthritis.org/news/2022/december/top-tips-for-swimming-with-arthritis",
+    "kind": "guideline",
+    "accessVerified": true,
+    "notes": "Swimming works the whole body without much weight or strain on the joints, so it's called low-impact. Pace yourself, warm up for 10 minutes, consider a physiotherapist if new to exercise, flotation aids help, open water may have no lifeguard."
+  },
+  {
+    "id": "arthritis_foundation",
+    "title": "14 Ways to Work Out With Arthritis",
+    "short": "Arthritis Foundation",
+    "publisher": "Arthritis Foundation",
+    "year": 2024,
+    "url": "https://www.arthritis.org/health-wellness/healthy-living/physical-activity/other-activities/14-ways-to-work-out-with-arthritis",
+    "kind": "guideline",
+    "accessVerified": true,
+    "notes": "Swimming works all muscle groups and builds cardiovascular endurance. Legs stay relatively straight in freestyle (good for hip/knee arthritis); breaststroke could aggravate hip or knee pain."
+  },
+  {
+    "id": "cochrane_aquatic_oa",
+    "title": "Aquatic exercise for the treatment of knee and hip osteoarthritis (review update)",
+    "short": "Cochrane 2016",
+    "publisher": "Bartels EM et al., Cochrane Database of Systematic Reviews (CD005523)",
+    "year": 2016,
+    "url": "https://www.cochrane.org/evidence/CD005523_aquatic-exercise-people-osteoarthritis-knee-or-hip",
+    "kind": "research",
+    "accessVerified": true,
+    "notes": "13 trials, 1,190 people. Aquatic exercise probably improves pain and disability slightly (about 5 points on a 0–100 scale) right after a course of up to 12 weeks. Short-term evidence."
   }
 ]

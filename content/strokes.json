@@ -126,6 +126,15 @@
     ],
     "benefits": [
       {
+        "text": "Effort is about 5.8 METs at a slow, recreational pace and about 9.8 METs when swum fast.",
+        "sources": [
+          "compendium2024"
+        ],
+        "depth": "basic",
+        "status": "verified",
+        "topic": "fitness"
+      },
+      {
         "text": "Muscle-activity studies of front crawl find the chest (pectoralis major), the large back muscle (latissimus dorsi) and the triceps working hard, with the shoulders powering the arm recovery and the stomach muscles steadying the trunk.",
         "sources": [
           "stirn2011",
@@ -133,15 +142,27 @@
           "martens2015_variability"
         ],
         "depth": "basic",
-        "status": "verified"
+        "status": "verified",
+        "topic": "muscles"
       },
       {
-        "text": "Effort is about 5.8 METs at a slow, recreational pace and about 9.8 METs when swum fast.",
+        "text": "Like all swimming, it works the whole body without putting much weight or strain on your joints, which is why swimming is called low-impact. Your legs stay fairly straight in freestyle, which the Arthritis Foundation suggests suits people with hip or knee arthritis.",
         "sources": [
-          "compendium2024"
+          "versus_arthritis",
+          "arthritis_foundation"
         ],
         "depth": "basic",
-        "status": "verified"
+        "status": "verified",
+        "topic": "joints"
+      },
+      {
+        "text": "The most popular stroke and a natural main stroke for fitness. Swim England teaches it once basic water skills are in place (Stage 3 of its adult pathway).",
+        "sources": [
+          "se_front_crawl"
+        ],
+        "depth": "basic",
+        "status": "verified",
+        "topic": "suits"
       },
       {
         "text": "In a 2024 meta-analysis of studies covering 2.6 million adults, swimming was linked to a 24% lower risk of death from any cause, along with better body fat and blood fat (lipid) levels. These are observational studies, so they show a link, not proof that swimming is the cause.",
@@ -149,7 +170,8 @@
           "oja2024"
         ],
         "depth": "deep",
-        "status": "verified"
+        "status": "verified",
+        "topic": "health"
       },
       {
         "text": "Most muscle-activity research on front crawl has measured the arms and shoulders. Leg and trunk muscles also contribute, but they're less studied.",
@@ -157,7 +179,8 @@
           "kwok2023"
         ],
         "depth": "deep",
-        "status": "verified"
+        "status": "verified",
+        "topic": "muscles"
       }
     ],
     "mistakes": [
@@ -394,20 +417,40 @@
     ],
     "benefits": [
       {
-        "text": "Your face stays out of the water, so you can breathe whenever you need to.",
-        "sources": [
-          "se_backstroke"
-        ],
-        "depth": "basic",
-        "status": "verified"
-      },
-      {
         "text": "Effort is about 4.8 METs at a recreational pace and 9.5 METs in training or racing.",
         "sources": [
           "compendium2024"
         ],
         "depth": "basic",
-        "status": "verified"
+        "status": "verified",
+        "topic": "fitness"
+      },
+      {
+        "text": "Muscle-activity research has focused mostly on front crawl; we haven't found a study measuring backstroke swimming itself, so its muscle list is our best estimate.",
+        "sources": [
+          "martens2015_review"
+        ],
+        "depth": "basic",
+        "status": "verified",
+        "topic": "muscles"
+      },
+      {
+        "text": "Like all swimming, it works the whole body without putting much weight or strain on your joints, which is why swimming is called low-impact.",
+        "sources": [
+          "versus_arthritis"
+        ],
+        "depth": "basic",
+        "status": "verified",
+        "topic": "joints"
+      },
+      {
+        "text": "Your face stays out of the water, so you can breathe whenever you need to. But Swim England rates it one of the harder strokes to get right, second only to butterfly.",
+        "sources": [
+          "se_backstroke"
+        ],
+        "depth": "basic",
+        "status": "verified",
+        "topic": "suits"
       },
       {
         "text": "The arms provide most of the push in backstroke, so improving your arm technique makes the biggest difference.",
@@ -415,7 +458,8 @@
           "se_backstroke_arms"
         ],
         "depth": "deep",
-        "status": "verified"
+        "status": "verified",
+        "topic": "technique"
       }
     ],
     "mistakes": [
@@ -632,20 +676,43 @@
     ],
     "benefits": [
       {
-        "text": "You breathe on every stroke, which many people find reassuring.",
-        "sources": [
-          "se_breaststroke"
-        ],
-        "depth": "basic",
-        "status": "verified"
-      },
-      {
         "text": "Effort is about 5.3 METs at a recreational pace and 10.3 METs in training or racing.",
         "sources": [
           "compendium2024"
         ],
         "depth": "basic",
-        "status": "verified"
+        "status": "verified",
+        "topic": "fitness"
+      },
+      {
+        "text": "Muscle-activity studies show the chest, triceps, biceps and front of the shoulder working in the pull, and the inner thighs, front of the thigh, hamstrings and calves in the kick.",
+        "sources": [
+          "conceicao2014",
+          "olstad2017",
+          "guo2026"
+        ],
+        "depth": "basic",
+        "status": "verified",
+        "topic": "muscles"
+      },
+      {
+        "text": "Swimming is low-impact, but the breaststroke kick bends and turns out the knees. The Arthritis Foundation notes it could aggravate hip or knee arthritis pain, so freestyle may suit sore knees better.",
+        "sources": [
+          "versus_arthritis",
+          "arthritis_foundation"
+        ],
+        "depth": "basic",
+        "status": "verified",
+        "topic": "joints"
+      },
+      {
+        "text": "You breathe on every stroke and can keep a steady rhythm, which many beginners find reassuring.",
+        "sources": [
+          "se_breaststroke"
+        ],
+        "depth": "basic",
+        "status": "verified",
+        "topic": "suits"
       },
       {
         "text": "The kick gives most of the push, and it's the most technical kick of the four main strokes.",
@@ -653,15 +720,17 @@
           "se_breaststroke_kick"
         ],
         "depth": "deep",
-        "status": "verified"
+        "status": "verified",
+        "topic": "technique"
       },
       {
-        "text": "Muscle-activity measurements during a 200 m breaststroke show the chest, triceps, biceps and front of the shoulder all working, and all of them tire toward the end.",
+        "text": "Muscle-activity measurements during a 200 m breaststroke show the chest, triceps, biceps and front of the shoulder all tiring towards the end.",
         "sources": [
           "conceicao2014"
         ],
         "depth": "deep",
-        "status": "verified"
+        "status": "verified",
+        "topic": "muscles"
       }
     ],
     "mistakes": [
@@ -870,7 +939,8 @@
           "compendium2024"
         ],
         "depth": "basic",
-        "status": "verified"
+        "status": "verified",
+        "topic": "fitness"
       },
       {
         "text": "Muscle-activity studies of butterfly highlight the large back muscle (latissimus dorsi), chest, triceps and front of the shoulder, with the hamstrings and calves working in the kick.",
@@ -878,8 +948,29 @@
           "qi2023_butterfly",
           "yamakawa2025_butterfly"
         ],
-        "depth": "deep",
-        "status": "verified"
+        "depth": "basic",
+        "status": "verified",
+        "topic": "muscles"
+      },
+      {
+        "text": "Swimming is low-impact, but overuse injuries of the shoulder and lower back are common among swimmers, and butterfly is the most demanding stroke, so build up slowly.",
+        "sources": [
+          "versus_arthritis",
+          "trinidad2021",
+          "se_butterfly"
+        ],
+        "depth": "basic",
+        "status": "verified",
+        "topic": "joints"
+      },
+      {
+        "text": "Swim England calls it the hardest stroke to learn and the most tiring. It's best tackled once you're comfortable with freestyle and the basics.",
+        "sources": [
+          "se_butterfly"
+        ],
+        "depth": "basic",
+        "status": "verified",
+        "topic": "suits"
       }
     ],
     "mistakes": [
@@ -1058,28 +1149,40 @@
     ],
     "benefits": [
       {
-        "text": "A good long-distance stroke with a long, restful glide.",
-        "sources": [
-          "scouting_strokes"
-        ],
-        "depth": "basic",
-        "status": "verified"
-      },
-      {
         "text": "Effort is about 7.0 METs for general sidestroke swimming.",
         "sources": [
           "compendium2024"
         ],
         "depth": "basic",
-        "status": "verified"
+        "status": "verified",
+        "topic": "fitness"
       },
       {
-        "text": "Breathing is easy because your mouth stays out of the water.",
+        "text": "Muscle-activity research has measured the four competitive strokes; we haven't found a study of sidestroke, so the muscle list above is our best estimate.",
+        "sources": [
+          "martens2015_review"
+        ],
+        "depth": "basic",
+        "status": "verified",
+        "topic": "muscles"
+      },
+      {
+        "text": "Like all swimming, it works the whole body without putting much weight or strain on your joints, which is why swimming is called low-impact.",
+        "sources": [
+          "versus_arthritis"
+        ],
+        "depth": "basic",
+        "status": "verified",
+        "topic": "joints"
+      },
+      {
+        "text": "A good long-distance stroke with a long, restful glide, and your mouth stays out of the water so breathing is easy.",
         "sources": [
           "scouting_strokes"
         ],
         "depth": "basic",
-        "status": "verified"
+        "status": "verified",
+        "topic": "suits"
       }
     ],
     "mistakes": [
@@ -1215,21 +1318,42 @@
     ],
     "benefits": [
       {
-        "text": "An energy-saving stroke you can use to keep going for a long time.",
+        "text": "A slow, energy-saving stroke. There's no Compendium effort value for it, so we don't estimate calories.",
+        "sources": [
+          "uga_watersafety",
+          "compendium2024"
+        ],
+        "depth": "basic",
+        "status": "verified",
+        "topic": "fitness"
+      },
+      {
+        "text": "Muscle-activity research has measured the four competitive strokes; we haven't found a study of elementary backstroke, so the muscle list above is our best estimate.",
+        "sources": [
+          "martens2015_review"
+        ],
+        "depth": "basic",
+        "status": "verified",
+        "topic": "muscles"
+      },
+      {
+        "text": "Like all swimming, it works the whole body without putting much weight or strain on your joints, which is why swimming is called low-impact.",
+        "sources": [
+          "versus_arthritis"
+        ],
+        "depth": "basic",
+        "status": "verified",
+        "topic": "joints"
+      },
+      {
+        "text": "You stay on your back and can breathe freely the whole time, so it suits nervous beginners and anyone who needs to rest while swimming.",
         "sources": [
           "uga_watersafety",
           "scouting_strokes"
         ],
         "depth": "basic",
-        "status": "verified"
-      },
-      {
-        "text": "You stay on your back, so you can breathe freely the whole time.",
-        "sources": [
-          "uga_watersafety"
-        ],
-        "depth": "basic",
-        "status": "verified"
+        "status": "verified",
+        "topic": "suits"
       }
     ],
     "mistakes": [
@@ -1351,20 +1475,40 @@
     ],
     "benefits": [
       {
-        "text": "Lets you stay safely in deep water, which you need before swimming out of your depth.",
-        "sources": [
-          "uga_watersafety"
-        ],
-        "depth": "basic",
-        "status": "verified"
-      },
-      {
         "text": "Effort is about 3.5 METs at a moderate effort and 9.8 METs when done fast and hard.",
         "sources": [
           "compendium2024"
         ],
         "depth": "basic",
-        "status": "verified"
+        "status": "verified",
+        "topic": "fitness"
+      },
+      {
+        "text": "Muscle-activity research has measured the four competitive strokes; we haven't found a study of recreational treading water, so the muscle list above is our best estimate.",
+        "sources": [
+          "martens2015_review"
+        ],
+        "depth": "basic",
+        "status": "verified",
+        "topic": "muscles"
+      },
+      {
+        "text": "Like all swimming, it works the whole body without putting much weight or strain on your joints, which is why swimming is called low-impact.",
+        "sources": [
+          "versus_arthritis"
+        ],
+        "depth": "basic",
+        "status": "verified",
+        "topic": "joints"
+      },
+      {
+        "text": "Lets you stay safely in deep water. Learn it before swimming out of your depth.",
+        "sources": [
+          "uga_watersafety"
+        ],
+        "depth": "basic",
+        "status": "verified",
+        "topic": "suits"
       }
     ],
     "mistakes": [
@@ -1483,20 +1627,42 @@
     ],
     "benefits": [
       {
-        "text": "Floating on your back lets you breathe and call for help, which makes it one of the most important safety skills.",
+        "text": "Very low effort: floating uses your body's natural buoyancy and keeps movement to a minimum. There's no Compendium value, so we don't estimate calories.",
         "sources": [
+          "uga_watersafety",
+          "compendium2024"
+        ],
+        "depth": "basic",
+        "status": "verified",
+        "topic": "fitness"
+      },
+      {
+        "text": "Muscle-activity research has measured the four competitive strokes; we haven't found a study of floating, so the muscle list above is our best estimate.",
+        "sources": [
+          "martens2015_review"
+        ],
+        "depth": "basic",
+        "status": "verified",
+        "topic": "muscles"
+      },
+      {
+        "text": "Like all swimming, it works the whole body without putting much weight or strain on your joints, which is why swimming is called low-impact. Flotation aids such as floats or noodles can help you rest one part of your body.",
+        "sources": [
+          "versus_arthritis"
+        ],
+        "depth": "basic",
+        "status": "verified",
+        "topic": "joints"
+      },
+      {
+        "text": "The very first skills for anyone learning. Floating on your back also lets you breathe and call for help, making it one of the most important safety skills.",
+        "sources": [
+          "uga_fundamentals",
           "uga_watersafety"
         ],
         "depth": "basic",
-        "status": "verified"
-      },
-      {
-        "text": "Getting comfortable putting your face in the water and breathing out is the first step before learning any stroke.",
-        "sources": [
-          "uga_fundamentals"
-        ],
-        "depth": "basic",
-        "status": "verified"
+        "status": "verified",
+        "topic": "suits"
       }
     ],
     "mistakes": [

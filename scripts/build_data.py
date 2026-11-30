@@ -24,7 +24,7 @@ CONTENT = ROOT / "content"
 OUT = ROOT / "public" / "data"
 TYPES = ROOT / "src" / "types" / "swim.ts"
 SIMILAR_N = 5
-DATA_VERSION = 1
+DATA_VERSION = 2
 
 
 def load_enums() -> dict[str, set[str]]:
@@ -33,7 +33,7 @@ def load_enums() -> dict[str, set[str]]:
     enums = {}
     for name, body in re.findall(r"export const (\w+) = \[(.*?)\] as const", text, re.S):
         enums[name] = set(re.findall(r"'([^']+)'", body))
-    required = {"LEVELS", "STROKE_KEYS", "BODY_AREAS", "MUSCLES", "GOALS", "GEAR"}
+    required = {"LEVELS", "STROKE_KEYS", "BODY_AREAS", "MUSCLES", "GOALS", "GEAR", "BENEFIT_TOPICS", "GUIDE_KEYS"}
     missing = required - enums.keys()
     if missing:
         sys.exit(f"Could not read enums {sorted(missing)} from {TYPES}")
@@ -89,7 +89,8 @@ def check(checks: list[dict], cid: str, problems: list[str], ok_detail: str) -> 
     })
 
 
-def validate(strokes: list[dict], drills: list[dict], sources: list[dict], enums: dict[str, set[str]]) -> list[dict]:
+def validate(strokes: list[dict], drills: list[dict], sources: list[dict], enums: dict[str, set[str]], guides: list[dict] | None = None) -> list[dict]:
+    guides = guides or []
     checks: list[dict] = []
     source_ids = {s["id"] for s in sources}
     drill_slugs = {d["slug"] for d in drills}
@@ -201,6 +202,7 @@ def validate(strokes: list[dict], drills: list[dict], sources: list[dict], enums
              for n, c in enumerate(s[g], 1)]
     items += [(f"stroke {s['slug']} muscles", s["muscles"]) for s in strokes]
     items += [(f"drill {d['slug']}", d) for d in drills]
+    items += [(f"guide {g['slug']} §{i}#{n}", c) for g in guides for i, sec in enumerate(g["sections"], 1) for n, c in enumerate(sec["claims"], 1)]
     for where, c in items:
         if c.get("status") == "verified":
             probs += [f"{where}: verified but cites unopened source '{i}'" for i in c["sources"] if i not in opened]
@@ -222,6 +224,45 @@ def validate(strokes: list[dict], drills: list[dict], sources: list[dict], enums
     total = sum(len(s.get("media", [])) for s in strokes)
     check(checks, "media-files-and-credits", probs, f"{total} media files present, with alt text and open-licence credits")
 
+    # every stroke's benefits cover the four core topics
+    probs = []
+    core = ["fitness", "muscles", "joints", "suits"]
+    for s in strokes:
+        topics = [c.get("topic") for c in s["benefits"]]
+        for t in topics:
+            if t and t not in enums["BENEFIT_TOPICS"]: probs.append(f"stroke {s['slug']}: unknown benefit topic '{t}'")
+        missing = [t for t in core if t not in topics]
+        if missing: probs.append(f"stroke {s['slug']}: benefits missing {', '.join(missing)}")
+    check(checks, "benefits-cover-core-topics", probs, f"all {len(strokes)} strokes cover fitness, muscles, joints and who it suits")
+
+    # guides: valid keys, sections with cited claims, related links resolve
+    probs = []
+    stroke_slugs = {s["slug"] for s in strokes}
+    seen = set()
+    for g in guides:
+        w = f"guide {g.get('slug')}"
+        if g.get("slug") not in enums["GUIDE_KEYS"]: probs.append(f"{w}: slug not in GUIDE_KEYS")
+        if g.get("slug") in seen: probs.append(f"{w}: duplicate")
+        seen.add(g.get("slug"))
+        if g.get("level") not in enums["LEVELS"]: probs.append(f"{w}: bad level")
+        if len(g.get("sections", [])) < 2: probs.append(f"{w}: needs at least 2 sections")
+        for i, sec in enumerate(g.get("sections", []), 1):
+            if not sec.get("heading"): probs.append(f"{w} §{i}: no heading")
+            if not sec.get("claims"): probs.append(f"{w} §{i}: no claims")
+            for n, c in enumerate(sec.get("claims", []), 1):
+                if not c.get("sources"): probs.append(f"{w} §{i}#{n}: no source")
+                for sid in c.get("sources", []):
+                    if sid not in source_ids: probs.append(f"{w} §{i}#{n}: unknown source '{sid}'")
+                if c.get("status") not in ("draft", "verified"): probs.append(f"{w} §{i}#{n}: bad status")
+                if c.get("depth") not in ("basic", "deep"): probs.append(f"{w} §{i}#{n}: bad depth")
+        for slug in g.get("related", {}).get("strokes", []):
+            if slug not in stroke_slugs: probs.append(f"{w}: related stroke '{slug}' not found")
+        for slug in g.get("related", {}).get("drills", []):
+            if slug not in drill_slugs: probs.append(f"{w}: related drill '{slug}' not found")
+    missing = sorted(enums["GUIDE_KEYS"] - seen)
+    if missing: probs.append(f"guides missing: {', '.join(missing)}")
+    check(checks, "guides-complete-and-cited", probs, f"{len(guides)} guides, every claim cited, links resolve")
+
     # unused sources (warning-level but still reported)
     used = set()
     for s in strokes:
@@ -229,6 +270,9 @@ def validate(strokes: list[dict], drills: list[dict], sources: list[dict], enums
         for group in ("steps", "benefits", "safety", "mistakes"):
             for c in s[group]: used.update(c["sources"])
     for d in drills: used.update(d["sources"])
+    for g in guides:
+        for sec in g["sections"]:
+            for c in sec["claims"]: used.update(c["sources"])
     unused = sorted(source_ids - used - {s["id"] for s in sources if s.get("usedFor")})
     check(checks, "no-unused-sources", [f"source '{u}' is never cited" for u in unused], "every source is cited at least once")
 
@@ -238,14 +282,15 @@ def validate(strokes: list[dict], drills: list[dict], sources: list[dict], enums
 def main() -> int:
     enums = load_enums()
     sources, strokes, drills = read("sources.json"), read("strokes.json"), read("drills.json")
-    checks = validate(strokes, drills, sources, enums)
+    guides = read("guides.json") if (CONTENT / "guides.json").exists() else []
+    checks = validate(strokes, drills, sources, enums, guides)
 
     sims = similar(drills)
     for d in drills:
         d["similarSlugs"] = sims[d["slug"]]
 
     now = datetime.now(timezone.utc).replace(microsecond=0).isoformat()
-    app = {"generatedAt": now, "version": DATA_VERSION, "strokes": strokes, "drills": drills, "sources": sources, "checks": checks}
+    app = {"generatedAt": now, "version": DATA_VERSION, "strokes": strokes, "drills": drills, "guides": guides, "sources": sources, "checks": checks}
     preview = {
         "generatedAt": now,
         "strokes": [{k: s[k] for k in ("slug", "name", "level", "summary", "met", "bodyAreas")} for s in strokes],
@@ -258,6 +303,7 @@ def main() -> int:
 
     claims = [c for s in strokes for g in ("steps", "benefits", "safety", "mistakes") for c in s[g]]
     claims += [s["muscles"] for s in strokes] + drills
+    claims += [c for g in guides for sec in g["sections"] for c in sec["claims"]]
     verified = sum(c["status"] == "verified" for c in claims)
     for c in checks:
         print(f"  {'PASS' if c['passed'] else 'FAIL'}  {c['id']}: {c['detail']}")

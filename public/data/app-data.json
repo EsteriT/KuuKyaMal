@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-30T08:43:46+00:00",
- "version": 1,
+ "generatedAt": "2026-11-30T08:50:22+00:00",
+ "version": 2,
  "strokes": [
   {
    "id": "stroke-freestyle",
@@ -129,6 +129,15 @@
    ],
    "benefits": [
     {
+     "text": "Effort is about 5.8 METs at a slow, recreational pace and about 9.8 METs when swum fast.",
+     "sources": [
+      "compendium2024"
+     ],
+     "depth": "basic",
+     "status": "verified",
+     "topic": "fitness"
+    },
+    {
      "text": "Muscle-activity studies of front crawl find the chest (pectoralis major), the large back muscle (latissimus dorsi) and the triceps working hard, with the shoulders powering the arm recovery and the stomach muscles steadying the trunk.",
      "sources": [
       "stirn2011",
@@ -136,15 +145,27 @@
       "martens2015_variability"
      ],
      "depth": "basic",
-     "status": "verified"
+     "status": "verified",
+     "topic": "muscles"
     },
     {
-     "text": "Effort is about 5.8 METs at a slow, recreational pace and about 9.8 METs when swum fast.",
+     "text": "Like all swimming, it works the whole body without putting much weight or strain on your joints, which is why swimming is called low-impact. Your legs stay fairly straight in freestyle, which the Arthritis Foundation suggests suits people with hip or knee arthritis.",
      "sources": [
-      "compendium2024"
+      "versus_arthritis",
+      "arthritis_foundation"
      ],
      "depth": "basic",
-     "status": "verified"
+     "status": "verified",
+     "topic": "joints"
+    },
+    {
+     "text": "The most popular stroke and a natural main stroke for fitness. Swim England teaches it once basic water skills are in place (Stage 3 of its adult pathway).",
+     "sources": [
+      "se_front_crawl"
+     ],
+     "depth": "basic",
+     "status": "verified",
+     "topic": "suits"
     },
     {
      "text": "In a 2024 meta-analysis of studies covering 2.6 million adults, swimming was linked to a 24% lower risk of death from any cause, along with better body fat and blood fat (lipid) levels. These are observational studies, so they show a link, not proof that swimming is the cause.",
@@ -152,7 +173,8 @@
       "oja2024"
      ],
      "depth": "deep",
-     "status": "verified"
+     "status": "verified",
+     "topic": "health"
     },
     {
      "text": "Most muscle-activity research on front crawl has measured the arms and shoulders. Leg and trunk muscles also contribute, but they're less studied.",
@@ -160,7 +182,8 @@
       "kwok2023"
      ],
      "depth": "deep",
-     "status": "verified"
+     "status": "verified",
+     "topic": "muscles"
     }
    ],
    "mistakes": [
@@ -397,20 +420,40 @@
    ],
    "benefits": [
     {
-     "text": "Your face stays out of the water, so you can breathe whenever you need to.",
-     "sources": [
-      "se_backstroke"
-     ],
-     "depth": "basic",
-     "status": "verified"
-    },
-    {
      "text": "Effort is about 4.8 METs at a recreational pace and 9.5 METs in training or racing.",
      "sources": [
       "compendium2024"
      ],
      "depth": "basic",
-     "status": "verified"
+     "status": "verified",
+     "topic": "fitness"
+    },
+    {
+     "text": "Muscle-activity research has focused mostly on front crawl; we haven't found a study measuring backstroke swimming itself, so its muscle list is our best estimate.",
+     "sources": [
+      "martens2015_review"
+     ],
+     "depth": "basic",
+     "status": "verified",
+     "topic": "muscles"
+    },
+    {
+     "text": "Like all swimming, it works the whole body without putting much weight or strain on your joints, which is why swimming is called low-impact.",
+     "sources": [
+      "versus_arthritis"
+     ],
+     "depth": "basic",
+     "status": "verified",
+     "topic": "joints"
+    },
+    {
+     "text": "Your face stays out of the water, so you can breathe whenever you need to. But Swim England rates it one of the harder strokes to get right, second only to butterfly.",
+     "sources": [
+      "se_backstroke"
+     ],
+     "depth": "basic",
+     "status": "verified",
+     "topic": "suits"
     },
     {
      "text": "The arms provide most of the push in backstroke, so improving your arm technique makes the biggest difference.",
@@ -418,7 +461,8 @@
       "se_backstroke_arms"
      ],
      "depth": "deep",
-     "status": "verified"
+     "status": "verified",
+     "topic": "technique"
     }
    ],
    "mistakes": [
@@ -635,20 +679,43 @@
    ],
    "benefits": [
     {
-     "text": "You breathe on every stroke, which many people find reassuring.",
-     "sources": [
-      "se_breaststroke"
-     ],
-     "depth": "basic",
-     "status": "verified"
-    },
-    {
      "text": "Effort is about 5.3 METs at a recreational pace and 10.3 METs in training or racing.",
      "sources": [
       "compendium2024"
      ],
      "depth": "basic",
-     "status": "verified"
+     "status": "verified",
+     "topic": "fitness"
+    },
+    {
+     "text": "Muscle-activity studies show the chest, triceps, biceps and front of the shoulder working in the pull, and the inner thighs, front of the thigh, hamstrings and calves in the kick.",
+     "sources": [
+      "conceicao2014",
+      "olstad2017",
+      "guo2026"
+     ],
+     "depth": "basic",
+     "status": "verified",
+     "topic": "muscles"
+    },
+    {
+     "text": "Swimming is low-impact, but the breaststroke kick bends and turns out the knees. The Arthritis Foundation notes it could aggravate hip or knee arthritis pain, so freestyle may suit sore knees better.",
+     "sources": [
+      "versus_arthritis",
+      "arthritis_foundation"
+     ],
+     "depth": "basic",
+     "status": "verified",
+     "topic": "joints"
+    },
+    {
+     "text": "You breathe on every stroke and can keep a steady rhythm, which many beginners find reassuring.",
+     "sources": [
+      "se_breaststroke"
+     ],
+     "depth": "basic",
+     "status": "verified",
+     "topic": "suits"
     },
     {
      "text": "The kick gives most of the push, and it's the most technical kick of the four main strokes.",
@@ -656,15 +723,17 @@
       "se_breaststroke_kick"
      ],
      "depth": "deep",
-     "status": "verified"
+     "status": "verified",
+     "topic": "technique"
     },
     {
-     "text": "Muscle-activity measurements during a 200 m breaststroke show the chest, triceps, biceps and front of the shoulder all working, and all of them tire toward the end.",
+     "text": "Muscle-activity measurements during a 200 m breaststroke show the chest, triceps, biceps and front of the shoulder all tiring towards the end.",
      "sources": [
       "conceicao2014"
      ],
      "depth": "deep",
-     "status": "verified"
+     "status": "verified",
+     "topic": "muscles"
     }
    ],
    "mistakes": [
@@ -873,7 +942,8 @@
       "compendium2024"
      ],
      "depth": "basic",
-     "status": "verified"
+     "status": "verified",
+     "topic": "fitness"
     },
     {
      "text": "Muscle-activity studies of butterfly highlight the large back muscle (latissimus dorsi), chest, triceps and front of the shoulder, with the hamstrings and calves working in the kick.",
@@ -881,8 +951,29 @@
       "qi2023_butterfly",
       "yamakawa2025_butterfly"
      ],
-     "depth": "deep",
-     "status": "verified"
+     "depth": "basic",
+     "status": "verified",
+     "topic": "muscles"
+    },
+    {
+     "text": "Swimming is low-impact, but overuse injuries of the shoulder and lower back are common among swimmers, and butterfly is the most demanding stroke, so build up slowly.",
+     "sources": [
+      "versus_arthritis",
+      "trinidad2021",
+      "se_butterfly"
+     ],
+     "depth": "basic",
+     "status": "verified",
+     "topic": "joints"
+    },
+    {
+     "text": "Swim England calls it the hardest stroke to learn and the most tiring. It's best tackled once you're comfortable with freestyle and the basics.",
+     "sources": [
+      "se_butterfly"
+     ],
+     "depth": "basic",
+     "status": "verified",
+     "topic": "suits"
     }
    ],
    "mistakes": [
@@ -1061,28 +1152,40 @@
    ],
    "benefits": [
     {
-     "text": "A good long-distance stroke with a long, restful glide.",
-     "sources": [
-      "scouting_strokes"
-     ],
-     "depth": "basic",
-     "status": "verified"
-    },
-    {
      "text": "Effort is about 7.0 METs for general sidestroke swimming.",
      "sources": [
       "compendium2024"
      ],
      "depth": "basic",
-     "status": "verified"
+     "status": "verified",
+     "topic": "fitness"
     },
     {
-     "text": "Breathing is easy because your mouth stays out of the water.",
+     "text": "Muscle-activity research has measured the four competitive strokes; we haven't found a study of sidestroke, so the muscle list above is our best estimate.",
+     "sources": [
+      "martens2015_review"
+     ],
+     "depth": "basic",
+     "status": "verified",
+     "topic": "muscles"
+    },
+    {
+     "text": "Like all swimming, it works the whole body without putting much weight or strain on your joints, which is why swimming is called low-impact.",
+     "sources": [
+      "versus_arthritis"
+     ],
+     "depth": "basic",
+     "status": "verified",
+     "topic": "joints"
+    },
+    {
+     "text": "A good long-distance stroke with a long, restful glide, and your mouth stays out of the water so breathing is easy.",
      "sources": [
       "scouting_strokes"
      ],
      "depth": "basic",
-     "status": "verified"
+     "status": "verified",
+     "topic": "suits"
     }
    ],
    "mistakes": [
@@ -1218,21 +1321,42 @@
    ],
    "benefits": [
     {
-     "text": "An energy-saving stroke you can use to keep going for a long time.",
+     "text": "A slow, energy-saving stroke. There's no Compendium effort value for it, so we don't estimate calories.",
+     "sources": [
+      "uga_watersafety",
+      "compendium2024"
+     ],
+     "depth": "basic",
+     "status": "verified",
+     "topic": "fitness"
+    },
+    {
+     "text": "Muscle-activity research has measured the four competitive strokes; we haven't found a study of elementary backstroke, so the muscle list above is our best estimate.",
+     "sources": [
+      "martens2015_review"
+     ],
+     "depth": "basic",
+     "status": "verified",
+     "topic": "muscles"
+    },
+    {
+     "text": "Like all swimming, it works the whole body without putting much weight or strain on your joints, which is why swimming is called low-impact.",
+     "sources": [
+      "versus_arthritis"
+     ],
+     "depth": "basic",
+     "status": "verified",
+     "topic": "joints"
+    },
+    {
+     "text": "You stay on your back and can breathe freely the whole time, so it suits nervous beginners and anyone who needs to rest while swimming.",
      "sources": [
       "uga_watersafety",
       "scouting_strokes"
      ],
      "depth": "basic",
-     "status": "verified"
-    },
-    {
-     "text": "You stay on your back, so you can breathe freely the whole time.",
-     "sources": [
-      "uga_watersafety"
-     ],
-     "depth": "basic",
-     "status": "verified"
+     "status": "verified",
+     "topic": "suits"
     }
    ],
    "mistakes": [
@@ -1354,20 +1478,40 @@
    ],
    "benefits": [
     {
-     "text": "Lets you stay safely in deep water, which you need before swimming out of your depth.",
-     "sources": [
-      "uga_watersafety"
-     ],
-     "depth": "basic",
-     "status": "verified"
-    },
-    {
      "text": "Effort is about 3.5 METs at a moderate effort and 9.8 METs when done fast and hard.",
      "sources": [
       "compendium2024"
      ],
      "depth": "basic",
-     "status": "verified"
+     "status": "verified",
+     "topic": "fitness"
+    },
+    {
+     "text": "Muscle-activity research has measured the four competitive strokes; we haven't found a study of recreational treading water, so the muscle list above is our best estimate.",
+     "sources": [
+      "martens2015_review"
+     ],
+     "depth": "basic",
+     "status": "verified",
+     "topic": "muscles"
+    },
+    {
+     "text": "Like all swimming, it works the whole body without putting much weight or strain on your joints, which is why swimming is called low-impact.",
+     "sources": [
+      "versus_arthritis"
+     ],
+     "depth": "basic",
+     "status": "verified",
+     "topic": "joints"
+    },
+    {
+     "text": "Lets you stay safely in deep water. Learn it before swimming out of your depth.",
+     "sources": [
+      "uga_watersafety"
+     ],
+     "depth": "basic",
+     "status": "verified",
+     "topic": "suits"
     }
    ],
    "mistakes": [
@@ -1486,20 +1630,42 @@
    ],
    "benefits": [
     {
-     "text": "Floating on your back lets you breathe and call for help, which makes it one of the most important safety skills.",
+     "text": "Very low effort: floating uses your body's natural buoyancy and keeps movement to a minimum. There's no Compendium value, so we don't estimate calories.",
      "sources": [
+      "uga_watersafety",
+      "compendium2024"
+     ],
+     "depth": "basic",
+     "status": "verified",
+     "topic": "fitness"
+    },
+    {
+     "text": "Muscle-activity research has measured the four competitive strokes; we haven't found a study of floating, so the muscle list above is our best estimate.",
+     "sources": [
+      "martens2015_review"
+     ],
+     "depth": "basic",
+     "status": "verified",
+     "topic": "muscles"
+    },
+    {
+     "text": "Like all swimming, it works the whole body without putting much weight or strain on your joints, which is why swimming is called low-impact. Flotation aids such as floats or noodles can help you rest one part of your body.",
+     "sources": [
+      "versus_arthritis"
+     ],
+     "depth": "basic",
+     "status": "verified",
+     "topic": "joints"
+    },
+    {
+     "text": "The very first skills for anyone learning. Floating on your back also lets you breathe and call for help, making it one of the most important safety skills.",
+     "sources": [
+      "uga_fundamentals",
       "uga_watersafety"
      ],
      "depth": "basic",
-     "status": "verified"
-    },
-    {
-     "text": "Getting comfortable putting your face in the water and breathing out is the first step before learning any stroke.",
-     "sources": [
-      "uga_fundamentals"
-     ],
-     "depth": "basic",
-     "status": "verified"
+     "status": "verified",
+     "topic": "suits"
     }
    ],
    "mistakes": [
@@ -2844,6 +3010,630 @@
    ]
   }
  ],
+ "guides": [
+  {
+   "id": "guide-learn-to-swim",
+   "slug": "learn-to-swim",
+   "title": "Learning to swim as an adult",
+   "summary": "A step-by-step path from your first time in the water to swimming regular laps.",
+   "level": "first_swim",
+   "sections": [
+    {
+     "heading": "You're not alone",
+     "claims": [
+      {
+       "text": "Around 30% of adults in the UK can't swim a length, and about a quarter of adult non-swimmers say they'd like to learn.",
+       "sources": [
+        "swim_england_adult"
+       ],
+       "depth": "basic",
+       "status": "verified"
+      },
+      {
+       "text": "Swim England runs an Adult Swimming Framework for anyone aged 16 and over, with no upper age limit. It has four progressive stages, from complete beginners to experienced swimmers who want help with technique.",
+       "sources": [
+        "swim_england_adult"
+       ],
+       "depth": "basic",
+       "status": "verified"
+      }
+     ]
+    },
+    {
+     "heading": "Step 1: get comfortable in the water",
+     "claims": [
+      {
+       "text": "Being comfortable putting your face in the water and learning to breathe comes before any stroke.",
+       "sources": [
+        "uga_fundamentals"
+       ],
+       "depth": "basic",
+       "status": "verified"
+      },
+      {
+       "text": "Breathe out through your nose underwater, then lift your head and breathe in through your mouth. Breathing out through the mouth is fine too.",
+       "sources": [
+        "uga_fundamentals"
+       ],
+       "depth": "basic",
+       "status": "verified"
+      },
+      {
+       "text": "Practise floating on your front and on your back. Back floating is one of the most important skills, because you can breathe and call for help.",
+       "sources": [
+        "uga_watersafety"
+       ],
+       "depth": "basic",
+       "status": "verified"
+      }
+     ],
+     "intro": "Start in water you can stand in, at a supervised pool."
+    },
+    {
+     "heading": "Step 2: take lessons",
+     "claims": [
+      {
+       "text": "If you can't swim yet, look for lessons at your pool or lanes set aside for new or slower swimmers.",
+       "sources": [
+        "versus_arthritis"
+       ],
+       "depth": "basic",
+       "status": "verified"
+      },
+      {
+       "text": "Lessons using Swim England's adult framework help you build the skills to be confident, safe and competent in the water. Over 1,000 UK leisure centres and swim schools deliver them.",
+       "sources": [
+        "swim_england_adult"
+       ],
+       "depth": "basic",
+       "status": "verified"
+      }
+     ]
+    },
+    {
+     "heading": "Step 3: learn the strokes",
+     "claims": [
+      {
+       "text": "Swim England teaches the main strokes after the basic skills are in place, at Stage 3 of its adult pathway. The strokes themselves can take a lifetime to master.",
+       "sources": [
+        "se_front_crawl"
+       ],
+       "depth": "basic",
+       "status": "verified"
+      },
+      {
+       "text": "Restful strokes such as elementary backstroke and sidestroke let you keep going for longer while you build stamina.",
+       "sources": [
+        "uga_watersafety",
+        "scouting_strokes"
+       ],
+       "depth": "basic",
+       "status": "verified"
+      }
+     ]
+    },
+    {
+     "heading": "Step 4: build fitness",
+     "claims": [
+      {
+       "text": "Swim England's 20-session fitness programme starts at 12 lengths and builds to 38 lengths by session 10, then on to more than 70. Each session has a warm up, a skill set, a main set and a swim down.",
+       "sources": [
+        "se_fitness_programme"
+       ],
+       "depth": "basic",
+       "status": "verified"
+      },
+      {
+       "text": "Start at session 1 and repeat sessions as needed, or begin at a later session if you're more experienced.",
+       "sources": [
+        "se_fitness_programme"
+       ],
+       "depth": "basic",
+       "status": "verified"
+      }
+     ]
+    }
+   ],
+   "related": {
+    "strokes": [
+     "floating-and-breathing",
+     "elementary-backstroke",
+     "freestyle",
+     "breaststroke"
+    ],
+    "drills": [
+     "bobs",
+     "front-float",
+     "back-float",
+     "kick-on-board"
+    ],
+    "pages": [
+     "planner",
+     "library"
+    ]
+   }
+  },
+  {
+   "id": "guide-water-safety",
+   "slug": "water-safety",
+   "title": "Water safety",
+   "summary": "The habits and skills that keep you safe in pools, lakes, rivers and the sea.",
+   "level": "first_swim",
+   "sections": [
+    {
+     "heading": "Everyday habits",
+     "claims": [
+      {
+       "text": "Don't swim alone, and don't drink alcohol before swimming. The WHO lists both as behaviours that raise drowning risk.",
+       "sources": [
+        "who_drowning"
+       ],
+       "depth": "basic",
+       "status": "verified"
+      },
+      {
+       "text": "Never dive into the shallow end of a pool.",
+       "sources": [
+        "uga_basictips"
+       ],
+       "depth": "basic",
+       "status": "verified"
+      },
+      {
+       "text": "Open water such as a lake, river or the sea can be tough, and there may be no lifeguard. Build stamina and confidence in a pool first.",
+       "sources": [
+        "versus_arthritis"
+       ],
+       "depth": "basic",
+       "status": "verified"
+      }
+     ]
+    },
+    {
+     "heading": "Skills that save energy in an emergency",
+     "claims": [
+      {
+       "text": "Energy-saving skills use your body's natural buoyancy and keep movement to a minimum. They work in any depth of water.",
+       "sources": [
+        "uga_watersafety"
+       ],
+       "depth": "basic",
+       "status": "verified"
+      },
+      {
+       "text": "Back float: lie flat at the surface so you can breathe and call for help.",
+       "sources": [
+        "uga_watersafety"
+       ],
+       "depth": "basic",
+       "status": "verified"
+      },
+      {
+       "text": "Front float: face down, breathing out slowly, lifting your head gently to breathe.",
+       "sources": [
+        "uga_watersafety"
+       ],
+       "depth": "basic",
+       "status": "verified"
+      },
+      {
+       "text": "Elementary backstroke: a slow, symmetrical stroke on your back that saves energy.",
+       "sources": [
+        "uga_watersafety"
+       ],
+       "depth": "basic",
+       "status": "verified"
+      },
+      {
+       "text": "Head-up freestyle: freestyle with your chin out of the water, to see the shore or call for help.",
+       "sources": [
+        "uga_watersafety"
+       ],
+       "depth": "basic",
+       "status": "verified"
+      },
+      {
+       "text": "Treading water: stay upright with your hands sculling under the surface and a steady kick.",
+       "sources": [
+        "uga_watersafety"
+       ],
+       "depth": "basic",
+       "status": "verified"
+      }
+     ]
+    },
+    {
+     "heading": "Rip currents and rivers",
+     "claims": [
+      {
+       "text": "If a rip current pulls you out to sea, stay calm and swim parallel to the shore. Never fight the current by swimming straight back in. Head for shore once you no longer feel the pull.",
+       "sources": [
+        "uga_watersafety"
+       ],
+       "depth": "basic",
+       "status": "verified"
+      },
+      {
+       "text": "If you're carried into river rapids, go through feet first, lying on your back, with your feet up so they don't catch on rocks.",
+       "sources": [
+        "uga_watersafety"
+       ],
+       "depth": "basic",
+       "status": "verified"
+      }
+     ]
+    }
+   ],
+   "related": {
+    "strokes": [
+     "floating-and-breathing",
+     "treading-water",
+     "elementary-backstroke"
+    ],
+    "drills": [
+     "back-float",
+     "front-float",
+     "eggbeater-kick",
+     "head-up-freestyle"
+    ],
+    "pages": [
+     "library"
+    ]
+   }
+  },
+  {
+   "id": "guide-injury-prevention",
+   "slug": "injury-prevention",
+   "title": "Avoiding injury",
+   "summary": "Warming up, pacing yourself and the injuries swimmers get most.",
+   "level": "beginner",
+   "sections": [
+    {
+     "heading": "Warm up and cool down",
+     "claims": [
+      {
+       "text": "Gently swim or walk briskly for about five minutes before stretching; stretching cold muscles does little for flexibility.",
+       "sources": [
+        "se_warmup"
+       ],
+       "depth": "basic",
+       "status": "verified"
+      },
+      {
+       "text": "Warm up by relaxing and gliding, raising your pulse gradually. Bursting straight into hard strokes such as butterfly isn't kind to your shoulders.",
+       "sources": [
+        "se_warmup"
+       ],
+       "depth": "basic",
+       "status": "verified"
+      },
+      {
+       "text": "Stretch after training too, holding each stretch for 30 to 40 seconds.",
+       "sources": [
+        "se_warmup"
+       ],
+       "depth": "basic",
+       "status": "verified"
+      }
+     ]
+    },
+    {
+     "heading": "Pace yourself",
+     "claims": [
+      {
+       "text": "Build fitness slowly rather than pushing too hard too soon. Some muscle soreness is normal when you start.",
+       "sources": [
+        "versus_arthritis"
+       ],
+       "depth": "basic",
+       "status": "verified"
+      },
+      {
+       "text": "If you're new to exercise, returning after surgery or haven't exercised in a while, it can help to talk to a physiotherapist first.",
+       "sources": [
+        "versus_arthritis"
+       ],
+       "depth": "basic",
+       "status": "verified"
+      }
+     ]
+    },
+    {
+     "heading": "Common swimming injuries",
+     "claims": [
+      {
+       "text": "Shoulder pain is the most common injury among competitive swimmers.",
+       "sources": [
+        "wanivenhaus2012"
+       ],
+       "depth": "basic",
+       "status": "verified"
+      },
+      {
+       "text": "Overuse injuries of the shoulder, knee and lower back are common in adult swimmers.",
+       "sources": [
+        "trinidad2021"
+       ],
+       "depth": "basic",
+       "status": "verified"
+      },
+      {
+       "text": "A previous shoulder injury, loose or unstable shoulder joints, and shoulder rotation range are among the better-supported risk factors for shoulder pain, though no risk factor is certain.",
+       "sources": [
+        "hill2015_shoulder"
+       ],
+       "depth": "basic",
+       "status": "verified"
+      },
+      {
+       "text": "Breaststroke swimmers report knee pain more often than other swimmers. Mixing in other strokes can help if your knee aches.",
+       "sources": [
+        "wanivenhaus2012"
+       ],
+       "depth": "basic",
+       "status": "verified"
+      }
+     ],
+     "intro": "Most of this research is on competitive swimmers, who swim far more than most people."
+    },
+    {
+     "heading": "Swimming with joint pain",
+     "claims": [
+      {
+       "text": "Swimming works the whole body without much weight or strain on the joints, so it's often recommended for people with arthritis.",
+       "sources": [
+        "versus_arthritis"
+       ],
+       "depth": "basic",
+       "status": "verified"
+      },
+      {
+       "text": "For knee and hip osteoarthritis, water exercise probably improves pain and disability slightly in the short term, right after a course of up to 12 weeks.",
+       "sources": [
+        "cochrane_aquatic_oa"
+       ],
+       "depth": "basic",
+       "status": "verified"
+      },
+      {
+       "text": "Choose a comfortable stroke: your legs stay fairly straight in freestyle, while breaststroke could aggravate hip or knee pain.",
+       "sources": [
+        "arthritis_foundation"
+       ],
+       "depth": "basic",
+       "status": "verified"
+      }
+     ]
+    }
+   ],
+   "related": {
+    "strokes": [
+     "freestyle",
+     "breaststroke",
+     "butterfly"
+    ],
+    "drills": [
+     "body-position-kick",
+     "catch-up"
+    ],
+    "pages": [
+     "planner"
+    ]
+   }
+  },
+  {
+   "id": "guide-gear",
+   "slug": "gear",
+   "title": "Swimming gear",
+   "summary": "What kickboards, floats, fins, snorkels, pull buoys and paddles are for, and when to use them.",
+   "level": "beginner",
+   "sections": [
+    {
+     "heading": "Floats and kickboards",
+     "claims": [
+      {
+       "text": "A kickboard lets you practise the kick on its own; you can also just hold the pool edge.",
+       "sources": [
+        "scouting_strokes"
+       ],
+       "depth": "basic",
+       "status": "verified"
+      },
+      {
+       "text": "When kicking with a small float, let it rise up to your hands rather than pushing it down.",
+       "sources": [
+        "swimwales_br"
+       ],
+       "depth": "basic",
+       "status": "verified"
+      },
+      {
+       "text": "For early backstroke kicking, you can hold a float at your sides, above your hips.",
+       "sources": [
+        "swimwales_bk"
+       ],
+       "depth": "basic",
+       "status": "verified"
+      },
+      {
+       "text": "Flotation aids such as noodles, floats or armbands let you rest one part of your body while you work another.",
+       "sources": [
+        "versus_arthritis"
+       ],
+       "depth": "basic",
+       "status": "verified"
+      }
+     ]
+    },
+    {
+     "heading": "Fins",
+     "claims": [
+      {
+       "text": "Fins are used in many drills. Soft fins favour precision and core development; hard fins build power and speed.",
+       "sources": [
+        "swimwales_fc"
+       ],
+       "depth": "basic",
+       "status": "verified"
+      },
+      {
+       "text": "Soft fins can also help ankle flexibility in backstroke kick.",
+       "sources": [
+        "swimwales_bk"
+       ],
+       "depth": "basic",
+       "status": "verified"
+      }
+     ]
+    },
+    {
+     "heading": "Snorkel",
+     "claims": [
+      {
+       "text": "A front snorkel lets you keep your face down and focus on body position without turning to breathe.",
+       "sources": [
+        "swimwales_fc"
+       ],
+       "depth": "basic",
+       "status": "verified"
+      },
+      {
+       "text": "Take it off sometimes so you still practise your head position and breathing.",
+       "sources": [
+        "swimwales_fc"
+       ],
+       "depth": "basic",
+       "status": "verified"
+      }
+     ]
+    },
+    {
+     "heading": "Pull buoys and paddles",
+     "claims": [
+      {
+       "text": "A pull buoy between your thighs holds your legs up so you can focus on your arms. Progress to swimming without it over time.",
+       "sources": [
+        "swimwales_fc"
+       ],
+       "depth": "basic",
+       "status": "verified"
+      },
+      {
+       "text": "Add paddles very gradually, starting with finger paddles before hand paddles. Swim Wales keeps hand paddles for senior swimmers in harder drills.",
+       "sources": [
+        "swimwales_fc"
+       ],
+       "depth": "basic",
+       "status": "verified"
+      }
+     ]
+    }
+   ],
+   "related": {
+    "strokes": [],
+    "drills": [
+     "kick-on-board",
+     "body-position-kick",
+     "front-crawl-pull",
+     "breaststroke-kick-board"
+    ],
+    "pages": [
+     "library"
+    ]
+   }
+  },
+  {
+   "id": "guide-pool-etiquette",
+   "slug": "pool-etiquette",
+   "title": "Pool etiquette",
+   "summary": "How lanes work, how to pass, and a few words swimmers use.",
+   "level": "first_swim",
+   "sections": [
+    {
+     "heading": "Sharing a lane",
+     "claims": [
+      {
+       "text": "Circle swim: keep to the right side of the lane, like driving on the right, so several people can share it.",
+       "sources": [
+        "uga_basictips"
+       ],
+       "depth": "basic",
+       "status": "verified"
+      },
+      {
+       "text": "To pass someone, tap their foot. If your foot is tapped, stop at the next wall and let them go by.",
+       "sources": [
+        "uga_basictips"
+       ],
+       "depth": "basic",
+       "status": "verified"
+      },
+      {
+       "text": "Many pools have lanes for new or slower swimmers, so look out for them.",
+       "sources": [
+        "versus_arthritis"
+       ],
+       "depth": "basic",
+       "status": "verified"
+      }
+     ]
+    },
+    {
+     "heading": "Words swimmers use",
+     "claims": [
+      {
+       "text": "A length is one end of the pool to the other; a lap is there and back. So 100 yards in a 25-yard pool is 4 lengths, or 2 laps.",
+       "sources": [
+        "uga_basictips"
+       ],
+       "depth": "basic",
+       "status": "verified"
+      },
+      {
+       "text": "Streamline is the stretched-out shape you push off the wall in: arms overhead with hands on top of each other, legs together.",
+       "sources": [
+        "uga_basictips"
+       ],
+       "depth": "basic",
+       "status": "verified"
+      }
+     ]
+    },
+    {
+     "heading": "Safety in the pool",
+     "claims": [
+      {
+       "text": "Never dive into the shallow end.",
+       "sources": [
+        "uga_basictips"
+       ],
+       "depth": "basic",
+       "status": "verified"
+      },
+      {
+       "text": "Use the backstroke flags to tell when the wall is near.",
+       "sources": [
+        "uga_fundamentals"
+       ],
+       "depth": "basic",
+       "status": "verified"
+      }
+     ]
+    }
+   ],
+   "related": {
+    "strokes": [
+     "backstroke"
+    ],
+    "drills": [
+     "torpedo-kick"
+    ],
+    "pages": [
+     "library"
+    ]
+   }
+  }
+ ],
  "sources": [
   {
    "id": "compendium2024",
@@ -3294,13 +4084,46 @@
    "license": "CC BY",
    "accessVerified": true,
    "notes": "Abstract: adductor longus, adductor magnus and gastrocnemius lateralis active in the leg-retraction and kick phases."
+  },
+  {
+   "id": "versus_arthritis",
+   "title": "Top tips for swimming with arthritis",
+   "short": "Versus Arthritis",
+   "publisher": "Versus Arthritis (Arthritis UK)",
+   "year": 2022,
+   "url": "https://versusarthritis.org/news/2022/december/top-tips-for-swimming-with-arthritis",
+   "kind": "guideline",
+   "accessVerified": true,
+   "notes": "Swimming works the whole body without much weight or strain on the joints, so it's called low-impact. Pace yourself, warm up for 10 minutes, consider a physiotherapist if new to exercise, flotation aids help, open water may have no lifeguard."
+  },
+  {
+   "id": "arthritis_foundation",
+   "title": "14 Ways to Work Out With Arthritis",
+   "short": "Arthritis Foundation",
+   "publisher": "Arthritis Foundation",
+   "year": 2024,
+   "url": "https://www.arthritis.org/health-wellness/healthy-living/physical-activity/other-activities/14-ways-to-work-out-with-arthritis",
+   "kind": "guideline",
+   "accessVerified": true,
+   "notes": "Swimming works all muscle groups and builds cardiovascular endurance. Legs stay relatively straight in freestyle (good for hip/knee arthritis); breaststroke could aggravate hip or knee pain."
+  },
+  {
+   "id": "cochrane_aquatic_oa",
+   "title": "Aquatic exercise for the treatment of knee and hip osteoarthritis (review update)",
+   "short": "Cochrane 2016",
+   "publisher": "Bartels EM et al., Cochrane Database of Systematic Reviews (CD005523)",
+   "year": 2016,
+   "url": "https://www.cochrane.org/evidence/CD005523_aquatic-exercise-people-osteoarthritis-knee-or-hip",
+   "kind": "research",
+   "accessVerified": true,
+   "notes": "13 trials, 1,190 people. Aquatic exercise probably improves pain and disability slightly (about 5 points on a 0–100 scale) right after a course of up to 12 weeks. Short-term evidence."
   }
  ],
  "checks": [
   {
    "id": "unique-ids-and-slugs",
    "passed": true,
-   "detail": "40 sources, 8 strokes, 34 drills, all unique"
+   "detail": "43 sources, 8 strokes, 34 drills, all unique"
   },
   {
    "id": "every-row-has-required-fields",
@@ -3336,6 +4159,16 @@
    "id": "media-files-and-credits",
    "passed": true,
    "detail": "11 media files present, with alt text and open-licence credits"
+  },
+  {
+   "id": "benefits-cover-core-topics",
+   "passed": true,
+   "detail": "all 8 strokes cover fitness, muscles, joints and who it suits"
+  },
+  {
+   "id": "guides-complete-and-cited",
+   "passed": true,
+   "detail": "5 guides, every claim cited, links resolve"
   },
   {
    "id": "no-unused-sources",
