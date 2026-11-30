@@ -69,11 +69,12 @@ export default function App() {
 
   return (
     <div className="shell">
-      <Sidebar current={page.path} open={menuOpen} />
+      <Sidebar current={page.path} open={menuOpen} compact={settings.compact} />
       {menuOpen && <div className="scrim" style={{ zIndex: 34 }} onClick={() => setMenuOpen(false)} />}
       <div className="main">
         <TopBar
           page={page.label}
+          current={page.path}
           settings={settings}
           onSettings={updateSettings}
           onSearch={() => setSearchOpen(true)}
