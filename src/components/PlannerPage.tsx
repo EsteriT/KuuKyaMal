@@ -1,7 +1,7 @@
 import { useMemo, useState } from 'react';
 import { Check, Link2, Printer, Repeat2, RotateCcw } from 'lucide-react';
 import {
-  DAYS, LEVEL_START, MINUTES, START_LEVEL, buildPlan, cssFromTrials, formatPace, inputFromParams, inputToParams,
+  DAYS, LEVEL_START, MINUTES, START_LEVEL, WEEK_OPTIONS, buildPlan, cssFromTrials, formatPace, inputFromParams, inputToParams,
   parsePace, swapOptions, type PlanInput, type PlanSession, type PlanStroke,
 } from '../lib/planner';
 import type { Route } from '../lib/route';
@@ -12,7 +12,7 @@ type Open = (kind: 'stroke' | 'drill', slug: string) => void;
 
 /** Storage key excludes `swaps` so swapping a drill never clears ticks. */
 function planProgressKey(input: PlanInput): string {
-  return `swimcoach:plan-done:${input.start}|${input.goal}|${input.days}|${input.minutes}|${input.stroke}|${input.pool}|${input.css ?? ''}`;
+  return `swimcoach:plan-done:${input.start}|${input.goal}|${input.days}|${input.minutes}|${input.stroke}|${input.pool}|${input.weeks}|${input.repeat ? 1 : 0}|${input.css ?? ''}`;
 }
 
 function loadDone(key: string): Set<string> {
@@ -137,13 +137,13 @@ function SessionCard(props: {
     <article className={`session${done ? ' is-done' : ''}`}>
       <header className="session-head">
         <div className="session-title-row">
-          <h4>{s.title}</h4>
+          <h3>{s.title}</h3>
           <label className="session-done">
             <input
               type="checkbox"
               checked={done}
               onChange={() => props.onToggleDone(s.id)}
-              aria-label={`Mark ${s.title} as done`}
+              aria-label={`Done: ${s.title}`}
             />
             <span>Done</span>
           </label>
@@ -253,7 +253,11 @@ export function PlannerPage(props: { data: AppData; route: Route; setParams: Set
   };
 
   const strokes: [PlanStroke, string][] = [
-    ['freestyle', 'Freestyle'], ['breaststroke', 'Breaststroke'], ['backstroke', 'Backstroke'],
+    ['freestyle', 'Freestyle'],
+    ['breaststroke', 'Breaststroke'],
+    ['backstroke', 'Backstroke'],
+    ['sidestroke', 'Sidestroke'],
+    ['elementary_backstroke', 'Elementary backstroke'],
     ...(input.start === 'train' ? [['butterfly', 'Butterfly'] as [PlanStroke, string]] : []),
     ['mixed', 'Mix it up'],
   ];
@@ -265,7 +269,7 @@ export function PlannerPage(props: { data: AppData; route: Route; setParams: Set
       <div className="page-head">
         <div>
           <h1>Plan builder</h1>
-          <p className="muted">Answer a few questions to get a four-week plan. It updates as you go.</p>
+          <p className="muted">Answer a few questions to get a {input.weeks}-week plan. It updates as you go.</p>
         </div>
         <div className="actions no-print">
           <button type="button" className="btn" onClick={copyLink}>{copied ? <><Check size={15} /> Copied</> : <><Link2 size={15} /> Copy link</>}</button>
@@ -289,6 +293,20 @@ export function PlannerPage(props: { data: AppData; route: Route; setParams: Set
           )}
           <Pills label="Days per week" value={input.days} options={DAYS.map((d) => [d, String(d)])} onChange={(days) => update({ days })} />
           <Pills label="Minutes per session" value={input.minutes} options={MINUTES.map((m) => [m, `${m}`])} onChange={(minutes) => update({ minutes })} />
+          <Pills label="Plan length" value={input.weeks} options={WEEK_OPTIONS.map((w) => [w, `${w} weeks`])} onChange={(weeks) => update({ weeks })} />
+          {input.start !== 'cant' && (
+            <fieldset className="q">
+              <legend>Progression pace</legend>
+              <label className="toggle-row">
+                <input
+                  type="checkbox"
+                  checked={input.repeat}
+                  onChange={(e) => update({ repeat: e.target.checked })}
+                />
+                <span>Repeat each week once before moving on</span>
+              </label>
+            </fieldset>
+          )}
           {input.start === 'train' && <CssInput key={input.css ?? 'none'} input={input} update={update} />}
         </form>
 
@@ -343,7 +361,7 @@ export function PlannerPage(props: { data: AppData; route: Route; setParams: Set
 
           {weeks.map((w) => (
             <section key={w} className="week">
-              <h3>Week {w}</h3>
+              <h2>Week {w}</h2>
               <div className="sessions">
                 {plan.sessions.filter((s) => s.week === w).map((s) => (
                   <SessionCard
@@ -362,7 +380,7 @@ export function PlannerPage(props: { data: AppData; route: Route; setParams: Set
           ))}
 
           <section className="plan-notes">
-            <h3>How this plan was made</h3>
+            <h2>How this plan was made</h2>
             <ul className="plain">
               {plan.notes.map((n, i) => (
                 <li key={i}>
