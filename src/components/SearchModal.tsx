@@ -13,7 +13,14 @@ export function SearchModal({ items, onClose, onPick }: { items: LibraryItem[]; 
     return sortItems(r, undefined).sort((a, b) => Number(b.name.toLowerCase().includes(ql)) - Number(a.name.toLowerCase().includes(ql))).slice(0, 12);
   }, [items, q]);
 
-  useEffect(() => inputRef.current?.focus(), []);
+  useEffect(() => {
+    inputRef.current?.focus();
+    const onWinKey = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') onClose();
+    };
+    window.addEventListener('keydown', onWinKey);
+    return () => window.removeEventListener('keydown', onWinKey);
+  }, [onClose]);
 
   const onKey = (e: React.KeyboardEvent) => {
     if (e.key === 'Escape') onClose();

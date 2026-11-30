@@ -39,13 +39,13 @@ export const PALETTES: Palette[] = [
     story: 'An outdoor lido: warm stone, painted tiles and turquoise water.',
     light: {
       canvas: '#FBF7F0', surface: '#FFFFFF', elevated: '#F3EDE3', border: '#E6DCCB',
-      text: '#2B2D42', muted: '#5E6172', accent: '#0B7C86', onAccent: '#FFFFFF',
+      text: '#2B2D42', muted: '#5E6172', accent: '#096F78', onAccent: '#FFFFFF',
       good: '#286C46', warn: '#9A6312', bad: '#B23A2B', body: '#EDE6DA',
     },
     dark: {
-      canvas: '#12151C', surface: '#1A1E27', elevated: '#232833', border: '#2E3440',
-      text: '#F4EFE6', muted: '#A8A49C', accent: '#3CC3CF', onAccent: '#12151C',
-      good: '#6BCB8B', warn: '#F2CC8F', bad: '#E9967F', body: '#2A303B',
+      canvas: '#090A0C', surface: '#121418', elevated: '#1B1E25', border: '#20242D',
+      text: '#F4EFE6', muted: '#A8A49C', accent: '#3CC3CF', onAccent: '#090A0C',
+      good: '#6BCB8B', warn: '#F2CC8F', bad: '#E9967F', body: '#262A34',
     },
   },
   {
@@ -87,7 +87,7 @@ export const PALETTES: Palette[] = [
     story: 'Sea or lake swimming: green-blue depths, foam and a bright safety buoy.',
     light: {
       canvas: '#F3F8F7', surface: '#FFFFFF', elevated: '#E6F1EF', border: '#CFE2DE',
-      text: '#0B2A33', muted: '#4D6B6A', accent: '#137C70', onAccent: '#FFFFFF',
+      text: '#0B2A33', muted: '#4D6B6A', accent: '#117469', onAccent: '#FFFFFF',
       good: '#2F7A50', warn: '#B04A0A', bad: '#C53030', body: '#DCEBE8',
     },
     dark: {

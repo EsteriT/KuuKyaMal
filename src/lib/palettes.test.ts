@@ -12,10 +12,12 @@ const PAIRS: [fg: keyof Tokens, bg: keyof Tokens, why: string][] = [
   ['muted', 'elevated', 'labels inside stats'],
   ['accent', 'canvas', 'links on page'],
   ['accent', 'surface', 'links in drawer and active nav'],
+  ['accent', 'elevated', 'links and marks on elevated rows'],
   ['onAccent', 'accent', 'text on solid accent (logo)'],
   ['good', 'elevated', '"fix" lines in mistakes'],
   ['good', 'surface', 'PASS labels'],
   ['warn', 'surface', 'draft tags'],
+  ['warn', 'canvas', 'draft tags on page'],
   ['bad', 'surface', 'FAIL labels'],
 ];
 

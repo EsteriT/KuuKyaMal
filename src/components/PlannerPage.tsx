@@ -13,13 +13,27 @@ type Open = (kind: 'stroke' | 'drill', slug: string) => void;
 function Pills<T extends string | number>(props: {
   label: string; hint?: string; value: T; options: [T, string][]; onChange: (v: T) => void;
 }) {
+  const onKeyDown = (e: React.KeyboardEvent, idx: number) => {
+    if (e.key !== 'ArrowRight' && e.key !== 'ArrowLeft') return;
+    e.preventDefault();
+    const next = (idx + (e.key === 'ArrowRight' ? 1 : -1) + props.options.length) % props.options.length;
+    props.onChange(props.options[next][0]);
+  };
   return (
     <fieldset className="q">
       <legend>{props.label}</legend>
       {props.hint && <p className="q-hint">{props.hint}</p>}
       <div className="chips" role="radiogroup" aria-label={props.label}>
-        {props.options.map(([v, l]) => (
-          <button key={String(v)} type="button" role="radio" aria-checked={props.value === v} className="pill" onClick={() => props.onChange(v)}>
+        {props.options.map(([v, l], idx) => (
+          <button
+            key={String(v)}
+            type="button"
+            role="radio"
+            aria-checked={props.value === v}
+            className="pill"
+            onClick={() => props.onChange(v)}
+            onKeyDown={(e) => onKeyDown(e, idx)}
+          >
             {l}
           </button>
         ))}
@@ -52,7 +66,15 @@ function CssInput({ input, update }: { input: PlanInput; update: (p: Partial<Pla
       <p className="q-hint">Adds target times to main sets. Enter your pace per 100, or work it out from a 400 and a 200 time trial.</p>
       <div className="css-row">
         <label className="field"><span>Pace per 100</span>
-          <input className="text-input" inputMode="numeric" placeholder="1:45" value={pace} onChange={(e) => applyPace(e.target.value)} aria-invalid={!!err} />
+          <input
+            className="text-input"
+            inputMode="numeric"
+            placeholder="1:45"
+            value={pace}
+            onChange={(e) => applyPace(e.target.value)}
+            aria-invalid={!!err}
+            aria-describedby={err ? 'css-err' : undefined}
+          />
         </label>
         <span className="muted css-or">or</span>
         <label className="field"><span>400 time</span>
@@ -63,7 +85,7 @@ function CssInput({ input, update }: { input: PlanInput; update: (p: Partial<Pla
         </label>
         <button type="button" className="btn" onClick={applyTrials}>Work it out</button>
       </div>
-      {err && <p className="field-error" role="alert">{err}</p>}
+      {err && <p id="css-err" className="field-error" role="alert">{err}</p>}
     </fieldset>
   );
 }
@@ -112,7 +134,7 @@ function SessionCard(props: {
                   <Repeat2 size={14} /> Swap drill
                 </button>
                 {swapOpen && (
-                  <div className="swap-list" role="menu">
+                  <div className="swap-list" role="menu" onKeyDown={(e) => e.key === 'Escape' && setSwapOpen(false)}>
                     {options.map((o) => (
                       <button key={o.slug} type="button" role="menuitem" className="btn ghost small" onClick={() => { props.onSwap(s.id, o.slug); setSwapOpen(false); }}>
                         {o.name}
@@ -201,7 +223,16 @@ export function PlannerPage(props: { data: AppData; route: Route; setParams: Set
             <div className="stat">
               <div className="stat-label">Minutes a week</div>
               <div className="stat-value">{plan.weeklyMinutes}</div>
-              <div className="who-bar" aria-label={`${whoPct}% of the WHO minimum of 150 minutes`}><i style={{ width: `${whoPct}%` }} /></div>
+              <div
+                className="who-bar"
+                role="progressbar"
+                aria-valuenow={plan.weeklyMinutes}
+                aria-valuemin={0}
+                aria-valuemax={150}
+                aria-label={`${whoPct}% of the WHO minimum of 150 minutes`}
+              >
+                <i style={{ width: `${whoPct}%` }} />
+              </div>
               <div className="stat-label">WHO minimum: 150</div>
             </div>
             <div className="stat"><div className="stat-label">Calories / session</div><div className="stat-value">{plan.kcalPerSession ? `≈ ${plan.kcalPerSession}` : '—'}</div><div className="stat-label">{plan.kcalPerSession ? '70 kg estimate' : 'not estimated'}</div></div>
