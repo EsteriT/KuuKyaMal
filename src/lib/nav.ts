@@ -17,7 +17,7 @@ export const NAV: { title: string; items: NavItem[] }[] = [
     title: 'Train',
     items: [
       { path: '/planner', label: 'Plan builder' },
-      { path: '/tools', label: 'Calculators', soon: 'Calories, Critical Swim Speed, SWOLF and pace conversion. Coming in a later phase.' },
+      { path: '/tools', label: 'Calculators' },
     ],
   },
   {

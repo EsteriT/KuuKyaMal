@@ -11,6 +11,7 @@ import { LibraryPage } from './components/LibraryPage';
 import { SourcesPage } from './components/SourcesPage';
 import { PlannerPage } from './components/PlannerPage';
 import { ComparePage } from './components/ComparePage';
+import { ToolsPage } from './components/ToolsPage';
 import { Drawer } from './components/Drawer';
 import { SearchModal } from './components/SearchModal';
 
@@ -59,6 +60,7 @@ export default function App() {
     body = <LibraryPage items={items} route={route} setParams={setParams} settings={settings} onOpen={openItem} activeSlug={strokeSlug ?? drillSlug} />;
   else if (page.path === '/sources') body = <SourcesPage data={data} />;
   else if (page.path === '/compare') body = <ComparePage data={data} onOpen={openItem} />;
+  else if (page.path === '/tools') body = <ToolsPage data={data} />;
   else if (page.path === '/planner') body = <PlannerPage data={data} route={route} setParams={setParams} onOpen={openItem} level={settings.level} />;
   else
     body = (
