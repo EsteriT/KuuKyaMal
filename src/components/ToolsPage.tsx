@@ -28,7 +28,10 @@ function ToolCaption({ source, note }: { source?: Source; note: string }) {
 
 export function ToolsPage({ data }: { data: AppData }) {
   const compendium = useMemo(() => findSource(data.sources, 'compendium'), [data.sources]);
-  const cssSource = useMemo(() => findSource(data.sources, 'scott') ?? findSource(data.sources, 'critical'), [data.sources]);
+  const cssSource = useMemo(
+    () => data.sources.find((s) => s.id === 'scott2024_css') ?? findSource(data.sources, 'scott'),
+    [data.sources],
+  );
 
   // 1. Calorie estimator state
   const [strokeSlug, setStrokeSlug] = useState(data.strokes[0]?.slug ?? '');
@@ -180,7 +183,7 @@ export function ToolsPage({ data }: { data: AppData }) {
         {/* 2. Critical Swim Speed (CSS) */}
         <section className="tool-card" aria-labelledby="tool-css">
           <h2 id="tool-css">Critical Swim Speed (CSS)</h2>
-          <p className="muted tool-desc">Enter recent all-out 400 m and 200 m time trials (m:ss) to estimate your aerobic threshold pace.</p>
+          <p className="muted tool-desc">Enter recent all-out 400 m and 200 m time trials (m:ss) to estimate your critical swim speed: the pace you can roughly sustain for a long swim.</p>
           <div className="tool-row">
             <label className="field">
               <span>400 m time</span>
@@ -249,7 +252,7 @@ export function ToolsPage({ data }: { data: AppData }) {
 
           <ToolCaption
             source={cssSource}
-            note="Formula: (T400 − T200) ÷ 2 = pace per 100 m."
+            note="Formula: (T400 − T200) ÷ 2 = pace per 100 m. The 200 m / 400 m method can slightly overestimate true critical swim speed."
           />
         </section>
 
