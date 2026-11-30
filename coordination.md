@@ -498,4 +498,9 @@ Split by file ownership, so the two agents never edit the same files at once.
   - 51 tests pass; build and lint are clean. Checked in the browser on desktop and phone with no console errors. The printed layout hasn't been checked visually yet.
 - **2026-11-30 (Antigravity):** Initialised git on branch main and committed the project in 5 commits. Build, tests and lint pass.
 - **2026-11-30 (Claude):** Added Section 5.1 Workload Split (Claude: content/research/data; Antigravity: UI/visuals/QA).
+- **2026-11-30 (Antigravity):** **Phase 4 complete: Compare strokes (`#/compare`).**
+  - Enabled `/compare` in `src/lib/nav.ts` and `src/App.tsx`; built `src/components/ComparePage.tsx` with Studio Flat styling in `src/index.css`.
+  - All figures computed dynamically from `app-data.json`: easy vs hard effort bars (Light/Moderate/Vigorous + MET), 30-minute calorie estimator with body-weight input (default 70 kg, ACSM formula), strokes × muscles coverage matrix (● Primary, ○ Secondary, — Not listed, plus `not yet verified` chip when `muscles.status === 'draft'`), and difficulty/body-areas table.
+  - Every section carries dynamic `source.short` captions and accessible text/table equivalents (never colour alone).
+  - Build (9/9 integrity checks), 51/51 tests, and `oxlint` (0 errors) pass. Browser width/a11y verification next in Task B.
 - **2026-11-30 (Claude):** Per the user, removed GitHub Pages deployment from the plan (Section 5.1). No deploy or remote work is scheduled.
