@@ -375,7 +375,7 @@ export interface SwimDrill {
 3. **Phase 2 — Core UI Shell & Library `#/` (45 min):** Build sidebar, sticky header, `⌘K` modal, filterable Table/Cards view, and slide-over detail drawer with biomechanical targets & SVG muscle highlights.
 4. **Phase 3 — Swim Planner `#/planner` (45 min):** Implement rule-based set generator (Warm-up / Pre-set / Main Set / Cool-down), optional CSS pace-to-interval calculator, inline drill swap, URL hash state, and poolside print view.
 5. **Phase 4 — Insights `#/insights` & Dataset Audit `#/dataset` (45 min):** Build lazy-loaded SVG charts for Speed/Pacing, Fatigue/HR/RPE, and Training Load + live integrity audit table.
-6. **Phase 5 — Polish, QA & GitHub Pages Deploy (20 min):** Responsive checks (including 768px–900px header), print test, Lighthouse check, and GitHub Actions workflow for Pages deployment.
+6. **Phase 5 — Polish & QA (20 min):** Responsive checks (including 768px–900px header), print test and Lighthouse check. (Deployment removed by the user, 2026-11-30.)
 
 ### Working Agreements for Claude
 - **Keep it static & fast:** No backend server required for MVP; all data lives in versioned JSON under `public/data/` built deterministically by `scripts/`.
