@@ -4,44 +4,9 @@ import { GEAR_LABEL, LEVEL_LABEL, MUSCLE_LABEL, STROKE_LABEL, effort, kcal } fro
 import type { AppData, Claim, Drill, Level, Source, Stroke } from '../types/swim';
 import { MuscleMap } from './MuscleMap';
 import { StrokeMedia } from './StrokeMedia';
+import { Cite, ClaimList, Draft } from './ClaimList';
 
 type Open = (kind: 'stroke' | 'drill', slug: string) => void;
-
-function Cite({ ids, sources }: { ids: string[]; sources: Map<string, Source> }) {
-  // One link per distinct short label (several Swim England pages read as one).
-  const seen = new Set<string>();
-  const list = ids.map((id) => sources.get(id)).filter((s): s is Source => !!s && !seen.has(s.short) && !!seen.add(s.short));
-  return (
-    <span className="claim-src">
-      {list.map((s) => (
-        <a key={s.id} href={s.url} target="_blank" rel="noreferrer" title={`${s.title}. ${s.publisher}, ${s.year}`}>
-          {s.short}
-        </a>
-      ))}
-    </span>
-  );
-}
-
-function Draft({ status }: { status: 'draft' | 'verified' }) {
-  return status === 'draft' ? <span className="chip warn" title="Not yet checked against its source" style={{ marginLeft: 6 }}>not yet verified</span> : null;
-}
-
-function ClaimList({ claims, sources, ordered }: { claims: Claim[]; sources: Map<string, Source>; ordered?: boolean }) {
-  const Tag = ordered ? 'ol' : 'ul';
-  const key = (c?: Claim) => (c ? c.sources.map((id) => sources.get(id)?.short).join('|') : '');
-  return (
-    <Tag className={ordered ? 'steps' : 'plain'}>
-      {claims.map((c, i) => (
-        <li key={i}>
-          {c.text}
-          {/* Cite at the end of each run of claims that share the same sources. */}
-          {key(c) !== key(claims[i + 1]) && <Cite ids={c.sources} sources={sources} />}
-          <Draft status={c.status} />
-        </li>
-      ))}
-    </Tag>
-  );
-}
 
 function usedSources(ids: string[], sources: Map<string, Source>) {
   return [...new Set(ids)].map((id) => sources.get(id)).filter((s): s is Source => !!s);

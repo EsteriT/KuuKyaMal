@@ -10,7 +10,7 @@ export const NAV: { title: string; items: NavItem[] }[] = [
     title: 'Learn',
     items: [
       { path: '/', label: 'Library' },
-      { path: '/guides', label: 'Guides', soon: 'Learn-to-swim pathway, water safety, injury prevention, gear and pool etiquette. Coming in a later phase.' },
+      { path: '/guides', label: 'Guides' },
     ],
   },
   {
