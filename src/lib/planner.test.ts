@@ -81,7 +81,7 @@ describe('plan builder', () => {
 
 describe('planner URL state', () => {
   it('round-trips through params', () => {
-    const i: PlanInput = { start: 'train', goal: 'endurance', days: 4, minutes: 45, stroke: 'mixed', pool: '50m', css: 95, swaps: { w1d2: 'side-kick' } };
+    const i: PlanInput = { start: 'train', goal: 'endurance', days: 4, minutes: 45, stroke: 'mixed', pool: '50m', css: 95, swaps: { w1d2: 'side-kick' }, weeks: 8, repeat: true };
     expect(inputFromParams(new URLSearchParams(inputToParams(i) as Record<string, string>))).toEqual(i);
   });
   it('rejects junk and keeps butterfly for experienced swimmers only', () => {
@@ -114,6 +114,34 @@ describe('planner drill choice', () => {
   });
   it("starts from the reader's level when the link has no start", () => {
     expect(inputFromParams(new URLSearchParams(''), 'train').start).toBe('train');
+  });
+});
+
+describe('round 3 planner options', () => {
+  it('builds 8-week plans', () => {
+    expect(plan({ weeks: 8, days: 3 }).sessions).toHaveLength(24);
+  });
+  it('repeat makes each pair of weeks share the same sessions', () => {
+    const p = plan({ weeks: 4, days: 2, minutes: 60, repeat: true });
+    const lengths = (w: number) => p.sessions.filter((s) => s.week === w).map((s) => s.lengths);
+    expect(lengths(1)).toEqual(lengths(2));
+    expect(lengths(3)).toEqual(lengths(4));
+    expect(lengths(3)[0]).toBeGreaterThan(lengths(1)[0]);
+    expect(p.notes.some((n) => n.text.includes('repeated once'))).toBe(true);
+  });
+  it('offers sidestroke and elementary backstroke with their own drills', () => {
+    for (const stroke of ['sidestroke', 'elementary_backstroke'] as const) {
+      const p = plan({ stroke, days: 3 });
+      expect(p.sessions[0].parts[2].label).toMatch(stroke === 'sidestroke' ? /Sidestroke/ : /Elementary backstroke/);
+      const slug = p.sessions[0].parts[1].drill?.slug;
+      expect(data.drills.find((d) => d.slug === slug)?.stroke).toBe(stroke);
+    }
+  });
+  it('leaves calories unestimated for elementary backstroke (no Compendium MET)', () => {
+    expect(plan({ stroke: 'elementary_backstroke' }).kcalPerSession).toBeUndefined();
+  });
+  it('keeps old links working (defaults to 4 weeks, no repeat)', () => {
+    expect(inputFromParams(new URLSearchParams('start=barely'))).toMatchObject({ weeks: 4, repeat: false });
   });
 });
 

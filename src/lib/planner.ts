@@ -6,7 +6,9 @@ import { LEVELS, type AppData, type Drill, type Level, type StrokeKey } from '..
 export type Start = 'cant' | 'barely' | 'yes' | 'train';
 export type PlanGoal = 'fitness' | 'technique' | 'endurance';
 export type PoolKey = '25m' | '25yd' | '50m';
-export type PlanStroke = 'freestyle' | 'backstroke' | 'breaststroke' | 'butterfly' | 'mixed';
+export type PlanStroke =
+  | 'freestyle' | 'backstroke' | 'breaststroke' | 'butterfly'
+  | 'sidestroke' | 'elementary_backstroke' | 'mixed';
 
 export interface PlanInput {
   start: Start;
@@ -19,14 +21,25 @@ export interface PlanInput {
   css?: number;
   /** Drill swaps: session id (e.g. "w1d2") → drill slug. */
   swaps: Record<string, string>;
+  /** Plan length in weeks (4 or 8). */
+  weeks: number;
+  /**
+   * Repeat each week once before moving on: progress at half speed.
+   * Swim England: "start at session 1 and repeat" if a session feels hard.
+   */
+  repeat: boolean;
 }
 
+/** Default plan length; see WEEK_OPTIONS. */
 export const WEEKS = 4;
+export const WEEK_OPTIONS = [4, 8];
+/** Restful strokes for beginners (not offered to non-swimmers). */
+export const BEGINNER_STROKES: PlanStroke[] = ['sidestroke', 'elementary_backstroke'];
 export const DAYS = [1, 2, 3, 4, 5, 6];
 export const MINUTES = [20, 30, 45, 60];
 
 export const DEFAULT_INPUT: PlanInput = {
-  start: 'barely', goal: 'fitness', days: 2, minutes: 30, stroke: 'freestyle', pool: '25m', swaps: {},
+  start: 'barely', goal: 'fitness', days: 2, minutes: 30, stroke: 'freestyle', pool: '25m', swaps: {}, weeks: 4, repeat: false,
 };
 
 export const START_LEVEL: Record<Start, Level> = {
@@ -100,7 +113,7 @@ export interface Plan {
 
 const START_KEYS: Start[] = ['cant', 'barely', 'yes', 'train'];
 const GOAL_KEYS: PlanGoal[] = ['fitness', 'technique', 'endurance'];
-const STROKE_KEYS: PlanStroke[] = ['freestyle', 'backstroke', 'breaststroke', 'butterfly', 'mixed'];
+const STROKE_KEYS: PlanStroke[] = ['freestyle', 'backstroke', 'breaststroke', 'butterfly', 'sidestroke', 'elementary_backstroke', 'mixed'];
 const POOL_KEYS: PoolKey[] = ['25m', '25yd', '50m'];
 
 /** Read and sanitise planner settings from the URL. Unknown values fall back to defaults. */
@@ -126,6 +139,8 @@ export function inputFromParams(p: URLSearchParams, fallbackStart: Start = DEFAU
     pool: pick('pool', POOL_KEYS, DEFAULT_INPUT.pool),
     css: start === 'train' && cssRaw >= 50 && cssRaw <= 300 ? Math.round(cssRaw) : undefined,
     swaps,
+    weeks: num('weeks', WEEK_OPTIONS, DEFAULT_INPUT.weeks),
+    repeat: p.get('repeat') === '1',
   };
 }
 
@@ -134,6 +149,7 @@ export function inputToParams(i: PlanInput): Record<string, string | undefined> 
   return {
     start: i.start, goal: i.goal, days: String(i.days), min: String(i.minutes),
     stroke: i.stroke, pool: i.pool, css: i.css ? String(i.css) : undefined, swap: swap || undefined,
+    weeks: i.weeks !== WEEKS ? String(i.weeks) : undefined, repeat: i.repeat ? '1' : undefined,
   };
 }
 
@@ -235,14 +251,16 @@ export function buildPlan(data: AppData, input: PlanInput): Plan {
   const pool = POOL[input.pool];
   const sessions: PlanSession[] = [];
   let n = 0;
-  for (let week = 1; week <= WEEKS; week++) {
+  for (let week = 1; week <= input.weeks; week++) {
     for (let day = 1; day <= input.days; day++, n++) {
       if (input.start === 'cant') {
         sessions.push(waterConfidenceSession(data, input, n, week, day));
         continue;
       }
       const id = `w${week}d${day}`;
-      const stepIdx = Math.min(START_STEP[input.start] + n, STEPS.length - 1);
+      // With "repeat", weeks 1–2 share week 1's sessions, 3–4 share week 2's, and so on.
+      const progress = input.repeat ? Math.floor((week - 1) / 2) * input.days + (day - 1) : n;
+      const stepIdx = Math.min(START_STEP[input.start] + progress, STEPS.length - 1);
       const pace = input.start === 'train' && input.css ? input.css * 1.25 : EST_PACE_PER_100[input.start];
       const fit25 = Math.floor((input.minutes * 60) / (pace / 4)); // 25 m lengths that fit in the time
       const total25 = Math.max(8, Math.min(STEPS[stepIdx], fit25));
@@ -291,6 +309,9 @@ export function buildPlan(data: AppData, input: PlanInput): Plan {
     notes.push({ text: "If you can't swim yet, the safest and quickest way to learn is lessons with a qualified teacher. Swim England's adult framework has four stages, from complete beginner upward. Use these sessions alongside lessons, in the shallow end, never alone.", sources: ['swim_england_adult', 'who_drowning'] });
   } else {
     notes.push({ text: "Session distances follow Swim England's 20-session fitness programme: 12 lengths in session 1, up to 38 by session 10. Each session has a warm up, skill set, main set and swim down. If a session feels hard, repeat it before moving on.", sources: ['se_fitness_programme'] });
+    if (input.repeat) {
+      notes.push({ text: 'Each week is repeated once before moving on, so the plan builds at half speed. Swim England suggests repeating sessions until you feel ready.', sources: ['se_fitness_programme'] });
+    }
     if (sessions.some((s) => s.step?.extrapolated)) {
       notes.push({ text: "Sessions marked 'estimated' go beyond the published sessions 1–10. Swim England says the programme reaches more than 70 lengths, and we've filled in even steps to get there.", sources: ['se_fitness_programme'] });
     }
