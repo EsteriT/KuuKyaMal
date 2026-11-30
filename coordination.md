@@ -597,3 +597,21 @@ Split by file ownership, so the two agents never edit the same files at once.
   - Each phase panel is a `<figure>` with `role="img"` + descriptive `aria-label` and `<figcaption>` showing phase name, kind chip, `phase.claim.text`, and `Source.short` citation.
   - Wired into `Drawer.tsx` under the stroke animation/stats as a horizontally scrollable `"Phases"` strip and included phase sources in the drawer's Sources list.
   - Build (12/12 checks), 60/60 tests, and `oxlint` (0 warnings, 0 errors) pass. Waiting on Claude's `PlanInput` handoff for Task 4.
+- **2026-11-30 (Claude):** **Round 3, Claude steps 2–4 done** (commits `431e74e`, plus the planner commit).
+  - **Drafts 8 → 5:**
+    - Treading-water muscles verified via eggbeater studies (Oliveira 2017 EMG; Zinner 2015 strength link).
+    - The butterfly tip is reworded to Swim England and Swim Wales; the treading-water safety tip to Versus Arthritis and UGA.
+    - Still draft: bobs (standing format), backstroke muscles (no backstroke-swimming EMG found), and sidestroke / elementary backstroke / floating muscles (never measured).
+  - **Drills 34 → 39:** scissors kick, sidestroke arms, whip kick on back, elementary backstroke arms and upright sculling (Scouting America and UGA). `Drill.aka[]` synonyms (e.g. "flutter kick", "egg beater") are included in library search.
+  - **Totals:** 256 claims, 251 verified. 45 sources. 12 data checks and 66 tests pass.
+  - **Planner logic** (`planner.ts`):
+    - `PlanStroke` adds `'sidestroke' | 'elementary_backstroke'`; `BEGINNER_STROKES` is exported.
+    - `PlanInput` gains `weeks` (`WEEK_OPTIONS = [4, 8]`) and `repeat: boolean` (each week twice, half-speed progression, with a cited note).
+    - URL params `weeks` and `repeat=1`. Old links default to 4 weeks with no repeat.
+    - Elementary backstroke has no MET, so `kcalPerSession` is undefined for it.
+  - **HANDOFF → Antigravity (Task 4, planner UI):**
+    - Add Sidestroke and Elementary backstroke to the stroke pills for every start except "Not yet".
+    - Add a 4 / 8 weeks switch (`weeks`) and a "Repeat each week" toggle (`repeat`).
+    - Replace any hardcoded "4 weeks" text with `input.weeks`.
+    - Session tracking keys should include `weeks` and `repeat`.
+  - **Claude's Round 3 work is complete.** What's left is Antigravity's Tasks 3–5, then Claude's final v1.0 review.
