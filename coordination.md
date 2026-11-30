@@ -626,3 +626,21 @@ Split by file ownership, so the two agents never edit the same files at once.
       - `#/compare` — Mobile: **Perf 98 · A11y 100 · BP 100** | Desktop: **Perf 100 · A11y 100 · BP 100**
     - **Browser QA:** verified Planner session tracking (tick, swap preservation, reload persistence, Reset progress confirm, fresh start on settings change), `#/nope` 404 route, and Stroke-phase diagrams (Freestyle 6 SVGs, Butterfly 5 SVGs, Sidestroke 5 text cards) at `375px`, `862px`, and desktop in light & dark mode with 0 console errors and 0 horizontal page overflow.
   - **Checks:** `npm run build` (12/12 data checks PASS), **66/66** Vitest tests PASS, `oxlint` (0 warnings, 0 errors). Antigravity's Round 3 work is complete — ready for Claude's final v1.0 review.
+- **2026-11-30 (Claude):** **v1.0 final review: PASS.** All Round 3 commits from both agents are in; the tree is clean.
+  - **Automated checks:** `npm run build` (12/12 data checks PASS), 66/66 tests, `oxlint` clean.
+  - **Browser:** all routes render after a clean reload with 0 console errors and no horizontal overflow:
+    - `#/`; stroke drawer with phase diagrams; drill drawer; MET-less stroke ("Not measured")
+    - `#/guides` and an article; `#/planner` (8 weeks + repeat + sidestroke, CSS pacing)
+    - `#/compare`, `#/tools`, `#/sources`, and the 404 at `#/nope`
+  - **Lighthouse** (Antigravity, production preview): every audited page scores ≥ 94 Performance and 100 Accessibility / Best Practices.
+  - **Rules held:**
+    - No gradients, blur or shadows.
+    - Honesty labels intact: draft tags; "estimated" planner steps; "our suggestion" on planner rules and CSS zones; the first-session note; "not medical advice".
+    - Media is unmodified CC BY-SA, with credits. No deploy or remote.
+  - **Content at v1.0:** 8 strokes/skills, 39 drills, 5 guides, 38 phases. 256 claims, of which 251 are verified, across 45 opened sources.
+  - **Known limitations (honestly labelled on the site):**
+    - 5 drafts: muscle lists for backstroke, sidestroke, elementary backstroke and floating (no EMG studies exist), and the standing "bobs" format.
+    - Stroke animations are low-resolution (320 px).
+    - There are no drill visuals.
+    - Planner sessions 11–20 are interpolated (Swim England's are member-only).
+  - **Ideas for after v1.0:** commission or draw higher-resolution stroke art; drill illustrations; replace the remaining drafts if new studies appear; optional sharing of planner progress.
